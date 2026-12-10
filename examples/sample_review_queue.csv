@@ -1,0 +1,48 @@
+line_id,po_date,vendor,description,amount,suggested_category,suggested_subcategory,confidence,second_choice,category_source
+L016114,2026-06-01,Bristlethwaite Accounting Inc.,RUSH TRANSFER PRICING STUDY ACCTG,60943.71,Professional Services,Audit & Tax,0.2499,Professional Services > Consulting,model
+L014808,2026-03-29,Puddlestead Aluminum INC,open order,39268.46,MRO,Bearings & Power Transmission,0.1455,IT > IT Hardware,model
+L014656,2026-03-22,Fiddlethwoite Waste Services Corp.,misc supplies,24146.3,Facilities,Waste & Recycling,0.1643,Facilities > Utilities,model
+L016251,2026-06-06,Togglemere Legal Corp.,materials,16707.35,Professional Services,Legal,0.0891,MRO > Cutting Tools & Abrasives,model
+L015367,2026-04-25,Rumblecombe Heating & Cooling,"insp, boiler tune up and",14472.47,Facilities,HVAC & Building Repair,0.1652,Facilities > Utilities,model
+L015371,2026-04-25,Jigglestead Cloud LLC,blanket PO release,11217.69,MRO,Electrical Supplies,0.0724,Freight & Logistics > Truckload,model
+L015752,2026-05-14,Tootlewold Protective Services Inc.,floor stripping attn receiving,10942.99,Facilities,Security,0.2711,Facilities > Building Services,model
+L013729,2026-02-07,Guzzlefen Logistics Co.,see attached quote,10931.66,Freight & Logistics,Warehousing,0.1734,Packaging > Labels,model
+L014750,2026-03-27,Rufflewold Freight Lines LLC,"N4-DC3, FALTBED SHIPMENT (BLANKET)",6376.12,Freight & Logistics,Truckload,0.2517,Freight & Logistics > Parcel,model
+L014254,2026-03-02,Nibblecombe Recycling Inc.,visitor management,4381.98,Facilities,Security,0.2331,Professional Services > Consulting,model
+L016348,2026-06-10,Gigglecombe Plastics Co.,invoice 21600,4249.83,Raw Materials,Resins & Plastics,0.1947,Facilities > Security,model
+L013044,2026-01-07,Kibblethwaite Software LLC,E-SIGNATURE SU,3889.72,IT,IT Services,0.138,Office & Admin > Print & Marketing,model
+L015877,2026-05-20,Ruffleffen Staffing Corporation,materials,3433.16,Professional Services,Temporary Labor,0.2189,MRO > Cutting Tools & Abrasives,model
+L014583,2026-03-18,Drizzlemere Heating & Cooling Corp.,visitor management,3112.88,Facilities,HVAC & Building Repair,0.2688,Facilities > Security,model
+L014831,2026-03-30,Tootlewick Distribution Inc.,per agreement,2956.23,MRO,Fasteners,0.2923,Facilities > Security,model
+L012883,2026-01-01,Snufflethwaite Energy LLC,see PO text,2853.07,Facilities,HVAC & Building Repair,0.2866,Facilities > Utilities,model
+L013739,2026-02-07,Wigglecombe Marketing Group Corp.,misc charges,2482.53,Office & Admin,Print & Marketing,0.2957,Office & Admin > Travel & Events,model
+L013776,2026-02-09,KIBBLESTEAD ENVIRONMMEN,misc charges,2182.15,Facilities,Waste & Recycling,0.1736,Facilities > HVAC & Building Repair,model
+L013787,2026-02-10,Jumblethwaite Building Services LLC,FLOOR STRIPPING AND WAXING SVC,2120.23,Facilities,Building Services,0.2815,Facilities > Utilities,model
+L014952,2026-04-06,Gobblegarth Technologies,misc supplies,1944.08,IT,IT Hardware,0.2684,IT > IT Services,model
+L014118,2026-02-24,Quibblegarth Stationers LLC,BLANKET ORDER:,1910.22,IT,IT Hardware,0.075,MRO > Safety & PPE,model
+L015936,2026-05-23,Jumbleshaw Industrial Supply LLC,BLANKET ORDER: COPPER,1688.8,MRO,Electrical Supplies,0.2538,MRO > Safety & PPE,model
+L014431,2026-03-10,Tootleholt General Supply LLC,blanket PO release,1662.08,MRO,Electrical Supplies,0.1665,IT > IT Hardware,model
+L015488,2026-05-01,KIBBLESTEAD ENVIRONMMEN,PO 76958,1554.47,IT,IT Hardware,0.1628,Office & Admin > Travel & Events,model
+L013329,2026-01-21,Jumbleshaw Industrial Supply LLC,blanket PO release,1534.76,MRO,Cutting Tools & Abrasives,0.2401,MRO > Electrical Supplies,model
+L016232,2026-06-05,Sizzleholt Distribution LLC,invoice 26356,1354.96,Freight & Logistics,Warehousing,0.2214,Freight & Logistics > LTL,model
+L015335,2026-04-24,Gobblegarth Technologies,parts per quote 85389,1237.6,IT,IT Hardware,0.2561,IT > IT Services,model
+L016060,2026-05-29,Dabblemere Label Inc.,WO#91467 INVENTO,1066.4,MRO,Lubricants & Chemicals,0.1449,MRO > Safety & PPE,model
+L013614,2026-02-03,Quibblemere Recycling Inc.,per agreement,1056.79,MRO,Bearings & Power Transmission,0.121,Facilities > Security,model
+L013606,2026-02-02,Bobblemere Packaging Inc,set,999.75,Packaging,Corrugated Boxes,0.24,Packaging > Stretch Film & Tape,model
+L015856,2026-05-19,Gobblegarth Technologies,parts per quote 96375,958.56,IT,IT Hardware,0.2561,IT > IT Services,model
+L013203,2026-01-15,Bristlegarth Distribution,CABLE,882.9,MRO,Electrical Supplies,0.2424,Facilities > Security,model
+L014251,2026-03-02,TWIDDLESHAW GENERAL SP,services rendered,665.42,IT,IT Services,0.1013,MRO > Electrical Supplies,model
+L015750,2026-05-14,Tootlewick Distribution Inc.,"BLANKET ORDER: GAL, H",544.05,MRO,Lubricants & Chemicals,0.2547,MRO > Electrical Supplies,model
+L015553,2026-05-04,Waddlestead Power Transmission LLC,see PO text,517.31,MRO,Bearings & Power Transmission,0.2463,MRO > Cutting Tools & Abrasives,model
+L015828,2026-05-18,Gobblegarth Technologies,parts per quote 3219,483.78,IT,IT Hardware,0.2561,IT > IT Services,model
+L015412,2026-04-27,Gobblewick Label & Print,services rendered,466.8,Packaging,Labels,0.1715,Raw Materials > Steel,model
+L016411,2026-06-13,Wigglefen Travel Corp.,CONFERENCE RETISTRATION,464.6,IT,Telecom,0.2727,Professional Services > Consulting,model
+L014397,2026-03-09,Fizzlegarth Sanitary Supply Co.,services rendered,444.6,Professional Services,Legal,0.1694,Facilities > Janitorial Supplies,model
+L016734,2026-06-25,Bristlefen Safety Products Corp.,face shield clear visor,350.0,MRO,Safety & PPE,0.0985,Raw Materials > Aluminum,model
+L014591,2026-03-19,Tooxleholt General Supply LLC.,blind rivet 3/16 alum,328.0,MRO,Fasteners,0.2803,Packaging > Stretch Film & Tape,model
+L014502,2026-03-14,"Kibblegarth Travel, Co.",CONFERENCE REGISTRATION,286.57,Office & Admin,Travel & Events,0.1868,IT > Telecom,model
+L015368,2026-04-25,Tooxleholt General Supply LLC.,monthly charge,256.05,Packaging,Stretch Film & Tape,0.1898,Packaging > Labels,model
+L015411,2026-04-27,Twiddleshaw General Supply LLC,monthly charge,171.52,Packaging,Labels,0.2196,MRO > Bearings & Power Transmission,model
+L016096,2026-05-31,Bumblegarth Controls Inc.,parts per quote 72206,143.75,MRO,Bearings & Power Transmission,0.2687,MRO > Electrical Supplies,model
+L012948,2026-01-04,Tooxleholt General Supply LLC.,RUSH BLIND RIVET 3/16 ALUMINUM,130.0,MRO,Fasteners,0.1897,IT > IT Hardware,model
+L015996,2026-05-26,Wafflemere Event Servces,open order,102.7,Office & Admin,Travel & Events,0.1514,MRO > Bearings & Power Transmission,model

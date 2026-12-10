@@ -1,0 +1,41 @@
+category,business_unit,spend,lines,share
+Facilities,Corporate,1615737.93,367,0.0182
+Facilities,Distribution Center,1706942.3,438,0.0192
+Facilities,North Plant,3018869.87,531,0.034
+Facilities,Service Parts,903941.51,224,0.0102
+Facilities,South Plant,2167316.19,524,0.0244
+Freight & Logistics,Corporate,162473.83,52,0.0018
+Freight & Logistics,Distribution Center,3919244.78,1235,0.0441
+Freight & Logistics,North Plant,1854147.66,524,0.0209
+Freight & Logistics,Service Parts,1181026.18,374,0.0133
+Freight & Logistics,South Plant,1593238.83,501,0.0179
+IT,Corporate,4966852.39,751,0.0559
+IT,Distribution Center,805240.66,143,0.0091
+IT,North Plant,1284157.42,208,0.0144
+IT,Service Parts,582049.81,105,0.0065
+IT,South Plant,1129147.01,176,0.0127
+MRO,Corporate,87477.91,132,0.001
+MRO,Distribution Center,267865.78,434,0.003
+MRO,North Plant,1008847.22,1646,0.0113
+MRO,Service Parts,385733.87,684,0.0043
+MRO,South Plant,1081074.2,1548,0.0122
+Office & Admin,Corporate,862830.61,619,0.0097
+Office & Admin,Distribution Center,215782.38,156,0.0024
+Office & Admin,North Plant,213410.03,173,0.0024
+Office & Admin,Service Parts,154097.64,120,0.0017
+Office & Admin,South Plant,200785.31,164,0.0023
+Packaging,Corporate,114608.54,31,0.0013
+Packaging,Distribution Center,2482772.77,1017,0.0279
+Packaging,North Plant,1154726.57,455,0.013
+Packaging,Service Parts,876719.54,360,0.0099
+Packaging,South Plant,1081865.89,436,0.0122
+Professional Services,Corporate,9131153.85,663,0.1027
+Professional Services,Distribution Center,1463095.86,87,0.0165
+Professional Services,North Plant,1589239.82,146,0.0179
+Professional Services,Service Parts,802983.37,45,0.009
+Professional Services,South Plant,1158267.92,110,0.013
+Raw Materials,Corporate,38315.65,4,0.0004
+Raw Materials,Distribution Center,298.12,1,0.0
+Raw Materials,North Plant,20002515.86,886,0.225
+Raw Materials,Service Parts,1201948.24,59,0.0135
+Raw Materials,South Plant,16448131.86,731,0.185

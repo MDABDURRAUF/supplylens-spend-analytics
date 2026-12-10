@@ -1,0 +1,301 @@
+line_id,po_date,business_unit,category,subcategory,vendor,contracted_vendor,description,amount,category_source,confidence
+L009298,2025-08-10,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",RUSH cold rolled steel coil 16 ga,147138.36,label,
+L011342,2025-10-29,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",TUBE,143316.8,label,
+L006914,2025-04-24,South Plant,Raw Materials,Steel,Guzzleshaw Steel Service Co.,"Ditherstead Metals, Co.",hot rolled steel sht 7 ga 60x120,143246.07,label,
+L008183,2025-06-22,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.","60x120, hot rol",103183.22,label,
+L003502,2024-11-25,South Plant,Raw Materials,Steel,Guzzleshaw Steel Service Co.,"Ditherstead Metals, Co.",SHEET (FD-9626),91177.92,label,
+L008538,2025-07-09,North Plant,Raw Materials,Steel,Guzzleshaw Steel Service Co.,"Ditherstead Metals, Co.",po release - 60x,87561.0,label,
+L015233,2026-04-19,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",GALVANIZED STEEL SHEET 14 GA G90,78278.88,model,0.8707
+L001637,2024-09-09,North Plant,Raw Materials,Steel,Fizzleholt Metals Inc.,"Ditherstead Metals, Co.",aluminum sht 5052 .090 48x96 (GG-7344),70343.13,label,
+L012177,2025-12-02,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",steel plate a36 1/2in p/n cn-1460,67544.82,label,
+L008322,2025-06-29,South Plant,Raw Materials,Steel,Waddlewick Metals LLC,"Ditherstead Metals, Co.",STEEL TUBE 2IN SQUARE 11 GA (AT-1827),66608.4,label,
+L008099,2025-06-19,Corporate,IT,Telecom,Fiddlecombe Legal Partners Inc.,"Muddlegarth Networks, Inc. / Tattlestead Communications",LITIGATION SUPPORT,64759.75,label,
+L009607,2025-08-23,South Plant,Raw Materials,Steel,Hobbleholt Steel Co.,"Ditherstead Metals, Co.",misc charges,63326.94,label,
+L016635,2026-06-22,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.","GA, COLD ROLLED STEEL COIL 20 #NG-4026",60760.0,model,0.9574
+L012647,2025-12-22,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",HOT ROLLED STL SHEET 10 GA 48X120 (FD-9626),59458.5,label,
+L013752,2026-02-08,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel plt a36 1in,54912.0,model,0.9354
+L010537,2025-09-28,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COIL 20 GA - AS PER CONTRACT,51446.2,label,
+L015647,2026-05-10,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",tube 2in square 11 ga,51398.0,model,0.9268
+L015357,2026-04-25,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",per agreement,50707.39,model,0.7122
+L003534,2024-11-26,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD RLD STEEL COIL 20 GA #NG-4026,49649.97,label,
+L005246,2025-02-08,North Plant,Raw Materials,Steel,Bumblecombe Steel Inc.,"Ditherstead Metals, Co.",polypropylene resin homopolymer #lk-6514 (blanket),48681.6,label,
+L008866,2025-07-22,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled steel coil 20 ga,48216.3,label,
+L009297,2025-08-10,North Plant,Raw Materials,Steel,Whifflecombe Polymers Co.,"Ditherstead Metals, Co.",color masterbatch blue,45530.52,label,
+L007393,2025-05-17,North Plant,Raw Materials,Steel,Rumblemere Steel Inc.,"Ditherstead Metals, Co.",PO RELEASE - STEEL BAR 1018 1IN ROUND,43723.94,label,
+L016140,2026-06-02,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",stl bar 1018 2in round (NW-1404),41905.74,model,0.7247
+L005651,2025-02-24,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",steel tube 2in square 11 ga #AT-1827 attn receiving,41872.01,label,
+L012936,2026-01-04,South Plant,Raw Materials,Steel,Hobbleholt Steel Co.,"Ditherstead Metals, Co.",STEEL BAR 1018 1IN ROUND,41863.51,model,0.8949
+L008357,2025-06-30,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel plt a36 1in,41762.88,label,
+L009266,2025-08-09,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",steel plate A36 1in (blanket),41360.31,label,
+L008846,2025-07-21,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",stl tube 2in square 11 ga WO 4574,41269.32,label,
+L016268,2026-06-06,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rld steel sheet 10 ga 48x120 #FD-9626,40943.65,model,0.9303
+L009814,2025-09-01,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rld ste,40934.25,label,
+L015024,2026-04-09,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled steel coil 20 ga,40208.42,model,0.9624
+L008482,2025-07-06,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",STEEL PLATE A36 1IN,39036.48,label,
+L002296,2024-10-05,South Plant,Raw Materials,Steel,Rumblemere Steel Inc.,"Ditherstead Metals, Co.",coil 16 ga,37645.04,label,
+L015497,2026-05-01,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.","ROUND, STEEL BAR 1018",37399.95,model,0.9288
+L004852,2025-01-22,North Plant,Raw Materials,Steel,Whifflecombe Polymers Co.,"Ditherstead Metals, Co.",HDPE resin plts blow mold grade #WW-4686,37043.85,label,
+L008841,2025-07-21,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.","round, stl bar 1018 2in (nw-1404)",36922.13,label,
+L002773,2024-10-24,North Plant,Raw Materials,Steel,Hobbleholt Steel Co.,"Ditherstead Metals, Co.",stl bar 1018 1in round p/n ad-5071,36730.2,label,
+L011056,2025-10-18,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel plt A36 1in (LR-5460),36605.47,label,
+L007229,2025-05-09,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled steel coil 16 ga,36453.21,label,
+L007910,2025-06-09,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",HOT ROLLED STEEL SHEET 7 GA 60X120,36112.02,label,
+L015972,2026-05-25,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD ROLLED STEEL COIL 20 GA,35941.95,model,0.9624
+L013367,2026-01-22,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.","blanket order: ga, cold rolled stl coil 16",35518.86,model,0.9321
+L011889,2025-11-20,South Plant,Raw Materials,Steel,Waddlewick Metals LLC,"Ditherstead Metals, Co.",rush cold rolled steel,35368.25,label,
+L002519,2024-10-14,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled steel coil 20 ga P/N NG-4026,35152.81,label,
+L009412,2025-08-15,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled steel sheet 7 ga 60x120 #cn-6928,34880.0,label,
+L006327,2025-03-26,North Plant,Raw Materials,Steel,Bumblecombe Steel Inc.,"Ditherstead Metals, Co.",HDPE rsn pellets injection grade #LM-1066,34711.29,label,
+L000013,2024-07-01,Corporate,Professional Services,Temporary Labor,Crumblemere Workforce Solutions Co.,Squabbleholt Workforce Solutions,temp to hire conversion fee,34641.27,label,
+L007909,2025-06-09,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD ROLLED STL COIL 20 GA,34237.39,label,
+L000967,2024-08-12,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",tube P/N AT-1827,33846.87,label,
+L011518,2025-11-06,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD RLD STEEL COIL 20 GA #NG-4026,33414.86,label,
+L003468,2024-11-23,South Plant,Raw Materials,Steel,Rumblemere Steel Inc.,"Ditherstead Metals, Co.",STL PLT A36 1IN P/N LR-5460 - AS PER CONTRACT,33140.25,label,
+L012760,2025-12-27,North Plant,Raw Materials,Steel,Guzzleshaw Steel Service Co.,"Ditherstead Metals, Co.",hot rolled steel sht 7 ga 60x120,32535.01,label,
+L008334,2025-06-29,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled steel sheet 7 ga 60x120 (CN-6928),32419.26,label,
+L001625,2024-09-09,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD ROLLED STEEL COIL 16 GA,32236.59,label,
+L003718,2024-12-03,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",stl plate A36 1/2in,32077.64,label,
+L003896,2024-12-11,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",HOT ROLLED STL SH,31955.58,label,
+L007728,2025-06-01,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled stl sheet 10 ga 48x120 #fd-9626,31721.83,label,
+L003471,2024-11-23,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",PO RELEASE - HOT ROLLED,31707.8,label,
+L003959,2024-12-14,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",HOT ROLLED STEEL SHEET 7 GA 60X120 (CN-6928),31687.44,label,
+L010313,2025-09-19,North Plant,Freight & Logistics,Parcel,Fizzleshaw Aluminum,Waddlecombe Courier,"homopolymer, polypropylene resin (lk-6514)",31646.4,label,
+L008375,2025-07-01,North Plant,Raw Materials,Steel,Fizzleholt Metals Inc.,"Ditherstead Metals, Co.",aluminum bar 6061 1in r,31230.08,label,
+L003572,2024-11-27,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",steel plate a36 1in,30958.72,label,
+L016421,2026-06-13,North Plant,Raw Materials,Steel,Hobbleholt Steel Co.,"Ditherstead Metals, Co.",STEEL BAR 1018 1IN ROUND,30535.26,model,0.8949
+L014391,2026-03-08,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel tube 2in squa,30382.43,model,0.9312
+L005746,2025-02-28,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",STEEL BAR 1018 2IN ROUND,30172.92,label,
+L008534,2025-07-08,Service Parts,IT,Telecom,Bumblemere Telecom LLC,"Muddlegarth Networks, Inc. / Tattlestead Communications","JUL, SIP TRUNK VOICE SVC",30084.11,label,
+L011102,2025-10-20,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",steel tube 2in square 11 ga #at-1827,29641.71,label,
+L012062,2025-11-27,North Plant,Raw Materials,Steel,Waddlewick Metals LLC,"Ditherstead Metals, Co.",steel tube 2in square 11 ga (at-1827),29413.28,label,
+L003354,2024-11-18,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled stl sheet 7 ga 60x120 #cn-6928,29407.7,label,
+L001020,2024-08-14,Service Parts,Professional Services,Temporary Labor,Rufflefen Staffing Corp.,Squabbleholt Workforce Solutions,contract labor forklift oper 253 hours - as per contract,29282.03,label,
+L000648,2024-07-31,Service Parts,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",STEEL TUBE 2IN SQUARE 11 GA,29056.17,label,
+L016296,2026-06-08,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",PER QUOTE 3551,29016.4,model,0.4888
+L001016,2024-08-14,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rld stl sht 10 ga 48x120,28327.67,label,
+L002343,2024-10-06,Corporate,Professional Services,Temporary Labor,Jumblemere Staffing Ltd.,Squabbleholt Workforce Solutions,"hrs, temp labor machine operators 104",27448.8,label,
+L014320,2026-03-05,North Plant,Raw Materials,Steel,Hobbleholt Steel Co.,"Ditherstead Metals, Co.",STEEL BAR 1018 1IN ROUND,27324.0,model,0.8949
+L003958,2024-12-14,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",coil,26981.25,label,
+L004166,2024-12-24,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",STEEL PLATE A36 1/2IN (CN-1460),26714.88,label,
+L000774,2024-08-05,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",STEEL BAR 1018 2IN ROUND P/N NW-1404,26624.7,label,
+L002705,2024-10-21,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD RLD STEEL CO,26409.5,label,
+L014239,2026-03-01,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",galvanized steel sheet 14 ga G90,26298.79,model,0.8707
+L000047,2024-07-03,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel tube 2in square 11 ga,26116.77,label,
+L002003,2024-09-23,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled steel sht 10 ga 48x120 #FD-9626,25914.46,label,
+L015918,2026-05-22,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",STEEL BAR 1018 2IN ROUND,25416.32,model,0.9186
+L006470,2025-04-02,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",stl tube 2in square 11 ga,25324.47,label,
+L005908,2025-03-07,North Plant,Raw Materials,Steel,Fumblecombe Metals Inc.,"Ditherstead Metals, Co.",STEEL TUBE 2IN SQUARE 11 GA P/N AT-1827 PER QUOTE 73390,25226.3,label,
+L011560,2025-11-07,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",steel plt a36 1in,25015.25,label,
+L003279,2024-11-15,South Plant,Raw Materials,Steel,Rumblemere Steel Inc.,"Ditherstead Metals, Co.",stl coil 16 ga,24949.75,label,
+L007774,2025-06-03,South Plant,Raw Materials,Steel,Fizzleholt Metals Inc.,"Ditherstead Metals, Co.",RUSH RESIN NAT,24909.93,label,
+L013202,2026-01-15,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",STL PLT A36 1/2IN #CN-1460,24387.3,model,0.7975
+L010799,2025-10-08,North Plant,Raw Materials,Steel,Hobbleholt Steel Co.,"Ditherstead Metals, Co.",STEEL BAR 1018 1IN ROUND,24292.83,label,
+L011762,2025-11-15,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",blanket order: cold rld steel coil 20 ga,23966.76,label,
+L012293,2025-12-06,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",1018 2in round (blanket),23911.2,label,
+L007747,2025-06-01,North Plant,Raw Materials,Steel,Whifflecombe Polymers Co.,"Ditherstead Metals, Co.",COLOR MASTERBATCH BLUE (BR-6389),23437.0,label,
+L005129,2025-02-03,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled steel sheet 10 ga 48x120,23429.88,label,
+L008042,2025-06-15,North Plant,Raw Materials,Steel,Whifflecombe Polymers Co.,"Ditherstead Metals, Co.",HDPE rsn plt,23383.08,label,
+L004685,2025-01-14,South Plant,Packaging,Corrugated Boxes,Quibblestead Express LLC,"Crumblefen Corrugated, Corp. / Mizzlemere Packaging, LLC","charges, 3PL hndlg in and out",23200.89,label,
+L008573,2025-07-10,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD ROLLED STL COIL 20 GA,23198.75,label,
+L005847,2025-03-04,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",see attached quote,23198.2,label,
+L001454,2024-09-02,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",stl plate a36 1in,22641.22,label,
+L005988,2025-03-11,South Plant,IT,IT Hardware,Whifflecombe Polymers Co.,Gobblegarth Technologies,color masterbatch blue,22489.5,label,
+L005532,2025-02-19,South Plant,Raw Materials,Steel,Bumblecombe Steel Inc.,"Ditherstead Metals, Co.",steel plt A36 1in #LR-5460,22461.2,label,
+L015251,2026-04-20,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rld stl she,22453.98,model,0.8532
+L015692,2026-05-12,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled stl coil 20 ga,22404.72,model,0.9416
+L009757,2025-08-29,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD ROLLED STEEL COIL 20 GA WO 67969,22337.1,label,
+L009469,2025-08-17,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",HOT ROLLED STL SHEET 7 GA 60X120,21987.0,label,
+L001176,2024-08-20,South Plant,Raw Materials,Steel,Hobbleholt Steel Co.,"Ditherstead Metals, Co.",STL BAR 1018 1IN ROUND,21894.3,label,
+L003708,2024-12-02,South Plant,Raw Materials,Steel,Hobbleholt Steel Co.,"Ditherstead Metals, Co.",WO#93262 steel bar 1018 1in round P/N AD-5071,21881.92,label,
+L012896,2026-01-02,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",WO#45474 STEEL TUBE 2IN SQUARE 11 GA,21674.58,model,0.9535
+L000863,2024-08-08,North Plant,Raw Materials,Steel,Guzzleshaw Steel Service Co.,"Ditherstead Metals, Co.",HOT RLD STEEL SHEET 7 GA 60X120 P/N CN-6928,21522.48,label,
+L016829,2026-06-29,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel bar 1018 2,21519.68,model,0.9398
+L011637,2025-11-10,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled steel coil 16 ga #FF-1674,21283.86,label,
+L010176,2025-09-15,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",wo#24691 stl tube 2in square 11 ga,21119.88,label,
+L015393,2026-04-26,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD ROLLED STEEL COIL 20 GA #NG-4026,21030.8,model,0.963
+L001992,2024-09-22,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled steel sheet,20994.87,label,
+L008377,2025-07-01,Corporate,IT,IT Hardware,Rufflemere Software Inc.,Gobblegarth Technologies,PO 74149,20771.12,label,
+L014786,2026-03-28,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled steel coil 20 ga,20740.0,model,0.9624
+L007574,2025-05-25,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",STEEL TUBE 2IN SQUARE 11 GA (AT-1827),20655.18,label,
+L001128,2024-08-19,Service Parts,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel tube 2in sq,20645.45,label,
+L011708,2025-11-13,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",1018,20627.16,label,
+L003200,2024-11-12,North Plant,Freight & Logistics,LTL,Wobblegarth Technology Solutions Corp.,"Hobblecombe Motor Freight, Inc.",parts per quote 4303,20446.58,label,
+L012311,2025-12-07,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rld steel coil 20 ga,20433.6,label,
+L000827,2024-08-07,South Plant,Raw Materials,Steel,Guzzleshaw Steel Service Co.,"Ditherstead Metals, Co.",hot rolled steel sheet 7 ga 60x120,20409.0,label,
+L010319,2025-09-19,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.","1/2in, steel plate a36 #cn-1460",20010.24,label,
+L000392,2024-07-19,Corporate,Professional Services,Temporary Labor,Picklecombe Law Group LLC,Squabbleholt Workforce Solutions,patent filing and prosecution,19589.2,label,
+L003148,2024-11-10,North Plant,Raw Materials,Steel,Rumblemere Steel Inc.,"Ditherstead Metals, Co.",COLD ROLLED STEEL C,19569.66,label,
+L012088,2025-11-28,South Plant,MRO,Lubricants & Chemicals,Muddlewold Polymers Co.,"Squabblethwaite Lubricants, LLC / Crumblethwaite Lubricants, LLC",ABS RESIN NAT,19335.36,label,
+L001312,2024-08-26,North Plant,Professional Services,Temporary Labor,Rufflefen Staffing Corp.,Squabbleholt Workforce Solutions,temp to hire conversion fee,19319.4,label,
+L007986,2025-06-13,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",BLANKET ORDER: COIL 20 GA,19169.59,label,
+L004047,2024-12-19,North Plant,Raw Materials,Steel,Guzzleshaw Steel Service Co.,"Ditherstead Metals, Co.","60x120, hot rolled steel sht 7 ga",19110.99,label,
+L016254,2026-06-06,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled steel coil 20 ga,18930.86,model,0.9624
+L004157,2024-12-24,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled steel sheet 7 ga 60x120,18926.24,label,
+L011658,2025-11-11,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",STL TUBE 2IN SQUARE 11 GA (AT-1827),18864.6,label,
+L015519,2026-05-03,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",STEEL TUBE 2IN SQUARE 11 GA,18857.25,model,0.9177
+L007486,2025-05-21,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",RUSH SHEET 7 GA 60X120 #CN-6928,18579.76,label,
+L004736,2025-01-17,North Plant,Raw Materials,Steel,Bumblecombe Steel Inc.,"Ditherstead Metals, Co.",steel plate a36 1in,18463.2,label,
+L012201,2025-12-02,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel tube 2in square 11 ga,18402.3,label,
+L003344,2024-11-18,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.","1/2IN, STL PLATE A36",18345.95,label,
+L004812,2025-01-20,Service Parts,Raw Materials,Steel,Hobbleholt Steel Co.,"Ditherstead Metals, Co.",STEEL BAR 1018 1IN ROUND,18242.5,label,
+L002448,2024-10-11,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.","round, stl bar 1",18098.08,label,
+L015392,2026-04-26,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD ROLLED STEEL COIL 16 GA,18029.93,model,0.9608
+L005802,2025-03-02,Service Parts,Packaging,Pallets & Crates,Rumblewold Wood Products Inc.,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",wooden shpg crate 48x40x36 #DH-1020,17867.0,label,
+L016015,2026-05-26,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled steel coil 20 ga,17861.65,model,0.9624
+L010199,2025-09-15,North Plant,Professional Services,Temporary Labor,Ruffleffen Staffing Corporation,Squabbleholt Workforce Solutions,TEMP LBR ASSEMBLERS WEEK END 9/15,17734.55,label,
+L013152,2026-01-12,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",STEEL TUBE 2IN SQUARE 11 GA (AT-1827),17638.01,model,0.9542
+L006436,2025-03-31,North Plant,Professional Services,Temporary Labor,Wigglewold Workforce Solutions Corp.,Squabbleholt Workforce Solutions,temporary labor machine opres 259 hrs,17603.21,label,
+L011514,2025-11-06,North Plant,MRO,Fasteners,Wigglemere Steel Inc.,"Hobblegarth Industrial Supply, Corp.",steel bar 1018 2in round P/N NW-1404,17555.19,label,
+L009035,2025-07-29,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled stl coil 20 ga,17478.24,label,
+L002038,2024-09-24,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD ROLLED STEEL COIL 20 GA,17325.78,label,
+L008970,2025-07-26,North Plant,Raw Materials,Steel,Guzzleshaw Steel Service Co.,"Ditherstead Metals, Co.",HOT ROLLED STL SHEET 7 GA 60X120 (CN-6928) ATTN RECEIVING,17100.0,label,
+L010164,2025-09-14,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled stl coil 16 ga,16976.76,label,
+L003119,2024-11-09,Corporate,IT,Telecom,Crumblewold Cloud LLC,"Muddlegarth Networks, Inc. / Tattlestead Communications",mobile phone plan mo charges nov 2024 wo 37728,16966.01,label,
+L009311,2025-08-10,North Plant,Professional Services,Temporary Labor,Gobblecombe Workforce Solutions Limited,Squabbleholt Workforce Solutions,temp labor machine operators 39 hrs,16935.69,label,
+L004878,2025-01-23,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD ROLLED STEEL COIL 20 GA,16531.35,label,
+L010550,2025-09-28,North Plant,Facilities,Janitorial Supplies,Bumblecombe Steel Inc.,Togglethwaite Paper & Supply,resin homopolymer P/N LK-6514,16395.15,label,
+L015463,2026-04-30,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled steel sheet 7 ga 60x120 p/n cn-6928,16349.88,model,0.954
+L006417,2025-03-30,Distribution Center,Professional Services,Temporary Labor,Rufflefen Staffing Corp.,Squabbleholt Workforce Solutions,TEMP LBR ASSEMBLERS WEEK ENDING 3/30,16310.79,label,
+L008653,2025-07-13,North Plant,Raw Materials,Steel,Guzzleshaw Steel Service Co.,"Ditherstead Metals, Co.",hot rolled steel sheet 10 ga 48x120,16300.06,label,
+L012785,2025-12-28,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rld stl sheet 7 ga 60x120,16267.02,label,
+L006359,2025-03-27,Service Parts,Freight & Logistics,LTL,Sizzleholt Distribution LLC,"Hobblecombe Motor Freight, Inc.",cross dock fee 298 plts,16257.57,label,
+L012740,2025-12-26,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.","ga, cold rolled steel coil 20",16154.93,label,
+L016765,2026-06-27,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD ROLLED STL COIL 16 GA #FF-1674,15964.2,model,0.9481
+L009432,2025-08-16,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",STL PLATE A36 1IN,15905.76,label,
+L013610,2026-02-03,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",stl coil 20 ga #ng-4026,15755.92,model,0.9377
+L002891,2024-10-29,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.","GA, COLD ROLLED STEEL COIL 20 #NG-4026",15697.63,label,
+L005066,2025-01-31,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel tube 2in square 11 ga,15624.0,label,
+L010834,2025-10-10,North Plant,IT,Telecom,Drizzlewick Aluminum Inc.,"Muddlegarth Networks, Inc. / Tattlestead Communications",extr 6061,15580.16,label,
+L014482,2026-03-13,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.","1in, plate A36",15565.44,model,0.7271
+L007416,2025-05-19,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled steel sheet 7 ga 60x120 (CN-6928),15452.64,label,
+L006502,2025-04-03,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel tube 2in square 11 ga WO 28901,14953.47,label,
+L001473,2024-09-02,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",steel plt A36 1/,14940.72,label,
+L006466,2025-04-01,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel tube 2in square 11 ga,14732.02,label,
+L014272,2026-03-03,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel bar 1018 2in round (NW-1404),14598.68,model,0.8339
+L004506,2025-01-06,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",tube 2in square 11 ga (AT-1827),14583.96,label,
+L010985,2025-10-15,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",GALVANIZED STL SHEET 14 GA G90 P/N HW-7573,14338.94,label,
+L008659,2025-07-14,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",STEEL PLATE A36 1IN INV 29709,14301.76,label,
+L006499,2025-04-03,South Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",stl tube 2in square 11 ga,14240.85,label,
+L006876,2025-04-22,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel bar 1018 2in round #NW-1404,14064.44,label,
+L003194,2024-11-12,Corporate,Professional Services,Temporary Labor,Rufflefen Staffing Corp.,Squabbleholt Workforce Solutions,temp labor assemblers week ending 11/12,13885.21,label,
+L008428,2025-07-04,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled steel sheet 7 ga 60x120 #cn-6928,13856.37,label,
+L006700,2025-04-13,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rld steel sheet 10 ga 48x120,13843.05,label,
+L009716,2025-08-28,Service Parts,Packaging,Corrugated Boxes,Bumblewick Box & Container LLC,"Crumblefen Corrugated, Corp. / Mizzlemere Packaging, LLC",DIE CUT MAILER BOX 12X9X3 (CG-8043),13737.42,label,
+L002005,2024-09-23,Distribution Center,Freight & Logistics,LTL,Sizzleholt Distribution LLC,"Hobblecombe Motor Freight, Inc.",pallet stg monthly Sep 232 pallets,13649.37,label,
+L003438,2024-11-22,Corporate,Professional Services,Temporary Labor,Puddlewick Staffing Inc.,Squabbleholt Workforce Solutions,contr labor,13544.92,label,
+L000266,2024-07-13,Corporate,Professional Services,Temporary Labor,Ruffleffen Staffing Corporation,Squabbleholt Workforce Solutions,temp labor assemblers week end 7/13,13514.56,label,
+L003915,2024-12-12,Corporate,Professional Services,Temporary Labor,Jumblemere Staffing Ltd.,Squabbleholt Workforce Solutions,"hours, contract lbr forklift oper 4",13492.21,label,
+L014639,2026-03-22,South Plant,Packaging,Pallets & Crates,Squabblecombe Film & Tape LLC,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",wooden shpg crate 48x40x36 (DH-1020),13441.5,model,0.9452
+L008890,2025-07-23,Service Parts,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.","GA, COLD ROLLED STEEL C",13426.62,label,
+L001425,2024-08-31,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled steel sheet 7,13426.0,label,
+L005219,2025-02-07,North Plant,Professional Services,Temporary Labor,Jumblemere Staffing Ltd.,Squabbleholt Workforce Solutions,contract labor forklift oper 314 hours,13191.42,label,
+L016150,2026-06-02,Service Parts,Packaging,Pallets & Crates,Tootlestead Film and Tape LLC OLD ACCT,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",wood pallet 48x40 GMA g,13037.92,model,0.9434
+L002145,2024-09-28,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",STEEL PLATE A36 1/2IN (CN-1460) PER QUOTE 42939,12997.55,label,
+L004536,2025-01-07,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled steel sht 7 ga 60x120,12929.65,label,
+L015991,2026-05-26,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel tube 2in square 11 ga p/n at-1827,12665.34,model,0.9571
+L001180,2024-08-21,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled stl coil 20 ga (NG-4026),12445.76,label,
+L009019,2025-07-29,North Plant,Packaging,Pallets & Crates,Tootlefen Pallet Inc.,"Togglecombe Wood Products, Inc. / Bumblewold Pallet","ispm-15, heat treated plt 48x40 (dw-1571)",12321.54,label,
+L008020,2025-06-14,Service Parts,Packaging,Corrugated Boxes,Bobblemere Packaging Inc,"Crumblefen Corrugated, Corp. / Mizzlemere Packaging, LLC",CORR BOX RSC 24X18X12 2ND REQUEST,12289.73,label,
+L004179,2024-12-24,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel tube 2in square 11 ga,12129.25,label,
+L004636,2025-01-12,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",STEEL PLATE A36 1/2IN PER QUOTE 50830,12098.22,label,
+L015668,2026-05-11,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled steel coil 20 ga #NG-4026,12037.4,model,0.963
+L011260,2025-10-26,Corporate,IT,IT Hardware,Hobblefen Distribution LLC,Gobblegarth Technologies,LCD MONITOR 27IN,11940.37,label,
+L016515,2026-06-17,North Plant,Packaging,Pallets & Crates,Tootlestead Film and Tape LLC OLD ACCT,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",wd pallet 48x40 GMA grad,11739.42,model,0.9363
+L000138,2024-07-07,North Plant,Raw Materials,Steel,Whifflecombe Polymers Co.,"Ditherstead Metals, Co.","grade, hdpe resin pellets injection p/n lm-1066",11712.13,label,
+L010605,2025-09-30,Corporate,Professional Services,Temporary Labor,Jumblemere Staffing Ltd.,Squabbleholt Workforce Solutions,STAFFING AGENCY WAREHOUSE ASSOCIATES WEEK ENDING 9/30,11668.43,label,
+L011654,2025-11-10,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rld steel coil 20 ga,11489.16,label,
+L006532,2025-04-05,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",STEEL SHEET #CN-6928,11353.65,label,
+L015681,2026-05-11,Corporate,IT,IT Hardware,Hobblefen Distribution LLC,Gobblegarth Technologies,network patch cable Cat6 10ft,11330.04,model,0.864
+L013857,2026-02-13,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",stl plt a36 1in p/n lr-5460,11271.96,model,0.9167
+L006175,2025-03-19,Distribution Center,Packaging,Corrugated Boxes,Togglecombe Wood Products Inc.,"Crumblefen Corrugated, Corp. / Mizzlemere Packaging, LLC",PLASTIC PALLET 48X40 NESTABLE P/N FE-4184,11200.92,label,
+L007559,2025-05-24,Distribution Center,Professional Services,Temporary Labor,Jumblemere Staffing Ltd.,Squabbleholt Workforce Solutions,temp labor machine opers 146 hrs per quote 50703,11050.58,label,
+L004863,2025-01-22,Service Parts,Professional Services,Temporary Labor,Bobblegarth Accounting Inc.,Squabbleholt Workforce Solutions,MGMT CNSLTG,11027.73,label,
+L010521,2025-09-27,South Plant,IT,Telecom,Noodlegarth Systems Ltd.,"Muddlegarth Networks, Inc. / Tattlestead Communications",BACKUP SOFTWARE LIC 247 SERVERS,10875.26,label,
+L001083,2024-08-16,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",1018 #NW-1404,10588.68,label,
+L007960,2025-06-11,Distribution Center,Packaging,Stretch Film & Tape,Mizzlemere Packaging LLC,"Squabblecombe Film & Tape, LLC / Giggleshaw Packaging, Co.",corr box RSC 18x12x10,10585.96,label,
+L005914,2025-03-07,North Plant,Raw Materials,Steel,Rumblefen Alloys Inc.,"Ditherstead Metals, Co.",aluminum bar 6061 1in round P/N WP-1349,10254.64,label,
+L016621,2026-06-21,North Plant,Packaging,Pallets & Crates,Tootlestead Film and Tape LLC OLD ACCT,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",WOOD PALLET 48X40,10238.8,model,0.9562
+L003158,2024-11-10,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled steel coil 20 ga,10200.19,label,
+L007844,2025-06-06,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",SHT 10 GA 48X120,10164.28,label,
+L006717,2025-04-14,Distribution Center,Packaging,Pallets & Crates,Tootlestead Film and Tape LLC OLD ACCT,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",monthly charge,10108.03,label,
+L016003,2026-05-26,Service Parts,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.","60x120, hot rld steel sheet 7 ga (CN-6928)",10074.35,model,0.9436
+L003432,2024-11-21,North Plant,Professional Services,Temporary Labor,Bristlecombe Workforce Solutions Inc.,Squabbleholt Workforce Solutions,"11/21, TEMP LABOR ASSEMBLERS WEEK ENDING",10068.12,label,
+L008762,2025-07-18,Distribution Center,Professional Services,Temporary Labor,Ruffleffen Staffing Corporation,Squabbleholt Workforce Solutions,temp labor assemblers week ending 7/18,9955.94,label,
+L006559,2025-04-06,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rld stl coil 20 ga #NG-4026,9906.75,label,
+L000791,2024-08-06,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",invoice 46985,9900.6,label,
+L011539,2025-11-07,Corporate,Professional Services,Temporary Labor,Jumblemere Staffing Ltd.,Squabbleholt Workforce Solutions,STAFFING AGENCY WAREHOUSE ASSOCIATES WEEK ENDING 11/7,9659.18,label,
+L006938,2025-04-25,North Plant,Raw Materials,Steel,Fizzleholt Metals Inc.,"Ditherstead Metals, Co.",services rendered,9590.85,label,
+L001490,2024-09-03,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled steel coil 16 ga,9536.18,label,
+L007339,2025-05-15,South Plant,MRO,Safety & PPE,Drizzlemere Heating & Cooling Corp.,Bobblefen Industrial Supply,hvac air filter repl service,9454.38,label,
+L009156,2025-08-04,North Plant,Professional Services,Temporary Labor,Gobblecombe Workforce Solutions Limited,Squabbleholt Workforce Solutions,temp to hire conversion fee,9371.83,label,
+L009734,2025-08-28,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rld steel coi,9330.38,label,
+L007699,2025-05-30,Corporate,Professional Services,Temporary Labor,Puddlewick Staffing Inc.,Squabbleholt Workforce Solutions,invoice 98479,9285.12,label,
+L009405,2025-08-15,Distribution Center,Packaging,Pallets & Crates,Tootlestead Film and Tape LLC OLD ACCT,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",rush wood pallet 48x40 gma grade a p/n cd-3090,9215.79,label,
+L013112,2026-01-11,Service Parts,Packaging,Corrugated Boxes,Kibbleholt Packaging Supply Inc.,"Crumblefen Corrugated, Corp. / Mizzlemere Packaging, LLC",corrugated box RSC 16x16x16 WO 6268,9154.56,model,0.923
+L010280,2025-09-18,South Plant,Professional Services,Temporary Labor,Rufflefen Staffing Corp.,Squabbleholt Workforce Solutions,WO#32618 HOU,9122.64,label,
+L008326,2025-06-29,South Plant,Professional Services,Temporary Labor,Crumblemere Workforce Solutions Co.,Squabbleholt Workforce Solutions,TEMP LBR ASSEMBLERS W,9103.05,label,
+L004505,2025-01-06,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",stl plt A36 1in,9053.52,label,
+L006999,2025-04-27,Corporate,Professional Services,Temporary Labor,Rufflefen Staffing Corp.,Squabbleholt Workforce Solutions,services rendered,9049.1,label,
+L006617,2025-04-09,Service Parts,MRO,Lubricants & Chemicals,Tootleholt General Supply LLC,"Squabblethwaite Lubricants, LLC / Crumblethwaite Lubricants, LLC",PO RELEASE - GEAR O,9040.32,label,
+L011044,2025-10-18,North Plant,Raw Materials,Steel,Guzzleshaw Steel Service Co.,"Ditherstead Metals, Co.","G90, galvanized steel sheet 14 ga",9009.0,label,
+L006929,2025-04-25,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel tube 2in square 11 ga (at-1827),8924.5,label,
+L006486,2025-04-02,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rolled steel seet 7 ga 60x120 #CN-6928,8919.06,label,
+L010905,2025-10-12,Service Parts,IT,IT Hardware,Tumblemere Cloud Co.,Gobblegarth Technologies,BLANKET ORDER:,8849.52,label,
+L016173,2026-06-03,South Plant,Packaging,Pallets & Crates,Tootlestead Film and Tape LLC OLD ACCT,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",WOOD PALLET 48X40 GMA GRADE B (WD-2678),8838.9,model,0.9589
+L003221,2024-11-13,North Plant,Professional Services,Temporary Labor,Bristlecombe Workforce Solutions Inc.,Squabbleholt Workforce Solutions,temporary lbr machine,8819.1,label,
+L012698,2025-12-24,North Plant,Packaging,Corrugated Boxes,Jigglecombe Packaging Corp.,"Crumblefen Corrugated, Corp. / Mizzlemere Packaging, LLC",DIE CUT MLR BOX 12X9X3 (CG-8043),8800.4,label,
+L010644,2025-10-02,North Plant,Professional Services,Temporary Labor,Gobblecombe Workforce Solutions Limited,Squabbleholt Workforce Solutions,TEMP LBR,8755.71,label,
+L015444,2026-04-29,North Plant,Packaging,Pallets & Crates,Tootlestead Film and Tape LLC OLD ACCT,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",PLASTIC PLT 48X40 NESTABLE (FE-4184) ATTN RECEIVING,8579.25,model,0.9396
+L012961,2026-01-04,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",steel coil #ng-4026,8472.1,model,0.9398
+L004939,2025-01-26,North Plant,Packaging,Corrugated Boxes,Bobblemere Packaging Inc,"Crumblefen Corrugated, Corp. / Mizzlemere Packaging, LLC",CORRUGATED PAD 40X48 ATTN RECEIVING,8439.48,label,
+L000389,2024-07-19,Corporate,Professional Services,Temporary Labor,Crumblemere Workforce Solutions Co.,Squabbleholt Workforce Solutions,CONTRACT LABOR FORKLIFT OPERATOR 123 HRS,8390.82,label,
+L010314,2025-09-19,South Plant,MRO,Safety & PPE,Ditherstead Metals Co.,Bobblefen Industrial Supply,PO release - hot rolled steel sht 7 ga 60x120,8385.06,label,
+L015313,2026-04-23,Corporate,IT,Telecom,Bristlestead Telecom LLC,"Muddlegarth Networks, Inc. / Tattlestead Communications",WIRELESS PLAN 31 LINES WO 64916,8381.94,model,0.8594
+L005607,2025-02-23,South Plant,Packaging,Stretch Film & Tape,Tootleholt General Supply LLC,"Squabblecombe Film & Tape, LLC / Giggleshaw Packaging, Co.",stretch film 18in 80 gauge case of 4,8275.26,label,
+L004360,2024-12-31,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",TUBE 2IN SQUARE 11 GA #AT-1827 INV 99957,8244.0,label,
+L001427,2024-08-31,Service Parts,Packaging,Corrugated Boxes,Bobblemere Packaging Inc,"Crumblefen Corrugated, Corp. / Mizzlemere Packaging, LLC",corr box rsc 18x12x10,8226.3,label,
+L006428,2025-03-31,North Plant,Packaging,Pallets & Crates,Squabblecombe Film & Tape LLC,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",WOODEN SHIPPING CRATE 48X40X36 #DH-1020,8223.15,label,
+L008525,2025-07-08,Corporate,Professional Services,Temporary Labor,Rufflefen Staffing Corp.,Squabbleholt Workforce Solutions,WO#60274 CONTR LABOR FORKLIFT OPERATOR 252 HOURS,8139.21,label,
+L015789,2026-05-16,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",COLD ROLLED STEEL COIL 20 GA #NG-4026,8137.5,model,0.963
+L013169,2026-01-13,Corporate,IT,Telecom,Crumbleshaw Networks,"Muddlegarth Networks, Inc. / Tattlestead Communications",CONFERENCE BRIDGE SVC,8051.46,model,0.8406
+L014074,2026-02-22,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rolled steel coil 20 ga (ng-4026),7956.15,model,0.9629
+L013875,2026-02-13,North Plant,Packaging,Corrugated Boxes,Kibbleholt Packaging Supply Inc.,"Crumblefen Corrugated, Corp. / Mizzlemere Packaging, LLC",double wall c,7911.0,model,0.8058
+L009161,2025-08-04,South Plant,IT,Telecom,Dithermere Networks Inc.,"Muddlegarth Networks, Inc. / Tattlestead Communications",MPLS ntwk circuit plant link,7854.59,label,
+L008737,2025-07-17,Distribution Center,Professional Services,Temporary Labor,Jumblemere Staffing Ltd.,Squabbleholt Workforce Solutions,TEMP LABOR A,7821.89,label,
+L011197,2025-10-24,Corporate,Professional Services,Temporary Labor,Crumblemere Workforce Solutions Co.,Squabbleholt Workforce Solutions,"10/24, staffing age",7817.2,label,
+L011885,2025-11-20,South Plant,Professional Services,Temporary Labor,Crumblemere Workforce Solutions Co.,Squabbleholt Workforce Solutions,temp lbr assemblers week end 11/20,7812.1,label,
+L007901,2025-06-08,South Plant,Professional Services,Temporary Labor,Puddlewick Staffing Inc.,Squabbleholt Workforce Solutions,staffing agency warehouse assoc week ending 6/8,7802.11,label,
+L008472,2025-07-05,Corporate,Professional Services,Temporary Labor,Rufflefen Staffing Corp.,Squabbleholt Workforce Solutions,staffing agency warehouse assoc week ending 7/5,7762.01,label,
+L009368,2025-08-13,Distribution Center,Packaging,Pallets & Crates,Tootlestead Film and Tape LLC OLD ACCT,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",wood plt 48x40 gma grade a,7675.95,label,
+L003242,2024-11-14,South Plant,Raw Materials,Steel,Puddlefen Polymers Inc.,"Ditherstead Metals, Co.",BLANKET ORDER: PP,7646.6,label,
+L015791,2026-05-17,Service Parts,Packaging,Corrugated Boxes,Kibbleholt Packaging Supply Inc.,"Crumblefen Corrugated, Corp. / Mizzlemere Packaging, LLC",per agreement,7559.21,model,0.6347
+L006093,2025-03-16,North Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",STEEL TUBE 2IN SQUARE 11 GA,7544.98,label,
+L012726,2025-12-26,Corporate,IT,IT Hardware,Scuttlecombe Technology Solutions,Gobblegarth Technologies,server memory module 32GB DDR4,7536.76,label,
+L007887,2025-06-08,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",steel plate A36 1in,7445.06,label,
+L002771,2024-10-24,Service Parts,Packaging,Corrugated Boxes,Bobblemere Packaging Inc,"Crumblefen Corrugated, Corp. / Mizzlemere Packaging, LLC",corrugated box rsc 24x18x12 (ww-5838) attn receiving,7422.66,label,
+L005099,2025-02-01,Service Parts,Packaging,Pallets & Crates,Tootlestead Film and Tape LLC OLD ACCT,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",wood pallet 48x40 GMA grade A (CD-3090),7395.08,label,
+L005492,2025-02-18,South Plant,Professional Services,Temporary Labor,Crumblemere Workforce Solutions Co.,Squabbleholt Workforce Solutions,blanket PO release,7374.27,label,
+L012670,2025-12-23,North Plant,Packaging,Pallets & Crates,Tootlestead Film and Tape LLC OLD ACCT,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",WOOD PALLET 48X40 GMA GRADE A,7356.3,label,
+L002347,2024-10-07,Corporate,Professional Services,Temporary Labor,Crumblemere Workforce Solutions Co.,Squabbleholt Workforce Solutions,TEMP TO HIRE CONVERSION FEE - AS PER CONTRACT,7350.74,label,
+L015134,2026-04-14,North Plant,Packaging,Pallets & Crates,Tootlefen Pallet Inc.,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",heat treated pallet 48x40 ISPM-15,7339.24,model,0.9539
+L004447,2025-01-03,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",hot rld steel sheet 7 ga 60x120,7328.43,label,
+L008778,2025-07-18,South Plant,MRO,Lubricants & Chemicals,Tootlewick Distribution Inc.,"Squabblethwaite Lubricants, LLC / Crumblethwaite Lubricants, LLC",blanket order: gear oil iso 220 5 gal #mf-1565,7268.8,label,
+L016822,2026-06-29,South Plant,Raw Materials,Steel,Wigglemere Steel Inc.,"Ditherstead Metals, Co.",cold rld steel coil 2,7233.45,model,0.9393
+L008237,2025-06-25,North Plant,Packaging,Pallets & Crates,Nibblemere Wood Products,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",monthly charge,7068.68,label,
+L012335,2025-12-08,North Plant,Raw Materials,Steel,Wobblestead Metals LLC,"Ditherstead Metals, Co.",steel plate A36 1in #LR-5460,7038.92,label,
+L010667,2025-10-03,Corporate,IT,IT Hardware,Tumblestead Technology Co.,Gobblegarth Technologies,lptp computer 15in 32gb 1tb,6970.0,label,
+L004424,2025-01-02,Service Parts,Packaging,Corrugated Boxes,Kibbleholt Packaging Supply Inc.,"Crumblefen Corrugated, Corp. / Mizzlemere Packaging, LLC",double wall corr bo,6956.0,label,
+L014300,2026-03-04,Distribution Center,Packaging,Pallets & Crates,Rumblewold Wood Products Inc.,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",wooden shipping crate 48x40x36 #dh-1020 per quote 25283,6920.44,model,0.9416
+L001165,2024-08-20,North Plant,Raw Materials,Steel,Guzzleshaw Steel Service Co.,"Ditherstead Metals, Co.",hot rolled steel sheet 7 ga 60x120,6861.86,label,
+L014712,2026-03-25,South Plant,Packaging,Corrugated Boxes,Jigglecombe Packaging Corp.,"Crumblefen Corrugated, Corp. / Mizzlemere Packaging, LLC",CORRUGATED BOX RSC 16X16X16,6837.72,model,0.8143
+L007662,2025-05-29,Corporate,Professional Services,Temporary Labor,Picklecombe Law Group LLC,Squabbleholt Workforce Solutions,RUSH LEGAL SERVICES,6808.64,label,
+L004657,2025-01-13,North Plant,Professional Services,Temporary Labor,Ruffleffen Staffing Corporation,Squabbleholt Workforce Solutions,temp lbr assemblers wk end 1/13,6802.88,label,
+L011136,2025-10-21,Corporate,Professional Services,Temporary Labor,Rufflefen Staffing Corp.,Squabbleholt Workforce Solutions,STAFFING AGENCY WAREHOUSE ASSOC WEEK ENDING 10/21,6801.87,label,
+L016618,2026-06-21,Corporate,IT,IT Hardware,Snuffleholt Computer Systems Corp.,Gobblegarth Technologies,network switch 48 port,6778.28,model,0.925
+L014474,2026-03-13,North Plant,Packaging,Pallets & Crates,Tootlestead Film and Tape LLC OLD ACCT,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",WOOD PALLET PER QUOTE 62163,6744.05,model,0.9191
+L008161,2025-06-21,North Plant,IT,IT Hardware,Snuffleholt Computer Systems Corp.,Gobblegarth Technologies,services rendered,6712.96,label,
+L007403,2025-05-18,South Plant,Packaging,Pallets & Crates,Tootlestead Film and Tape LLC OLD ACCT,"Togglecombe Wood Products, Inc. / Bumblewold Pallet",wd plt 48x40 GMA grade A,6692.32,label,
+L007947,2025-06-11,North Plant,Packaging,Stretch Film & Tape,Tooxleholt General Supply LLC.,"Squabblecombe Film & Tape, LLC / Giggleshaw Packaging, Co.",CTN SEALING TAPE 3IN TAN CASE OF 24,6691.86,label,
+L001279,2024-08-25,Corporate,Professional Services,Temporary Labor,Jumblemere Staffing Ltd.,Squabbleholt Workforce Solutions,CONTR LABOR FORKLIFT OPER 349 HOURS,6650.59,label,
+L005796,2025-03-02,Corporate,Professional Services,Temporary Labor,Crumblemere Workforce Solutions Co.,Squabbleholt Workforce Solutions,TEMPORARY LBR MACHINE OPERATORS 266 HRS,6633.19,label,
+L007399,2025-05-17,North Plant,IT,IT Hardware,Snuffleholt Computer Systems Corp.,Gobblegarth Technologies,"PORT, NETWORK SWITCH 48 #GM-7293",6627.2,label,

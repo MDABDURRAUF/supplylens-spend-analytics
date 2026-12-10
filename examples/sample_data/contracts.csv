@@ -1,0 +1,21 @@
+contract_id,category,subcategory,vendor_name,start_date,end_date
+C-001,MRO,Fasteners,"Hobblegarth Industrial Supply, Corp.",2023-10-01,
+C-002,MRO,Safety & PPE,Bobblefen Industrial Supply,2024-11-01,
+C-003,MRO,Lubricants & Chemicals,"Squabblethwaite Lubricants, LLC",2024-11-01,
+C-004,MRO,Lubricants & Chemicals,"Crumblethwaite Lubricants, LLC",2024-11-01,
+C-005,Packaging,Corrugated Boxes,"Crumblefen Corrugated, Corp.",2024-02-01,
+C-006,Packaging,Corrugated Boxes,"Mizzlemere Packaging, LLC",2024-02-01,
+C-007,Packaging,Stretch Film & Tape,"Squabblecombe Film & Tape, LLC",2025-02-01,
+C-008,Packaging,Stretch Film & Tape,"Giggleshaw Packaging, Co.",2025-02-01,
+C-009,Packaging,Pallets & Crates,"Togglecombe Wood Products, Inc.",2025-02-01,
+C-010,Packaging,Pallets & Crates,Bumblewold Pallet,2025-02-01,
+C-011,Raw Materials,Steel,"Ditherstead Metals, Co.",2023-09-01,
+C-012,IT,IT Hardware,Gobblegarth Technologies,2025-03-01,
+C-013,Facilities,Janitorial Supplies,Togglethwaite Paper & Supply,2024-05-01,
+C-014,Freight & Logistics,LTL,"Hobblecombe Motor Freight, Inc.",2023-09-01,2026-01-31
+C-015,Freight & Logistics,Parcel,Waddlecombe Courier,2023-10-01,
+C-016,Professional Services,Temporary Labor,Squabbleholt Workforce Solutions,2024-06-01,2025-11-30
+C-017,Office & Admin,Office Supplies,"Tootlegarth Stationers, Inc.",2025-01-01,
+C-018,Office & Admin,Office Supplies,"Tattlemere Office Products, Inc.",2025-01-01,
+C-019,IT,Telecom,"Muddlegarth Networks, Inc.",2023-10-01,
+C-020,IT,Telecom,Tattlestead Communications,2023-10-01,

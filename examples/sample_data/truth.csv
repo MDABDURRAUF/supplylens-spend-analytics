@@ -1,0 +1,1201 @@
+line_id,true_vendor_id,true_vendor,true_category,true_subcategory,true_off_contract,true_premium_amount,uom_error,vague_description
+L000008,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L000058,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L000084,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L000102,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L000113,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L000116,V-0280,Tattlemere Office Products Inc.,Office & Admin,Print & Marketing,0,0.0,0,0
+L000120,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L000128,V-0044,Gobblestead Safety Products Co.,MRO,Safety & PPE,0,0.0,0,0
+L000150,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L000177,V-0270,Crumblewick Accounting LLC,Professional Services,Audit & Tax,0,0.0,0,0
+L000191,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L000197,V-0065,Twiddlegarth Film & Tape Inc.,Packaging,Stretch Film & Tape,0,0.0,0,0
+L000201,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L000244,V-0237,Sizzleholt Distribution LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L000252,V-0205,Jumblegarth Transport,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L000281,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L000295,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L000310,V-0254,Guzzlemere Partners Corp.,Professional Services,Consulting,0,0.0,0,0
+L000316,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L000320,V-0036,Dithercombe Industrial Supply Inc.,MRO,Bearings & Power Transmission,0,94.23,0,0
+L000348,V-0237,Sizzleholt Distribution LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L000388,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L000409,V-0216,Puddlethwaite Motor Freight Corp.,Freight & Logistics,LTL,1,0.0,0,0
+L000412,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L000443,V-0322,Drizzlemore Heating & Cooling LLC,Facilities,Utilities,0,0.0,0,0
+L000451,V-0288,Wigglecombe Marketing Group Corp.,Office & Admin,Print & Marketing,0,0.0,0,0
+L000452,V-0122,Tumblemere Cloud Co.,IT,Software & Subscriptions,0,0.0,0,0
+L000462,V-0015,Bumbleshaw Fastener Co.,MRO,Fasteners,1,52.71,0,0
+L000486,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L000516,V-0327,Tootleholt General Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L000562,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L000564,V-0098,Fizzleholt Metals Inc.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L000572,V-0156,Gigglewold Property Services Ltd.,Facilities,Building Services,0,0.0,0,0
+L000581,V-0115,Snuffleholt Computer Systems Corp.,IT,IT Hardware,0,0.0,0,0
+L000594,V-0206,Noodlecombe Trucking Co.,Freight & Logistics,Truckload,0,0.0,0,0
+L000596,V-0207,Scuttleshaw Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L000601,V-0328,Bristlegarth Distribution,MRO,Electrical Supplies,0,0.0,0,0
+L000611,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L000620,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L000624,V-0326,Tootlewick Distribution Inc.,MRO,Electrical Supplies,0,0.0,0,1
+L000657,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L000660,V-0092,Hobbleholt Steel Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L000666,V-0160,Drizzlewold Landscaping Inc.,Facilities,Building Services,0,0.0,0,0
+L000669,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,1
+L000670,V-0206,Noodlecombe Trucking Co.,Freight & Logistics,Truckload,0,0.0,0,0
+L000686,V-0325,Hobblefen Distribution LLC,MRO,Safety & PPE,0,0.0,0,0
+L000699,V-0108,Gigglecombe Plastics Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L000701,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L000707,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L000708,V-0194,Kibblestead Environmental Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L000710,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L000714,V-0324,Jumbleshaw Industrial Supply LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L000717,V-0122,Tumblemere Cloud Co.,IT,Software & Subscriptions,0,0.0,0,0
+L000737,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L000776,V-0324,Jumbleshaw Industrial Supply LLC,Packaging,Labels,0,0.0,0,0
+L000790,V-0327,Tootleholt General Supply LLC,Office & Admin,Office Supplies,0,0.0,0,0
+L000796,V-0167,Drizzlemere Heating & Cooling Corp.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L000816,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L000819,V-0022,Fiddlefen Automation Inc.,MRO,Electrical Supplies,0,0.0,0,0
+L000872,V-0166,Nibbleholt Mechanical Co.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L000884,V-0150,Gobblethwaite Janitorial Supply,Facilities,Janitorial Supplies,1,0.0,0,0
+L000886,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L000889,V-0322,Drizzlemore Heating & Cooling LLC,Facilities,HVAC & Building Repair,0,0.0,0,0
+L000919,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L000924,V-0011,Nibblestead Fastener LLC,MRO,Fasteners,1,0.0,0,0
+L000952,V-0070,Gobblewick Label & Print,Packaging,Labels,0,555.52,0,0
+L000959,V-0328,Bristlegarth Distribution,MRO,Electrical Supplies,0,0.0,0,0
+L000996,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L001015,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L001024,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L001032,V-0253,Sizzlewick Advisory Group,Professional Services,Consulting,0,0.0,0,0
+L001038,V-0099,Drizzlewick Aluminum Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L001049,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L001060,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L001066,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L001091,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L001111,V-0325,Hobblefen Distribution LLC,MRO,Safety & PPE,0,0.0,0,0
+L001118,V-0007,Picklemere Bearing & Drive LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L001122,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L001124,V-0327,Tootleholt General Supply LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L001137,V-0157,Gobblefen Landscaping LLC,Facilities,Building Services,0,0.0,0,0
+L001144,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,1648.35,0,0
+L001156,V-0285,Puddlegarth Office Products,Office & Admin,Office Supplies,0,23.91,0,0
+L001166,V-0007,Picklemere Bearing & Drive LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L001171,V-0026,Fizzlestead Tool & Abrasive Co.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L001181,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L001203,V-0037,Fumblestead Safety Supply,MRO,Safety & PPE,0,0.0,0,0
+L001208,V-0179,Dithershaw Power & Light Inc.,Facilities,Utilities,0,0.0,0,0
+L001212,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L001235,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L001251,V-0245,Fiddlecombe Legal Partners Inc.,Professional Services,Legal,0,0.0,0,0
+L001259,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,0
+L001264,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L001285,V-0288,Wigglecombe Marketing Group Corp.,Office & Admin,Print & Marketing,0,0.0,0,0
+L001317,V-0083,Muddlefen Pallet & Crate Inc.,Packaging,Stretch Film & Tape,0,0.0,0,0
+L001318,V-0012,Quibblecombe Bolt & Screw LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L001331,V-0326,Tootlewick Distribution Inc.,MRO,Cutting Tools & Abrasives,0,67.74,0,0
+L001341,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L001370,V-0288,Wigglecombe Marketing Group Corp.,Office & Admin,Print & Marketing,0,0.0,0,0
+L001393,V-0026,Fizzlestead Tool & Abrasive Co.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L001402,V-0327,Tootleholt General Supply LLC,Packaging,Labels,0,0.0,0,0
+L001420,V-0066,Giggleholt Packaging Inc.,Packaging,Stretch Film & Tape,0,0.0,0,0
+L001450,V-0062,Squabblecombe Film & Tape LLC,Packaging,Pallets & Crates,0,0.0,0,0
+L001491,V-0275,Gigglethwaite Tax & Audit Co.,Professional Services,Audit & Tax,0,0.0,0,0
+L001499,V-0186,Kibbleshaw Security Co.,Facilities,Security,0,0.0,0,0
+L001501,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,1
+L001502,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L001507,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L001532,V-0205,Jumblegarth Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L001552,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L001554,V-0012,Quibblecombe Bolt & Screw LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L001559,V-0273,Bumbleholt CPA Group Corp.,Professional Services,Audit & Tax,0,0.0,0,0
+L001570,V-0327,Tootleholt General Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L001580,V-0264,Jumblemere Staffing Ltd.,Professional Services,Temporary Labor,1,0.0,0,0
+L001599,V-0132,Tattlestead Communications,IT,Telecom,0,0.0,0,0
+L001608,V-0085,Mizzlestead Pallet & Crate Inc.,Packaging,Pallets & Crates,0,103.17,0,0
+L001618,V-0323,Twiddleshaw General Supply LLC,IT,IT Hardware,0,0.0,0,0
+L001656,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L001668,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L001703,V-0001,Waddlestead Power Transmission LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L001706,V-0237,Sizzleholt Distribution LLC,Freight & Logistics,Warehousing,0,0.0,0,1
+L001714,V-0205,Jumblegarth Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L001727,V-0324,Jumbleshaw Industrial Supply LLC,MRO,Safety & PPE,0,0.0,0,0
+L001731,V-0327,Tootleholt General Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L001734,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,46.12,0,0
+L001739,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L001755,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L001810,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L001817,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L001818,V-0172,Drizzlegarth Heating & Cooling Co.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L001823,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L001832,V-0001,Waddlestead Power Transmission LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L001842,V-0205,Jumblegarth Transport,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L001850,V-0326,Tootlewick Distribution Inc.,MRO,Lubricants & Chemicals,0,0.0,0,0
+L001854,V-0156,Gigglewold Property Services Ltd.,Facilities,Building Services,0,0.0,0,0
+L001860,V-0254,Guzzlemere Partners Corp.,Professional Services,Consulting,0,0.0,0,0
+L001871,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L001883,V-0212,Ditherholt Transport LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L001892,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L001893,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L001918,V-0139,Wobblegarth Technology Solutions Corp.,IT,IT Services,0,0.0,0,0
+L001924,V-0070,Gobblewick Label & Print,Packaging,Labels,0,0.0,0,0
+L001962,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L001995,V-0194,Kibblestead Environmental Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L002013,V-0036,Dithercombe Industrial Supply Inc.,MRO,Bearings & Power Transmission,0,22.09,0,0
+L002018,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L002021,V-0132,Tattlestead Communications,IT,Telecom,0,0.0,0,0
+L002044,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L002049,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L002052,V-0265,Crumblemere Workforce Solutions Co.,Professional Services,Temporary Labor,1,0.0,0,0
+L002058,V-0076,Gobbleshaw Label & Print LLC,Packaging,Labels,0,98.25,0,0
+L002060,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L002096,V-0151,Fizzlegarth Sanitary Supply Co.,Facilities,Janitorial Supplies,1,5.01,0,0
+L002104,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L002108,V-0229,Squabblewick Forwarding,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L002111,V-0100,Tattlecombe Alloys,Raw Materials,Aluminum,0,4598.19,0,0
+L002137,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L002139,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L002160,V-0324,Jumbleshaw Industrial Supply LLC,Packaging,Labels,0,0.0,0,0
+L002165,V-0003,Drizzlestead Power Transmission LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L002179,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L002214,V-0040,Mizzlefen Safety Supply LLC,MRO,Safety & PPE,0,0.0,0,0
+L002231,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L002254,V-0026,Fizzlestead Tool & Abrasive Co.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L002271,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L002295,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L002297,V-0263,Rufflefen Staffing Corp.,Professional Services,Temporary Labor,1,0.0,0,0
+L002316,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L002335,V-0320,Guzzlehalt Technology Solutions Corp.,IT,IT Services,0,0.0,0,0
+L002360,V-0212,Ditherholt Transport LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L002388,V-0160,Drizzlewold Landscaping Inc.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L002392,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L002425,V-0254,Guzzlemere Partners Corp.,Professional Services,Consulting,0,0.0,0,1
+L002432,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L002438,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L002439,V-0055,Mizzlemere Packaging LLC,Packaging,Corrugated Boxes,0,0.0,0,0
+L002445,V-0143,Fiddlestead Technology Solutions LLC,IT,IT Services,0,0.0,0,1
+L002470,V-0029,Tattleshaw Cutting Tools Inc.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L002492,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L002530,V-0280,Tattlemere Office Products Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L002537,V-0253,Sizzlewick Advisory Group,Professional Services,Consulting,0,0.0,0,0
+L002544,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L002554,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L002562,V-0327,Tootleholt General Supply LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L002566,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L002568,V-0325,Hobblefen Distribution LLC,MRO,Safety & PPE,0,0.0,0,0
+L002589,V-0280,Tattlemere Office Products Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L002590,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L002600,V-0327,Tootleholt General Supply LLC,Packaging,Labels,0,0.0,0,0
+L002604,V-0327,Tootleholt General Supply LLC,IT,IT Hardware,0,0.0,0,0
+L002615,V-0270,Crumblewick Accounting LLC,Professional Services,Audit & Tax,0,0.0,0,0
+L002625,V-0055,Mizzlemere Packaging LLC,Packaging,Corrugated Boxes,0,0.0,0,0
+L002642,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L002647,V-0178,Nibblewold Power & Light Ltd.,Facilities,Utilities,0,0.0,0,0
+L002682,V-0318,Fiddlethwoite Waste Services Corp.,Facilities,Utilities,0,0.0,0,0
+L002710,V-0158,Kibblemere Landscaping Inc.,Facilities,Building Services,0,0.0,0,0
+L002732,V-0270,Crumblewick Accounting LLC,Professional Services,Audit & Tax,0,0.0,0,0
+L002752,V-0150,Gobblethwaite Janitorial Supply,Facilities,Janitorial Supplies,1,0.0,0,0
+L002755,V-0299,Picklewick Hospitality,Office & Admin,Travel & Events,0,0.0,0,0
+L002766,V-0325,Hobblefen Distribution LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L002798,V-0238,Snufflecombe Warehousing LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L002824,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L002828,V-0205,Jumblegarth Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L002838,V-0205,Jumblegarth Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L002839,V-0196,Nibblecombe Recycling Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L002858,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L002867,V-0044,Gobblestead Safety Products Co.,MRO,Safety & PPE,0,7.44,0,0
+L002870,V-0264,Jumblemere Staffing Ltd.,Professional Services,Temporary Labor,1,0.0,0,0
+L002882,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L002893,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L002908,V-0323,Twiddleshaw General Supply LLC,MRO,Bearings & Power Transmission,0,32.55,0,0
+L002934,V-0222,Quibblestead Express LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L002936,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L002942,V-0298,Wafflemere Event Services,Office & Admin,Office Supplies,0,34.55,0,0
+L002948,V-0280,Tattlemere Office Products Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L002980,V-0010,Fumblethwaite Fastener Corp.,MRO,Fasteners,1,0.0,0,0
+L003002,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L003004,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,0
+L003024,V-0323,Twiddleshaw General Supply LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L003034,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L003042,V-0070,Gobblewick Label & Print,Packaging,Labels,0,132.47,0,0
+L003048,V-0083,Muddlefen Pallet & Crate Inc.,Packaging,Stretch Film & Tape,0,0.0,0,0
+L003073,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L003079,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L003080,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L003092,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L003097,V-0325,Hobblefen Distribution LLC,IT,IT Hardware,0,0.0,0,0
+L003104,V-0306,Kibblegarth Logistics,Freight & Logistics,Warehousing,0,0.0,0,1
+L003138,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,1
+L003151,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,1
+L003180,V-0327,Tootleholt General Supply LLC,Packaging,Labels,0,0.0,0,0
+L003202,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L003217,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L003245,V-0160,Drizzlewold Landscaping Inc.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L003259,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L003294,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L003298,V-0193,Fiddlethwaite Waste Services Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L003299,V-0297,Wafflestead Event Services,Office & Admin,Travel & Events,0,0.0,0,1
+L003302,V-0229,Squabblewick Forwarding,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L003303,V-0327,Tootleholt General Supply LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L003307,V-0327,Tootleholt General Supply LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L003316,V-0122,Tumblemere Cloud Co.,IT,Software & Subscriptions,0,0.0,0,0
+L003329,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L003330,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L003334,V-0029,Tattleshaw Cutting Tools Inc.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L003346,V-0100,Tattlecombe Alloys,Raw Materials,Aluminum,0,1408.81,0,0
+L003361,V-0257,Tumblewold Partners,Professional Services,Consulting,0,0.0,0,0
+L003371,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L003372,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L003406,V-0071,Whiffleholt Packaging LLC,Packaging,Labels,0,0.0,0,0
+L003407,V-0101,Fizzleshaw Aluminum,Raw Materials,Resins & Plastics,0,0.0,0,0
+L003456,V-0064,Tootlestead Film & Tape LLC,Packaging,Pallets & Crates,0,0.0,0,0
+L003458,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L003510,V-0139,Wobblegarth Technology Solutions Corp.,IT,Software & Subscriptions,0,0.0,0,0
+L003524,V-0280,Tattlemere Office Products Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L003532,V-0099,Drizzlewick Aluminum Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L003555,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L003560,V-0085,Mizzlestead Pallet & Crate Inc.,Packaging,Pallets & Crates,0,528.97,0,0
+L003564,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L003566,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,1
+L003579,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L003587,V-0070,Gobblewick Label & Print,Packaging,Labels,0,0.0,0,0
+L003615,V-0297,Wafflestead Event Services,Office & Admin,Travel & Events,0,0.0,0,0
+L003634,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L003645,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L003654,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L003664,V-0122,Tumblemere Cloud Co.,IT,Software & Subscriptions,0,0.0,0,0
+L003668,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L003674,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,2532.79,0,0
+L003682,V-0083,Muddlefen Pallet & Crate Inc.,Packaging,Stretch Film & Tape,0,0.0,0,0
+L003688,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L003701,V-0206,Noodlecombe Trucking Co.,Freight & Logistics,Truckload,0,0.0,0,0
+L003703,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L003711,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L003718,V-0089,Wobblestead Metals LLC,Raw Materials,Steel,1,0.0,0,0
+L003744,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L003746,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L003784,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L003785,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L003793,V-0206,Noodlecombe Trucking Co.,Freight & Logistics,Truckload,0,0.0,0,0
+L003804,V-0131,Muddlegarth Networks Inc.,IT,Telecom,0,0.0,0,0
+L003807,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L003815,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L003875,V-0026,Fizzlestead Tool & Abrasive Co.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L003897,V-0246,Picklecombe Law Group LLC,Professional Services,Legal,0,0.0,0,1
+L003909,V-0246,Picklecombe Law Group LLC,Professional Services,Legal,0,0.0,0,0
+L003927,V-0101,Fizzleshaw Aluminum,Raw Materials,Resins & Plastics,0,0.0,0,0
+L003935,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L003959,V-0088,Wigglemere Steel Inc.,Raw Materials,Steel,1,0.0,0,0
+L003966,V-0115,Snuffleholt Computer Systems Corp.,IT,IT Hardware,0,0.0,0,1
+L003986,V-0193,Fiddlethwaite Waste Services Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L003991,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L003994,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,0
+L004008,V-0327,Tootleholt General Supply LLC,IT,IT Hardware,0,0.0,0,0
+L004019,V-0099,Drizzlewick Aluminum Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L004036,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L004044,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L004051,V-0110,Muddlewold Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L004054,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L004071,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L004075,V-0237,Sizzleholt Distribution LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L004097,V-0124,Rufflemere Software Inc.,IT,Software & Subscriptions,0,0.0,0,0
+L004129,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L004136,V-0036,Dithercombe Industrial Supply Inc.,MRO,Bearings & Power Transmission,0,111.29,0,0
+L004142,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L004145,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L004150,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L004188,V-0288,Wigglecombe Marketing Group Corp.,Office & Admin,Print & Marketing,0,0.0,0,0
+L004191,V-0089,Wobblestead Metals LLC,Raw Materials,Steel,1,0.0,0,0
+L004202,V-0326,Tootlewick Distribution Inc.,MRO,Fasteners,1,7.52,0,0
+L004205,V-0186,Kibbleshaw Security Co.,Facilities,Security,0,0.0,0,0
+L004212,V-0143,Fiddlestead Technology Solutions LLC,IT,IT Services,0,0.0,0,0
+L004217,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L004225,V-0150,Gobblethwaite Janitorial Supply,Facilities,Janitorial Supplies,1,0.0,0,0
+L004241,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L004255,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L004267,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L004269,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L004281,V-0255,Tootleshaw Advisory Group,Professional Services,Consulting,0,0.0,0,0
+L004285,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L004294,V-0198,Wobbleholt Recycling Inc.,Facilities,Building Services,0,0.0,0,0
+L004304,V-0222,Quibblestead Express LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L004308,V-0019,Drizzlecombe Controls Inc.,MRO,Electrical Supplies,0,0.0,0,0
+L004313,V-0252,Wobblemere Law Group LLC,Professional Services,Legal,0,0.0,0,0
+L004354,V-0072,Wobblethwaite Packaging Corp.,Packaging,Labels,0,0.0,0,0
+L004386,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L004399,V-0237,Sizzleholt Distribution LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L004411,V-0327,Tootleholt General Supply LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L004413,V-0297,Wafflestead Event Services,Office & Admin,Travel & Events,0,0.0,0,0
+L004418,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L004421,V-0207,Scuttleshaw Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L004438,V-0101,Fizzleshaw Aluminum,Raw Materials,Resins & Plastics,0,0.0,0,0
+L004472,V-0244,Togglemere Legal Partners Corp.,Professional Services,Legal,0,0.0,0,0
+L004477,V-0290,Wafflegarth Printing LLC,Office & Admin,Print & Marketing,0,0.0,0,0
+L004487,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L004498,V-0003,Drizzlestead Power Transmission LLC,MRO,Bearings & Power Transmission,0,0.0,0,1
+L004513,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L004520,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L004527,V-0122,Tumblemere Cloud Co.,IT,Software & Subscriptions,0,0.0,0,0
+L004532,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L004544,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L004550,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L004555,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L004569,V-0325,Hobblefen Distribution LLC,MRO,Safety & PPE,1,0.0,0,0
+L004584,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L004596,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L004640,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,1
+L004665,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L004668,V-0288,Wigglecombe Marketing Group Corp.,Office & Admin,Print & Marketing,0,0.0,0,0
+L004672,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L004680,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L004692,V-0011,Nibblestead Fastener LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L004700,V-0055,Mizzlemere Packaging LLC,Packaging,Corrugated Boxes,0,0.0,0,0
+L004722,V-0215,Wafflewick Freight Lines,Freight & Logistics,Parcel,1,0.0,0,0
+L004734,V-0322,Drizzlemore Heating & Cooling LLC,Facilities,Utilities,0,0.0,0,0
+L004750,V-0164,Whifflestead Landscaping Corp.,Facilities,Building Services,0,0.0,0,0
+L004756,V-0098,Fizzleholt Metals Inc.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L004763,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L004778,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L004788,V-0195,Kibblewold Waste Services Corp.,Facilities,Waste & Recycling,0,0.0,0,0
+L004794,V-0058,Waddlethwaite Box & Container Inc.,Packaging,Labels,0,0.0,0,0
+L004820,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L004860,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L004868,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L004877,V-0256,Noodlestead Partners Inc.,Professional Services,Consulting,0,0.0,0,0
+L004878,V-0088,Wigglemere Steel Inc.,Raw Materials,Steel,1,0.0,0,0
+L004887,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L004909,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L004923,V-0182,Noodleholt Power & Light Inc.,Facilities,Utilities,0,0.0,0,0
+L004925,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L004933,V-0327,Tootleholt General Supply LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L004942,V-0063,Giggleshaw Packaging Co.,Packaging,Stretch Film & Tape,0,0.0,0,0
+L004949,V-0010,Fumblethwaite Fastener Corp.,MRO,Fasteners,1,0.0,0,0
+L004972,V-0326,Tootlewick Distribution Inc.,MRO,Electrical Supplies,0,0.0,0,0
+L004994,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L005010,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L005028,V-0238,Snufflecombe Warehousing LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L005054,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L005060,V-0235,Puddleholt Shipping Corp.,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L005078,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L005082,V-0002,Tootlemere Power Transmission Inc.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L005083,V-0327,Tootleholt General Supply LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L005089,V-0205,Jumblegarth Transport,Freight & Logistics,Truckload,0,0.0,0,1
+L005090,V-0327,Tootleholt General Supply LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L005093,V-0167,Drizzlemere Heating & Cooling Corp.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L005099,V-0064,Tootlestead Film & Tape LLC,Packaging,Pallets & Crates,1,0.0,0,0
+L005138,V-0166,Nibbleholt Mechanical Co.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L005158,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L005191,V-0070,Gobblewick Label & Print,Packaging,Labels,0,0.0,0,0
+L005218,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L005226,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L005229,V-0099,Drizzlewick Aluminum Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L005237,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L005278,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L005365,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L005372,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L005385,V-0244,Togglemere Legal Partners Corp.,Professional Services,Legal,0,0.0,0,0
+L005386,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L005416,V-0205,Jumblegarth Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L005437,V-0154,Hobblestead Janitorial Supply Ltd.,Facilities,Janitorial Supplies,1,28.22,0,0
+L005442,V-0326,Tootlewick Distribution Inc.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L005450,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L005470,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L005478,V-0168,Bobblecombe Mechanical LLC,Facilities,HVAC & Building Repair,0,0.0,0,0
+L005493,V-0083,Muddlefen Pallet & Crate Inc.,Packaging,Stretch Film & Tape,1,0.0,0,0
+L005510,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L005526,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,1
+L005542,V-0280,Tattlemere Office Products Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L005551,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L005553,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L005562,V-0321,Wobblegorth Technology Solutions Inc.,IT,IT Services,0,0.0,0,0
+L005610,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L005616,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L005626,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L005628,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L005669,V-0036,Dithercombe Industrial Supply Inc.,MRO,Safety & PPE,1,0.0,0,0
+L005670,V-0157,Gobblefen Landscaping LLC,Facilities,HVAC & Building Repair,0,0.0,0,0
+L005692,V-0221,Pickleshaw Express Co.,Freight & Logistics,Parcel,1,0.0,0,0
+L005697,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,0
+L005721,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L005733,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L005783,V-0180,Snufflethwaite Energy LLC,Facilities,Security,0,0.0,0,0
+L005802,V-0080,Rumblewold Wood Products Inc.,Packaging,Pallets & Crates,1,0.0,0,0
+L005818,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,0
+L005827,V-0063,Giggleshaw Packaging Co.,Packaging,Stretch Film & Tape,0,0.0,0,0
+L005828,V-0043,Waddleholt Industrial Supply LLC,MRO,Safety & PPE,1,0.0,0,0
+L005837,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L005840,V-0280,Tattlemere Office Products Inc.,Office & Admin,Print & Marketing,0,0.0,0,0
+L005845,V-0198,Wobbleholt Recycling Inc.,Facilities,Building Services,0,0.0,0,0
+L005847,V-0088,Wigglemere Steel Inc.,Raw Materials,Steel,1,0.0,0,1
+L005873,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L005889,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L005899,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,1
+L005907,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L005964,V-0208,Picklegarth Trucking,Freight & Logistics,LTL,1,0.0,0,0
+L005965,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L005973,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,1
+L005984,V-0272,Bobblegarth Accounting Inc.,Professional Services,Consulting,0,0.0,0,0
+L006001,V-0132,Tattlestead Communications,IT,Telecom,0,0.0,0,0
+L006016,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L006029,V-0201,Guzzlestead Environmental Corp.,Facilities,Waste & Recycling,0,0.0,0,0
+L006039,V-0288,Wigglecombe Marketing Group Corp.,Office & Admin,Print & Marketing,0,0.0,0,0
+L006063,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L006107,V-0156,Gigglewold Property Services Ltd.,Facilities,Building Services,0,0.0,0,0
+L006124,V-0230,Crumbleholt Global Logistics LLC,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L006131,V-0214,Fumblegarth Freightways LLC,Freight & Logistics,LTL,1,0.0,0,1
+L006132,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,2070.32,0,0
+L006140,V-0190,Quibblewick Security Corp.,Facilities,Security,0,0.0,0,0
+L006149,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L006175,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L006177,V-0190,Quibblewick Security Corp.,Facilities,Security,0,0.0,0,0
+L006179,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L006188,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L006207,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L006215,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L006217,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L006221,V-0124,Rufflemere Software Inc.,IT,Software & Subscriptions,0,0.0,0,0
+L006228,V-0070,Gobblewick Label & Print,Packaging,Labels,0,0.0,0,0
+L006249,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L006254,V-0157,Gobblefen Landscaping LLC,Facilities,Building Services,0,0.0,0,0
+L006258,V-0210,Noodleshaw Freight Lines Co.,Freight & Logistics,Truckload,0,0.0,0,0
+L006268,V-0205,Jumblegarth Transport,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L006280,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L006291,V-0208,Picklegarth Trucking,Freight & Logistics,LTL,1,0.0,0,0
+L006306,V-0214,Fumblegarth Freightways LLC,Freight & Logistics,LTL,1,0.0,0,0
+L006311,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L006352,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L006356,V-0123,Noodlegarth Systems Ltd.,IT,Software & Subscriptions,0,0.0,0,0
+L006357,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L006359,V-0237,Sizzleholt Distribution LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L006370,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L006374,V-0177,Nibbleshaw Power & Light LLC,Facilities,Utilities,0,0.0,0,0
+L006389,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L006390,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L006411,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L006415,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L006436,V-0269,Wigglewold Workforce Solutions Corp.,Professional Services,Temporary Labor,1,0.0,0,0
+L006438,V-0071,Whiffleholt Packaging LLC,Packaging,Labels,0,0.0,0,0
+L006444,V-0198,Wobbleholt Recycling Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L006471,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L006490,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L006509,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L006510,V-0071,Whiffleholt Packaging LLC,Packaging,Labels,0,0.0,0,0
+L006520,V-0134,Bumblemere Telecom LLC,IT,Telecom,1,0.0,0,0
+L006548,V-0297,Wafflestead Event Services,Office & Admin,Travel & Events,0,0.0,0,0
+L006553,V-0027,Bobbleshaw Tool & Abrasive Ltd.,MRO,Cutting Tools & Abrasives,0,142.97,0,0
+L006559,V-0088,Wigglemere Steel Inc.,Raw Materials,Steel,1,0.0,0,0
+L006563,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L006594,V-0205,Jumblegarth Transport,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L006595,V-0131,Muddlegarth Networks Inc.,IT,Telecom,0,0.0,0,0
+L006604,V-0214,Fumblegarth Freightways LLC,Freight & Logistics,LTL,1,0.0,0,0
+L006613,V-0206,Noodlecombe Trucking Co.,Freight & Logistics,Truckload,0,0.0,0,0
+L006647,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L006649,V-0193,Fiddlethwaite Waste Services Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L006682,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L006699,V-0205,Jumblegarth Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L006726,V-0232,Gigglestead Forwarding Co.,Freight & Logistics,Warehousing,0,0.0,0,0
+L006738,V-0325,Hobblefen Distribution LLC,IT,IT Hardware,1,634.01,0,0
+L006745,V-0035,Jiggleholt Safety Supply LLC,MRO,Safety & PPE,1,0.0,0,0
+L006774,V-0270,Crumblewick Accounting LLC,Professional Services,Audit & Tax,0,0.0,0,0
+L006775,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L006777,V-0139,Wobblegarth Technology Solutions Corp.,IT,IT Services,0,0.0,0,0
+L006784,V-0010,Fumblethwaite Fastener Corp.,MRO,Fasteners,1,0.0,0,0
+L006785,V-0201,Guzzlestead Environmental Corp.,Facilities,Waste & Recycling,0,0.0,0,0
+L006796,V-0099,Drizzlewick Aluminum Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L006800,V-0002,Tootlemere Power Transmission Inc.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L006808,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L006812,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L006821,V-0132,Tattlestead Communications,IT,Telecom,0,0.0,0,0
+L006843,V-0005,Drizzleshaw Industrial Supply,MRO,Bearings & Power Transmission,0,29.2,0,0
+L006849,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L006866,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L006872,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L006873,V-0245,Fiddlecombe Legal Partners Inc.,Professional Services,Legal,0,0.0,0,0
+L006876,V-0088,Wigglemere Steel Inc.,Raw Materials,Steel,1,1498.03,0,0
+L006879,V-0247,Picklestead Legal Partners LLC,Professional Services,Legal,0,0.0,0,0
+L006885,V-0063,Giggleshaw Packaging Co.,Packaging,Stretch Film & Tape,0,0.0,0,0
+L006895,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L006912,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L006956,V-0176,Jumbleholt Water Authority LLC,Facilities,Utilities,0,0.0,0,0
+L006959,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L006960,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L006966,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L006971,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L006975,V-0266,Bristlecombe Workforce Solutions Inc.,Professional Services,Temporary Labor,1,0.0,0,0
+L007012,V-0273,Bumbleholt CPA Group Corp.,Professional Services,Audit & Tax,0,0.0,0,0
+L007022,V-0072,Wobblethwaite Packaging Corp.,Packaging,Labels,0,0.0,0,0
+L007025,V-0194,Kibblestead Environmental Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L007053,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L007076,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L007099,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,1
+L007105,V-0157,Gobblefen Landscaping LLC,Facilities,Building Services,0,0.0,0,0
+L007128,V-0312,Rufflegarth Mechanical Co.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L007131,V-0270,Crumblewick Accounting LLC,Professional Services,Audit & Tax,0,0.0,0,0
+L007144,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L007171,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L007172,V-0070,Gobblewick Label & Print,Packaging,Labels,0,0.0,0,0
+L007181,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L007185,V-0280,Tattlemere Office Products Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L007205,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L007226,V-0055,Mizzlemere Packaging LLC,Packaging,Corrugated Boxes,0,0.0,0,0
+L007229,V-0088,Wigglemere Steel Inc.,Raw Materials,Steel,1,0.0,0,0
+L007272,V-0198,Wobbleholt Recycling Inc.,Facilities,Building Services,0,0.0,0,0
+L007278,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L007306,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L007309,V-0125,Crumblewold Cloud LLC,IT,Telecom,1,0.0,0,0
+L007317,V-0003,Drizzlestead Power Transmission LLC,MRO,Electrical Supplies,0,0.0,0,0
+L007324,V-0083,Muddlefen Pallet & Crate Inc.,Packaging,Stretch Film & Tape,1,0.0,0,0
+L007339,V-0167,Drizzlemere Heating & Cooling Corp.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L007354,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L007410,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L007411,V-0314,Puddlewick Building Services Co.,Facilities,Waste & Recycling,0,0.0,0,0
+L007439,V-0244,Togglemere Legal Partners Corp.,Professional Services,Legal,0,0.0,0,0
+L007440,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L007450,V-0176,Jumbleholt Water Authority LLC,Facilities,Utilities,0,0.0,0,0
+L007460,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L007479,V-0273,Bumbleholt CPA Group Corp.,Professional Services,Audit & Tax,0,0.0,0,0
+L007481,V-0026,Fizzlestead Tool & Abrasive Co.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L007482,V-0327,Tootleholt General Supply LLC,MRO,Fasteners,1,0.0,0,0
+L007490,V-0297,Wafflestead Event Services,Office & Admin,Travel & Events,0,0.0,0,0
+L007518,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L007529,V-0081,Tootlefen Pallet Inc.,Packaging,Pallets & Crates,1,0.0,0,0
+L007536,V-0026,Fizzlestead Tool & Abrasive Co.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L007544,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L007554,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L007557,V-0005,Drizzleshaw Industrial Supply,MRO,Bearings & Power Transmission,0,0.0,0,0
+L007576,V-0324,Jumbleshaw Industrial Supply LLC,Packaging,Labels,0,0.0,0,0
+L007583,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L007596,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L007632,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L007654,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L007661,V-0221,Pickleshaw Express Co.,Freight & Logistics,Parcel,1,0.0,0,0
+L007662,V-0246,Picklecombe Law Group LLC,Professional Services,Legal,0,0.0,0,0
+L007723,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L007753,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L007758,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L007774,V-0098,Fizzleholt Metals Inc.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L007783,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L007796,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L007799,V-0070,Gobblewick Label & Print,Packaging,Labels,0,143.2,0,0
+L007813,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L007814,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,1
+L007838,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L007839,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L007857,V-0102,Rumblefen Alloys Inc.,Raw Materials,Aluminum,0,2998.87,0,0
+L007871,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L007879,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L007924,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L007926,V-0195,Kibblewold Waste Services Corp.,Facilities,Waste & Recycling,0,0.0,0,0
+L007963,V-0019,Drizzlecombe Controls Inc.,MRO,Electrical Supplies,0,0.0,0,1
+L007978,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L008020,V-0309,Bobblemere Packaging Inc.,Packaging,Corrugated Boxes,1,1012.33,0,0
+L008037,V-0205,Jumblegarth Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L008044,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L008050,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L008066,V-0238,Snufflecombe Warehousing LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L008070,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L008079,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L008135,V-0063,Giggleshaw Packaging Co.,Packaging,Stretch Film & Tape,0,0.0,0,0
+L008154,V-0207,Scuttleshaw Transport,Freight & Logistics,LTL,1,0.0,0,0
+L008170,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L008191,V-0327,Tootleholt General Supply LLC,Packaging,Stretch Film & Tape,1,0.0,0,1
+L008199,V-0150,Gobblethwaite Janitorial Supply,Facilities,Janitorial Supplies,1,0.0,0,0
+L008240,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L008252,V-0122,Tumblemere Cloud Co.,IT,Software & Subscriptions,0,0.0,0,0
+L008256,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L008271,V-0228,Sizzlefen Express Inc.,Freight & Logistics,Parcel,1,0.0,0,0
+L008289,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L008304,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L008312,V-0264,Jumblemere Staffing Ltd.,Professional Services,Temporary Labor,1,0.0,0,0
+L008313,V-0320,Guzzlehalt Technology Solutions Corp.,IT,IT Services,0,0.0,0,0
+L008332,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L008360,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L008402,V-0070,Gobblewick Label & Print,Packaging,Labels,0,0.0,0,0
+L008409,V-0298,Wafflemere Event Services,Office & Admin,Travel & Events,0,0.0,0,0
+L008416,V-0326,Tootlewick Distribution Inc.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L008418,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L008420,V-0099,Drizzlewick Aluminum Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L008437,V-0101,Fizzleshaw Aluminum,Raw Materials,Resins & Plastics,0,0.0,0,0
+L008441,V-0139,Wobblegarth Technology Solutions Corp.,IT,IT Services,0,0.0,0,1
+L008443,V-0327,Tootleholt General Supply LLC,Packaging,Stretch Film & Tape,1,0.0,0,0
+L008446,V-0205,Jumblegarth Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L008454,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L008487,V-0222,Quibblestead Express LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L008499,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L008508,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L008529,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L008540,V-0055,Mizzlemere Packaging LLC,Packaging,Corrugated Boxes,0,0.0,0,0
+L008549,V-0307,Puddlewick Staffing Inc.,Professional Services,Temporary Labor,1,0.0,0,0
+L008570,V-0318,Fiddlethwoite Waste Services Corp.,Facilities,Utilities,0,0.0,0,0
+L008574,V-0186,Kibbleshaw Security Co.,Facilities,Security,0,0.0,0,0
+L008575,V-0244,Togglemere Legal Partners Corp.,Professional Services,Legal,0,0.0,0,0
+L008587,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L008611,V-0064,Tootlestead Film & Tape LLC,Packaging,Pallets & Crates,1,0.0,0,0
+L008616,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,53.93,0,0
+L008626,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L008665,V-0214,Fumblegarth Freightways LLC,Freight & Logistics,LTL,1,0.0,0,0
+L008676,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L008682,V-0237,Sizzleholt Distribution LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L008684,V-0072,Wobblethwaite Packaging Corp.,Packaging,Labels,0,0.0,0,0
+L008695,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,3136.23,0,0
+L008702,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L008705,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L008710,V-0295,Guzzlecombe Marketing Group,Office & Admin,Print & Marketing,0,0.0,0,0
+L008715,V-0036,Dithercombe Industrial Supply Inc.,MRO,Safety & PPE,1,0.0,0,0
+L008720,V-0210,Noodleshaw Freight Lines Co.,Freight & Logistics,Truckload,0,0.0,0,0
+L008740,V-0001,Waddlestead Power Transmission LLC,MRO,Bearings & Power Transmission,0,49.54,0,0
+L008759,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L008764,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L008766,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L008768,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L008787,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L008793,V-0056,Bumblewick Box & Container LLC,Packaging,Corrugated Boxes,1,0.0,0,0
+L008799,V-0122,Tumblemere Cloud Co.,IT,Software & Subscriptions,0,0.0,0,0
+L008808,V-0131,Muddlegarth Networks Inc.,IT,Telecom,0,0.0,0,0
+L008814,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L008821,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,0
+L008823,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L008825,V-0208,Picklegarth Trucking,Freight & Logistics,LTL,1,0.0,0,0
+L008838,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L008851,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L008860,V-0012,Quibblecombe Bolt & Screw LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L008863,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L008885,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L008887,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L008899,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L008915,V-0254,Guzzlemere Partners Corp.,Professional Services,Consulting,0,0.0,0,0
+L008927,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L008936,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L008978,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L008982,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L008994,V-0198,Wobbleholt Recycling Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L009003,V-0166,Nibbleholt Mechanical Co.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L009007,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L009015,V-0229,Squabblewick Forwarding,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L009036,V-0027,Bobbleshaw Tool & Abrasive Ltd.,MRO,Cutting Tools & Abrasives,0,120.03,0,0
+L009049,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L009095,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L009099,V-0010,Fumblethwaite Fastener Corp.,MRO,Fasteners,1,0.0,0,0
+L009104,V-0194,Kibblestead Environmental Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L009115,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L009146,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L009219,V-0327,Tootleholt General Supply LLC,IT,IT Hardware,1,0.0,0,0
+L009223,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L009226,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L009228,V-0026,Fizzlestead Tool & Abrasive Co.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L009239,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L009266,V-0089,Wobblestead Metals LLC,Raw Materials,Steel,1,0.0,0,0
+L009274,V-0280,Tattlemere Office Products Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L009307,V-0063,Giggleshaw Packaging Co.,Packaging,Stretch Film & Tape,0,0.0,0,0
+L009322,V-0328,Bristlegarth Distribution,MRO,Electrical Supplies,0,0.0,0,0
+L009349,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L009350,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,0
+L009358,V-0091,Bumblecombe Steel Inc.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L009377,V-0215,Wafflewick Freight Lines,Freight & Logistics,Parcel,1,0.0,0,0
+L009378,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L009389,V-0055,Mizzlemere Packaging LLC,Packaging,Corrugated Boxes,0,0.0,0,0
+L009404,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L009406,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L009415,V-0254,Guzzlemere Partners Corp.,Professional Services,Consulting,0,0.0,0,0
+L009417,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,1
+L009428,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L009434,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L009455,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L009464,V-0081,Tootlefen Pallet Inc.,Packaging,Pallets & Crates,1,0.0,0,0
+L009467,V-0230,Crumbleholt Global Logistics LLC,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L009475,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L009483,V-0139,Wobblegarth Technology Solutions Corp.,IT,IT Services,0,0.0,0,1
+L009512,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,0
+L009551,V-0131,Muddlegarth Networks Inc.,IT,Telecom,0,0.0,0,0
+L009560,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L009588,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L009623,V-0297,Wafflestead Event Services,Office & Admin,Travel & Events,0,0.0,0,0
+L009634,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L009652,V-0064,Tootlestead Film & Tape LLC,Packaging,Pallets & Crates,1,0.0,0,0
+L009675,V-0010,Fumblethwaite Fastener Corp.,MRO,Fasteners,1,0.0,0,0
+L009681,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L009686,V-0193,Fiddlethwaite Waste Services Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L009729,V-0265,Crumblemere Workforce Solutions Co.,Professional Services,Consulting,0,0.0,0,0
+L009753,V-0026,Fizzlestead Tool & Abrasive Co.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L009760,V-0132,Tattlestead Communications,IT,Telecom,0,0.0,0,0
+L009784,V-0027,Bobbleshaw Tool & Abrasive Ltd.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L009795,V-0003,Drizzlestead Power Transmission LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L009845,V-0205,Jumblegarth Transport,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L009851,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L009863,V-0101,Fizzleshaw Aluminum,Raw Materials,Resins & Plastics,0,1052.22,0,0
+L009904,V-0234,Rumblewick Shipping Co.,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L009907,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L009912,V-0234,Rumblewick Shipping Co.,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L009923,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L009931,V-0132,Tattlestead Communications,IT,Telecom,0,0.0,0,0
+L009957,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L009987,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L009991,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L009999,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L010000,V-0181,Tattlewick Energy Inc.,Facilities,Utilities,0,0.0,0,0
+L010050,V-0327,Tootleholt General Supply LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L010058,V-0270,Crumblewick Accounting LLC,Professional Services,Audit & Tax,0,0.0,0,0
+L010062,V-0327,Tootleholt General Supply LLC,MRO,Electrical Supplies,0,408.12,0,0
+L010082,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L010084,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L010118,V-0157,Gobblefen Landscaping LLC,Facilities,HVAC & Building Repair,0,0.0,0,0
+L010129,V-0124,Rufflemere Software Inc.,IT,Software & Subscriptions,0,0.0,0,0
+L010157,V-0237,Sizzleholt Distribution LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L010162,V-0024,Quibblethwaite Controls LLC,MRO,Electrical Supplies,0,0.0,0,0
+L010163,V-0178,Nibblewold Power & Light Ltd.,Facilities,Utilities,0,0.0,0,0
+L010201,V-0237,Sizzleholt Distribution LLC,Freight & Logistics,Warehousing,0,0.0,0,1
+L010203,V-0324,Jumbleshaw Industrial Supply LLC,MRO,Safety & PPE,1,0.0,0,0
+L010208,V-0055,Mizzlemere Packaging LLC,Packaging,Corrugated Boxes,0,0.0,0,0
+L010213,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L010220,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L010279,V-0105,Rufflewick Alloys,Raw Materials,Aluminum,0,0.0,0,0
+L010304,V-0223,Mizzlecombe Courier LLC,Freight & Logistics,Parcel,1,0.0,0,0
+L010322,V-0106,Fizzlewick Alloys Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L010325,V-0134,Bumblemere Telecom LLC,IT,IT Services,0,0.0,0,0
+L010343,V-0139,Wobblegarth Technology Solutions Corp.,IT,Software & Subscriptions,0,0.0,0,0
+L010349,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L010359,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L010365,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L010381,V-0131,Muddlegarth Networks Inc.,IT,Telecom,0,0.0,0,0
+L010388,V-0140,Scuttlecombe Technology Solutions,IT,IT Services,0,0.0,0,0
+L010390,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L010419,V-0070,Gobblewick Label & Print,Packaging,Labels,0,144.26,0,0
+L010435,V-0230,Crumbleholt Global Logistics LLC,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L010440,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L010445,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L010451,V-0222,Quibblestead Express LLC,Freight & Logistics,Parcel,1,0.0,0,0
+L010457,V-0028,Togglewick Tool & Abrasive Co.,MRO,Lubricants & Chemicals,1,0.0,0,0
+L010459,V-0029,Tattleshaw Cutting Tools Inc.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L010475,V-0122,Tumblemere Cloud Co.,IT,IT Hardware,1,0.0,0,0
+L010498,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L010515,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L010519,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L010531,V-0257,Tumblewold Partners,Professional Services,Consulting,0,0.0,0,0
+L010566,V-0140,Scuttlecombe Technology Solutions,IT,IT Services,0,0.0,0,0
+L010568,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L010589,V-0326,Tootlewick Distribution Inc.,MRO,Electrical Supplies,0,0.0,0,0
+L010596,V-0215,Wafflewick Freight Lines,Freight & Logistics,Parcel,1,0.0,0,0
+L010601,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L010627,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L010635,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L010667,V-0116,Tumblestead Technology Co.,IT,IT Hardware,1,0.0,0,0
+L010672,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L010696,V-0328,Bristlegarth Distribution,MRO,Electrical Supplies,0,130.98,0,1
+L010711,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,27.16,0,0
+L010718,V-0323,Twiddleshaw General Supply LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L010730,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L010742,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L010745,V-0196,Nibblecombe Recycling Inc.,Facilities,Security,0,0.0,0,0
+L010750,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L010761,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,1
+L010768,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L010780,V-0157,Gobblefen Landscaping LLC,Facilities,Building Services,0,0.0,0,0
+L010784,V-0167,Drizzlemere Heating & Cooling Corp.,Facilities,Security,0,0.0,0,0
+L010788,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L010793,V-0168,Bobblecombe Mechanical LLC,Facilities,Janitorial Supplies,1,0.0,0,0
+L010796,V-0206,Noodlecombe Trucking Co.,Freight & Logistics,Truckload,0,0.0,0,0
+L010797,V-0208,Picklegarth Trucking,Freight & Logistics,LTL,1,0.0,0,0
+L010799,V-0092,Hobbleholt Steel Co.,Raw Materials,Steel,1,0.0,0,0
+L010803,V-0328,Bristlegarth Distribution,MRO,Electrical Supplies,0,0.0,0,0
+L010815,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,2840.18,0,0
+L010837,V-0255,Tootleshaw Advisory Group,Professional Services,Consulting,0,0.0,0,0
+L010840,V-0011,Nibblestead Fastener LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L010842,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L010886,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L010890,V-0325,Hobblefen Distribution LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L010893,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L010912,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L010914,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L010924,V-0207,Scuttleshaw Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L010927,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L010938,V-0064,Tootlestead Film & Tape LLC,Packaging,Pallets & Crates,1,0.0,0,0
+L010951,V-0002,Tootlemere Power Transmission Inc.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L010968,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L011017,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L011020,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L011022,V-0027,Bobbleshaw Tool & Abrasive Ltd.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L011031,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L011034,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L011071,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L011076,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L011088,V-0122,Tumblemere Cloud Co.,IT,Software & Subscriptions,0,0.0,0,0
+L011100,V-0125,Crumblewold Cloud LLC,IT,Software & Subscriptions,0,0.0,0,0
+L011105,V-0157,Gobblefen Landscaping LLC,Facilities,Building Services,0,0.0,0,0
+L011107,V-0326,Tootlewick Distribution Inc.,MRO,Electrical Supplies,0,0.0,0,0
+L011135,V-0327,Tootleholt General Supply LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L011142,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L011143,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,0
+L011161,V-0326,Tootlewick Distribution Inc.,MRO,Electrical Supplies,0,0.0,0,0
+L011168,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L011174,V-0219,Guzzlegarth Freightways Corp.,Freight & Logistics,LTL,1,0.0,0,0
+L011220,V-0131,Muddlegarth Networks Inc.,IT,Telecom,0,0.0,0,0
+L011225,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L011244,V-0193,Fiddlethwaite Waste Services Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L011256,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,1
+L011262,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L011303,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,1
+L011316,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L011323,V-0324,Jumbleshaw Industrial Supply LLC,Packaging,Labels,0,0.0,0,0
+L011329,V-0134,Bumblemere Telecom LLC,IT,IT Services,0,0.0,0,0
+L011330,V-0002,Tootlemere Power Transmission Inc.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L011341,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L011361,V-0101,Fizzleshaw Aluminum,Raw Materials,Aluminum,0,0.0,0,0
+L011375,V-0026,Fizzlestead Tool & Abrasive Co.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L011388,V-0205,Jumblegarth Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L011403,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L011406,V-0100,Tattlecombe Alloys,Raw Materials,Aluminum,0,0.0,0,0
+L011462,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L011477,V-0244,Togglemere Legal Partners Corp.,Professional Services,Legal,0,0.0,0,0
+L011483,V-0026,Fizzlestead Tool & Abrasive Co.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L011549,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L011563,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L011577,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L011634,V-0160,Drizzlewold Landscaping Inc.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L011635,V-0314,Puddlewick Building Services Co.,Facilities,Waste & Recycling,0,0.0,0,0
+L011663,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L011684,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L011691,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L011693,V-0064,Tootlestead Film & Tape LLC,Packaging,Pallets & Crates,1,0.0,0,0
+L011694,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L011701,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L011747,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L011752,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L011781,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,0
+L011789,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L011792,V-0198,Wobbleholt Recycling Inc.,Facilities,Building Services,0,0.0,0,0
+L011793,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L011808,V-0071,Whiffleholt Packaging LLC,Packaging,Labels,0,0.0,0,0
+L011809,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L011818,V-0070,Gobblewick Label & Print,Packaging,Labels,0,0.0,0,0
+L011821,V-0222,Quibblestead Express LLC,Freight & Logistics,Parcel,1,0.0,0,0
+L011826,V-0047,Scuttlewold Industrial Supply LLC,MRO,Lubricants & Chemicals,1,0.0,0,0
+L011844,V-0186,Kibbleshaw Security Co.,Facilities,Security,0,0.0,0,0
+L011846,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L011855,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L011899,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L011905,V-0325,Hobblefen Distribution LLC,MRO,Safety & PPE,1,0.0,0,0
+L011927,V-0070,Gobblewick Label & Print,Packaging,Labels,0,34.11,0,0
+L011952,V-0070,Gobblewick Label & Print,Packaging,Labels,0,93.81,0,0
+L011961,V-0205,Jumblegarth Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L011978,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L012004,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L012037,V-0131,Muddlegarth Networks Inc.,IT,Telecom,0,0.0,0,0
+L012041,V-0158,Kibblemere Landscaping Inc.,Facilities,Building Services,0,0.0,0,0
+L012073,V-0029,Tattleshaw Cutting Tools Inc.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L012096,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L012139,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L012152,V-0206,Noodlecombe Trucking Co.,Freight & Logistics,Truckload,0,0.0,0,0
+L012153,V-0070,Gobblewick Label & Print,Packaging,Labels,0,59.84,0,0
+L012188,V-0284,Snuffleshaw Stationers,Office & Admin,Travel & Events,0,0.0,0,0
+L012239,V-0325,Hobblefen Distribution LLC,MRO,Fasteners,1,0.0,0,0
+L012246,V-0280,Tattlemere Office Products Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L012271,V-0325,Hobblefen Distribution LLC,MRO,Safety & PPE,1,0.0,0,0
+L012278,V-0177,Nibbleshaw Power & Light LLC,Facilities,Utilities,0,0.0,0,0
+L012293,V-0088,Wigglemere Steel Inc.,Raw Materials,Steel,1,2533.02,0,0
+L012301,V-0313,Kibbleholt Packaging Supply Inc.,Packaging,Corrugated Boxes,1,0.0,0,0
+L012327,V-0307,Puddlewick Staffing Inc.,Professional Services,Temporary Labor,0,0.0,0,0
+L012362,V-0162,Jumblethwaite Building Services LLC,Facilities,Building Services,0,0.0,0,0
+L012432,V-0205,Jumblegarth Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L012436,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L012440,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L012442,V-0156,Gigglewold Property Services Ltd.,Facilities,Building Services,0,0.0,0,0
+L012451,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L012455,V-0001,Waddlestead Power Transmission LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L012469,V-0002,Tootlemere Power Transmission Inc.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L012482,V-0323,Twiddleshaw General Supply LLC,MRO,Lubricants & Chemicals,1,201.91,0,0
+L012488,V-0270,Crumblewick Accounting LLC,Professional Services,Audit & Tax,0,0.0,0,0
+L012490,V-0001,Waddlestead Power Transmission LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L012492,V-0001,Waddlestead Power Transmission LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L012519,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,998.97,0,0
+L012526,V-0193,Fiddlethwaite Waste Services Inc.,Facilities,Utilities,0,0.0,0,0
+L012564,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L012576,V-0324,Jumbleshaw Industrial Supply LLC,MRO,Lubricants & Chemicals,1,0.0,0,1
+L012617,V-0100,Tattlecombe Alloys,Raw Materials,Aluminum,0,0.0,0,1
+L012662,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L012666,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L012691,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L012699,V-0063,Giggleshaw Packaging Co.,Packaging,Stretch Film & Tape,0,0.0,0,0
+L012738,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L012740,V-0088,Wigglemere Steel Inc.,Raw Materials,Steel,1,0.0,0,0
+L012753,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L012777,V-0070,Gobblewick Label & Print,Packaging,Labels,0,230.82,0,0
+L012784,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L012799,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L012820,V-0326,Tootlewick Distribution Inc.,MRO,Lubricants & Chemicals,1,0.0,0,0
+L012854,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L012899,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L012904,V-0166,Nibbleholt Mechanical Co.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L012923,V-0160,Drizzlewold Landscaping Inc.,Facilities,Building Services,0,0.0,0,1
+L012934,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L012968,V-0150,Gobblethwaite Janitorial Supply,Facilities,Janitorial Supplies,1,0.0,0,0
+L012971,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L012992,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,1
+L012995,V-0112,Bristleshaw Resin Corp.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L013006,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L013017,V-0123,Noodlegarth Systems Ltd.,IT,Software & Subscriptions,0,0.0,0,0
+L013020,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L013032,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L013050,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L013063,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L013073,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L013091,V-0225,Whifflethwaite Courier Inc.,Freight & Logistics,Parcel,1,0.0,0,0
+L013111,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L013114,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,8926.82,0,0
+L013153,V-0323,Twiddleshaw General Supply LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L013188,V-0011,Nibblestead Fastener LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L013220,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L013228,V-0003,Drizzlestead Power Transmission LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L013234,V-0150,Gobblethwaite Janitorial Supply,Facilities,Janitorial Supplies,1,0.0,0,0
+L013241,V-0131,Muddlegarth Networks Inc.,IT,Telecom,0,0.0,0,0
+L013247,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L013257,V-0187,Kibbleholt Protective Services Inc.,Facilities,Utilities,0,0.0,0,0
+L013262,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L013276,V-0265,Crumblemere Workforce Solutions Co.,Professional Services,Temporary Labor,0,0.0,0,0
+L013281,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L013294,V-0214,Fumblegarth Freightways LLC,Freight & Logistics,LTL,1,0.0,0,0
+L013305,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L013320,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L013413,V-0232,Gigglestead Forwarding Co.,Freight & Logistics,Warehousing,0,0.0,0,1
+L013440,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L013462,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L013475,V-0322,Drizzlemore Heating & Cooling LLC,Facilities,HVAC & Building Repair,0,0.0,0,0
+L013506,V-0297,Wafflestead Event Services,Office & Admin,Travel & Events,0,0.0,0,0
+L013522,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L013542,V-0206,Noodlecombe Trucking Co.,Freight & Logistics,Truckload,0,0.0,0,0
+L013561,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L013564,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L013566,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L013586,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L013589,V-0221,Pickleshaw Express Co.,Freight & Logistics,Parcel,1,0.0,0,0
+L013617,V-0208,Picklegarth Trucking,Freight & Logistics,LTL,0,0.0,0,0
+L013625,V-0166,Nibbleholt Mechanical Co.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L013644,V-0131,Muddlegarth Networks Inc.,IT,Telecom,0,0.0,0,0
+L013667,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L013669,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L013678,V-0139,Wobblegarth Technology Solutions Corp.,IT,IT Services,0,0.0,0,0
+L013686,V-0064,Tootlestead Film & Tape LLC,Packaging,Pallets & Crates,1,0.0,0,0
+L013697,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,0
+L013704,V-0244,Togglemere Legal Partners Corp.,Professional Services,Legal,0,0.0,0,0
+L013719,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L013735,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L013755,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L013761,V-0205,Jumblegarth Transport,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L013827,V-0179,Dithershaw Power & Light Inc.,Facilities,Utilities,0,0.0,0,0
+L013829,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L013860,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L013893,V-0122,Tumblemere Cloud Co.,IT,Software & Subscriptions,0,0.0,0,0
+L013901,V-0063,Giggleshaw Packaging Co.,Packaging,Stretch Film & Tape,0,0.0,0,0
+L013902,V-0046,Crumblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,1
+L013914,V-0327,Tootleholt General Supply LLC,Packaging,Labels,0,0.0,0,0
+L013930,V-0166,Nibbleholt Mechanical Co.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L013933,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L013972,V-0179,Dithershaw Power & Light Inc.,Facilities,Utilities,0,0.0,0,0
+L013981,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L013986,V-0081,Tootlefen Pallet Inc.,Packaging,Pallets & Crates,1,0.0,0,0
+L014006,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L014026,V-0324,Jumbleshaw Industrial Supply LLC,IT,IT Hardware,1,0.0,0,0
+L014034,V-0264,Jumblemere Staffing Ltd.,Professional Services,Temporary Labor,0,0.0,0,0
+L014067,V-0215,Wafflewick Freight Lines,Freight & Logistics,Parcel,1,0.0,0,0
+L014073,V-0021,Bumblegarth Controls Inc.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L014090,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L014091,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L014108,V-0309,Bobblemere Packaging Inc.,Packaging,Stretch Film & Tape,1,0.0,0,0
+L014113,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L014201,V-0055,Mizzlemere Packaging LLC,Packaging,Corrugated Boxes,0,0.0,0,0
+L014212,V-0091,Bumblecombe Steel Inc.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L014223,V-0205,Jumblegarth Transport,Freight & Logistics,Truckload,0,0.0,0,0
+L014225,V-0239,Guzzlefen Logistics Co.,Freight & Logistics,Warehousing,0,0.0,0,0
+L014226,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L014247,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L014254,V-0196,Nibblecombe Recycling Inc.,Facilities,Security,0,0.0,0,0
+L014272,V-0088,Wigglemere Steel Inc.,Raw Materials,Steel,1,1566.35,0,0
+L014277,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L014300,V-0080,Rumblewold Wood Products Inc.,Packaging,Pallets & Crates,1,0.0,0,0
+L014314,V-0131,Muddlegarth Networks Inc.,IT,Telecom,0,0.0,0,0
+L014317,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L014322,V-0198,Wobbleholt Recycling Inc.,Facilities,Building Services,0,0.0,0,0
+L014325,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L014338,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L014353,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L014371,V-0215,Wafflewick Freight Lines,Freight & Logistics,LTL,0,0.0,0,0
+L014374,V-0328,Bristlegarth Distribution,Office & Admin,Office Supplies,1,0.0,0,0
+L014382,V-0092,Hobbleholt Steel Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L014385,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L014394,V-0155,Rumbleholt Sanitary Supply Co.,Facilities,Janitorial Supplies,1,0.0,0,0
+L014422,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L014428,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L014433,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L014438,V-0193,Fiddlethwaite Waste Services Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L014447,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L014450,V-0160,Drizzlewold Landscaping Inc.,Facilities,Building Services,0,0.0,0,0
+L014504,V-0200,Quibblemere Recycling Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L014510,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L014519,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L014574,V-0169,Bristlemere Mechanical Co.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L014577,V-0186,Kibbleshaw Security Co.,Facilities,Security,0,0.0,0,0
+L014601,V-0139,Wobblegarth Technology Solutions Corp.,IT,IT Services,0,0.0,0,0
+L014614,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L014615,V-0179,Dithershaw Power & Light Inc.,Facilities,Utilities,0,0.0,0,0
+L014616,V-0324,Jumbleshaw Industrial Supply LLC,MRO,Lubricants & Chemicals,1,0.0,0,0
+L014636,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L014656,V-0318,Fiddlethwoite Waste Services Corp.,Facilities,Utilities,0,0.0,0,1
+L014693,V-0327,Tootleholt General Supply LLC,Packaging,Stretch Film & Tape,1,0.0,0,0
+L014701,V-0324,Jumbleshaw Industrial Supply LLC,Packaging,Labels,0,0.0,0,0
+L014717,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L014744,V-0158,Kibblemere Landscaping Inc.,Facilities,Building Services,0,0.0,0,0
+L014765,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L014792,V-0092,Hobbleholt Steel Co.,Raw Materials,Resins & Plastics,0,6773.61,0,0
+L014814,V-0324,Jumbleshaw Industrial Supply LLC,IT,IT Hardware,1,0.0,0,0
+L014818,V-0160,Drizzlewold Landscaping Inc.,Facilities,Building Services,0,0.0,0,0
+L014829,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L014871,V-0327,Tootleholt General Supply LLC,Packaging,Labels,0,0.0,0,0
+L014874,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L014880,V-0237,Sizzleholt Distribution LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L014884,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L014889,V-0131,Muddlegarth Networks Inc.,IT,Telecom,0,0.0,0,0
+L014908,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L014920,V-0312,Rufflegarth Mechanical Co.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L014921,V-0070,Gobblewick Label & Print,Packaging,Labels,0,0.0,0,0
+L014930,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L014938,V-0156,Gigglewold Property Services Ltd.,Facilities,Building Services,0,0.0,0,0
+L014941,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L014955,V-0255,Tootleshaw Advisory Group,Professional Services,Consulting,0,0.0,0,0
+L014989,V-0187,Kibbleholt Protective Services Inc.,Facilities,Utilities,0,0.0,0,0
+L014991,V-0001,Waddlestead Power Transmission LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L015003,V-0045,Squabblethwaite Lubricants LLC,MRO,Lubricants & Chemicals,0,0.0,0,0
+L015012,V-0035,Jiggleholt Safety Supply LLC,MRO,Safety & PPE,1,27.32,0,0
+L015044,V-0092,Hobbleholt Steel Co.,Raw Materials,Steel,1,0.0,0,0
+L015047,V-0193,Fiddlethwaite Waste Services Inc.,Facilities,Waste & Recycling,0,0.0,0,0
+L015048,V-0187,Kibbleholt Protective Services Inc.,Facilities,Security,0,0.0,0,0
+L015054,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L015055,V-0036,Dithercombe Industrial Supply Inc.,MRO,Safety & PPE,1,22.84,0,0
+L015086,V-0314,Puddlewick Building Services Co.,Facilities,Building Services,0,0.0,0,0
+L015091,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L015104,V-0328,Bristlegarth Distribution,Facilities,Janitorial Supplies,1,0.0,0,0
+L015106,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L015117,V-0313,Kibbleholt Packaging Supply Inc.,Packaging,Corrugated Boxes,1,0.0,0,0
+L015127,V-0002,Tootlemere Power Transmission Inc.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L015136,V-0327,Tootleholt General Supply LLC,IT,IT Hardware,1,0.0,0,0
+L015147,V-0101,Fizzleshaw Aluminum,Raw Materials,Aluminum,0,0.0,0,0
+L015160,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L015166,V-0064,Tootlestead Film & Tape LLC,Packaging,Pallets & Crates,1,0.0,0,0
+L015178,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,0
+L015200,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L015214,V-0253,Sizzlewick Advisory Group,Professional Services,Consulting,0,0.0,0,0
+L015215,V-0267,Muddlethwaite Personnel Corp.,Professional Services,Temporary Labor,0,0.0,0,0
+L015229,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L015234,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L015240,V-0291,Guzzlethwaite Marketing Group LLC,Office & Admin,Print & Marketing,0,0.0,0,0
+L015248,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L015271,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L015283,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L015312,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L015314,V-0020,Crumblestead Electric Supply Corp.,MRO,Electrical Supplies,0,99.06,0,0
+L015332,V-0208,Picklegarth Trucking,Freight & Logistics,LTL,0,0.0,0,0
+L015346,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L015354,V-0290,Wafflegarth Printing LLC,Office & Admin,Print & Marketing,0,0.0,0,0
+L015372,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L015385,V-0224,Dabbleshaw Express LLC,Freight & Logistics,Parcel,1,0.0,0,0
+L015399,V-0055,Mizzlemere Packaging LLC,Packaging,Corrugated Boxes,0,0.0,0,0
+L015402,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L015403,V-0265,Crumblemere Workforce Solutions Co.,Professional Services,Temporary Labor,0,0.0,0,0
+L015424,V-0107,Whifflecombe Polymers Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L015432,V-0140,Scuttlecombe Technology Solutions,IT,IT Services,0,0.0,0,0
+L015447,V-0311,Kibblethwaite Software LLC,IT,Software & Subscriptions,0,0.0,0,0
+L015458,V-0296,Gigglewick Event Services LLC,Office & Admin,Travel & Events,0,0.0,0,0
+L015480,V-0323,Twiddleshaw General Supply LLC,Packaging,Labels,0,0.0,0,0
+L015497,V-0088,Wigglemere Steel Inc.,Raw Materials,Steel,1,3992.56,0,0
+L015503,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,1
+L015507,V-0001,Waddlestead Power Transmission LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L015508,V-0213,Hobblecombe Motor Freight Inc.,Freight & Logistics,LTL,0,0.0,0,0
+L015516,V-0014,Bristlestead Fastener Inc.,MRO,Fasteners,1,0.0,0,0
+L015526,V-0088,Wigglemere Steel Inc.,Raw Materials,Steel,1,0.0,0,0
+L015533,V-0112,Bristleshaw Resin Corp.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L015537,V-0017,Kibblethwaite Electric Supply Co.,MRO,Electrical Supplies,0,0.0,0,0
+L015540,V-0122,Tumblemere Cloud Co.,IT,Software & Subscriptions,0,0.0,0,0
+L015550,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,1108.43,0,0
+L015587,V-0150,Gobblethwaite Janitorial Supply,Facilities,Janitorial Supplies,1,0.0,0,0
+L015595,V-0325,Hobblefen Distribution LLC,MRO,Safety & PPE,1,0.0,0,0
+L015596,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L015609,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L015617,V-0282,Quibblegarth Stationers LLC,Office & Admin,Print & Marketing,0,0.0,0,0
+L015662,V-0323,Twiddleshaw General Supply LLC,MRO,Fasteners,1,0.0,0,0
+L015665,V-0098,Fizzleholt Metals Inc.,Raw Materials,Aluminum,0,2881.91,0,0
+L015667,V-0063,Giggleshaw Packaging Co.,Packaging,Stretch Film & Tape,0,0.0,0,0
+L015682,V-0166,Nibbleholt Mechanical Co.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L015714,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L015727,V-0262,Squabbleholt Workforce Solutions,Professional Services,Temporary Labor,0,0.0,0,0
+L015742,V-0124,Rufflemere Software Inc.,IT,Software & Subscriptions,0,0.0,0,0
+L015760,V-0263,Rufflefen Staffing Corp.,Professional Services,Temporary Labor,0,0.0,0,0
+L015761,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,0
+L015794,V-0231,Hobblethwaite Shipping Inc.,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L015830,V-0156,Gigglewold Property Services Ltd.,Facilities,Building Services,0,0.0,0,0
+L015840,V-0140,Scuttlecombe Technology Solutions,IT,IT Services,0,0.0,0,0
+L015908,V-0149,Togglethwaite Paper & Supply,Facilities,Janitorial Supplies,0,0.0,0,1
+L015926,V-0011,Nibblestead Fastener LLC,MRO,Bearings & Power Transmission,0,0.0,0,0
+L015933,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L015950,V-0055,Mizzlemere Packaging LLC,Packaging,Corrugated Boxes,0,0.0,0,0
+L015962,V-0169,Bristlemere Mechanical Co.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L015964,V-0034,Bobblefen Industrial Supply,MRO,Safety & PPE,0,0.0,0,0
+L015972,V-0088,Wigglemere Steel Inc.,Raw Materials,Steel,1,0.0,0,0
+L015997,V-0139,Wobblegarth Technology Solutions Corp.,IT,Software & Subscriptions,0,0.0,0,0
+L016028,V-0166,Nibbleholt Mechanical Co.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L016030,V-0186,Kibbleshaw Security Co.,Facilities,Security,0,0.0,0,0
+L016057,V-0027,Bobbleshaw Tool & Abrasive Ltd.,MRO,Cutting Tools & Abrasives,0,139.61,0,0
+L016063,V-0279,Tootlegarth Stationers Inc.,Office & Admin,Office Supplies,0,0.0,0,0
+L016075,V-0027,Bobbleshaw Tool & Abrasive Ltd.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L016101,V-0326,Tootlewick Distribution Inc.,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L016108,V-0328,Bristlegarth Distribution,MRO,Electrical Supplies,0,0.0,0,0
+L016140,V-0088,Wigglemere Steel Inc.,Raw Materials,Steel,1,4524.91,0,0
+L016148,V-0299,Picklewick Hospitality,Office & Admin,Travel & Events,0,0.0,0,0
+L016175,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L016188,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L016197,V-0167,Drizzlemere Heating & Cooling Corp.,Facilities,HVAC & Building Repair,0,0.0,0,0
+L016199,V-0062,Squabblecombe Film & Tape LLC,Packaging,Stretch Film & Tape,0,0.0,0,0
+L016228,V-0204,Rufflethwaite Trucking LLC,Freight & Logistics,Truckload,0,0.0,0,0
+L016240,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L016258,V-0092,Hobbleholt Steel Co.,Raw Materials,Resins & Plastics,0,0.0,0,0
+L016263,V-0032,Wobblewold Tooling,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L016265,V-0079,Bumblewold Pallet,Packaging,Pallets & Crates,0,0.0,0,0
+L016274,V-0123,Noodlegarth Systems Ltd.,IT,Software & Subscriptions,0,0.0,0,0
+L016314,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L016338,V-0215,Wafflewick Freight Lines,Freight & Logistics,LTL,0,0.0,0,0
+L016363,V-0231,Hobblethwaite Shipping Inc.,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L016378,V-0300,Waddlewold Travel,Office & Admin,Office Supplies,1,0.0,0,0
+L016387,V-0029,Tattleshaw Cutting Tools Inc.,MRO,Bearings & Power Transmission,0,0.0,0,0
+L016401,V-0216,Puddlethwaite Motor Freight Corp.,Freight & Logistics,LTL,0,0.0,0,0
+L016403,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L016406,V-0180,Snufflethwaite Energy LLC,Facilities,Security,0,0.0,0,0
+L016497,V-0064,Tootlestead Film & Tape LLC,Packaging,Pallets & Crates,1,0.0,0,0
+L016509,V-0048,Bobblemere Industrial Supply Inc.,MRO,Lubricants & Chemicals,1,87.81,0,0
+L016510,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L016532,V-0021,Bumblegarth Controls Inc.,MRO,Bearings & Power Transmission,0,22.04,0,0
+L016545,V-0070,Gobblewick Label & Print,Packaging,Labels,0,0.0,0,0
+L016552,V-0208,Picklegarth Trucking,Freight & Logistics,LTL,0,0.0,0,0
+L016556,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L016588,V-0018,Dabblewold Electric Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L016612,V-0178,Nibblewold Power & Light Ltd.,Facilities,Utilities,0,0.0,0,0
+L016615,V-0054,Crumblefen Corrugated Corp.,Packaging,Corrugated Boxes,0,0.0,0,0
+L016621,V-0064,Tootlestead Film & Tape LLC,Packaging,Pallets & Crates,1,0.0,0,0
+L016631,V-0025,Puddlewick Tooling LLC,MRO,Cutting Tools & Abrasives,0,0.0,0,0
+L016643,V-0021,Bumblegarth Controls Inc.,MRO,Bearings & Power Transmission,0,31.49,0,0
+L016649,V-0263,Rufflefen Staffing Corp.,Professional Services,Temporary Labor,0,0.0,0,0
+L016651,V-0078,Togglecombe Wood Products Inc.,Packaging,Pallets & Crates,0,0.0,0,0
+L016671,V-0099,Drizzlewick Aluminum Inc.,Raw Materials,Aluminum,0,0.0,0,0
+L016688,V-0131,Muddlegarth Networks Inc.,IT,Telecom,0,0.0,0,0
+L016695,V-0114,Gobblegarth Technologies,IT,IT Hardware,0,0.0,0,0
+L016701,V-0215,Wafflewick Freight Lines,Freight & Logistics,Parcel,1,0.0,0,0
+L016739,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L016760,V-0087,Ditherstead Metals Co.,Raw Materials,Steel,0,0.0,0,0
+L016768,V-0009,Hobblegarth Industrial Supply Corp.,MRO,Fasteners,0,0.0,0,0
+L016772,V-0288,Wigglecombe Marketing Group Corp.,Office & Admin,Print & Marketing,0,0.0,0,0
+L016777,V-0220,Waddlecombe Courier,Freight & Logistics,Parcel,0,0.0,0,0
+L016786,V-0328,Bristlegarth Distribution,Facilities,Janitorial Supplies,1,0.0,0,0
+L016796,V-0160,Drizzlewold Landscaping Inc.,Facilities,Building Services,0,0.0,0,0
+L016806,V-0273,Bumbleholt CPA Group Corp.,Professional Services,Audit & Tax,0,0.0,0,0
+L016825,V-0324,Jumbleshaw Industrial Supply LLC,MRO,Electrical Supplies,0,0.0,0,0
+L016831,V-0237,Sizzleholt Distribution LLC,Freight & Logistics,Warehousing,0,0.0,0,0
+L016843,V-0232,Gigglestead Forwarding Co.,Freight & Logistics,Ocean & Air,0,0.0,0,0
+L016844,V-0177,Nibbleshaw Power & Light LLC,Facilities,Utilities,0,0.0,0,0

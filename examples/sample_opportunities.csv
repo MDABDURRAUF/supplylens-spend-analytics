@@ -1,0 +1,31 @@
+lever,category,addressable_spend,estimated_opportunity,assumption
+Price variance,Raw Materials,3116359.86,225529.8892,"Item-vendor pairs at least 5% above the best vendor's average price in the same quarter would have cost $451,060 less at that price; 50% of the gap is assumed closable."
+Price variance,Packaging,276589.65,21186.6051,"Item-vendor pairs at least 5% above the best vendor's average price in the same quarter would have cost $42,373 less at that price; 50% of the gap is assumed closable."
+Price variance,MRO,152057.0,10282.0139,"Item-vendor pairs at least 5% above the best vendor's average price in the same quarter would have cost $20,564 less at that price; 50% of the gap is assumed closable."
+Price variance,IT,91614.36,6805.0965,"Item-vendor pairs at least 5% above the best vendor's average price in the same quarter would have cost $13,610 less at that price; 50% of the gap is assumed closable."
+Price variance,Facilities,10914.35,403.7346,Item-vendor pairs at least 5% above the best vendor's average price in the same quarter would have cost $807 less at that price; 50% of the gap is assumed closable.
+Price variance,Office & Admin,3021.23,203.8575,Item-vendor pairs at least 5% above the best vendor's average price in the same quarter would have cost $408 less at that price; 50% of the gap is assumed closable.
+Off-contract spend,Raw Materials,5490769.23,274538.4615,Spend that went past a contract in force; the contract price is assumed 5% lower.
+Off-contract spend,Packaging,1010598.12,50529.906,Spend that went past a contract in force; the contract price is assumed 5% lower.
+Off-contract spend,Professional Services,706222.1,35311.105,Spend that went past a contract in force; the contract price is assumed 5% lower.
+Off-contract spend,IT,646795.11,32339.7555,Spend that went past a contract in force; the contract price is assumed 5% lower.
+Off-contract spend,MRO,291035.01,14551.7505,Spend that went past a contract in force; the contract price is assumed 5% lower.
+Off-contract spend,Freight & Logistics,281931.41,14096.5705,Spend that went past a contract in force; the contract price is assumed 5% lower.
+Off-contract spend,Facilities,95018.85,4750.9425,Spend that went past a contract in force; the contract price is assumed 5% lower.
+Off-contract spend,Office & Admin,22982.24,1149.112,Spend that went past a contract in force; the contract price is assumed 5% lower.
+Vendor consolidation,Raw Materials,4618792.2,138563.766,Spend outside the 3 largest vendors of 2 fragmented subcategories with no contract; moving it to them is assumed to cut its price by 3%.
+Vendor consolidation,Facilities,4134158.45,124024.7535,Spend outside the 3 largest vendors of 5 fragmented subcategories with no contract; moving it to them is assumed to cut its price by 3%.
+Vendor consolidation,Professional Services,3265217.9,97956.537,Spend outside the 3 largest vendors of 4 fragmented subcategories with no contract; moving it to them is assumed to cut its price by 3%.
+Vendor consolidation,Freight & Logistics,2343909.23,70317.2769,Spend outside the 3 largest vendors of 4 fragmented subcategories with no contract; moving it to them is assumed to cut its price by 3%.
+Vendor consolidation,IT,2114423.18,63432.6954,Spend outside the 3 largest vendors of 3 fragmented subcategories with no contract; moving it to them is assumed to cut its price by 3%.
+Vendor consolidation,MRO,786622.1,23598.663,Spend outside the 3 largest vendors of 5 fragmented subcategories with no contract; moving it to them is assumed to cut its price by 3%.
+Vendor consolidation,Packaging,604962.19,18148.8657,Spend outside the 3 largest vendors of 3 fragmented subcategories with no contract; moving it to them is assumed to cut its price by 3%.
+Vendor consolidation,Office & Admin,513038.16,15391.1448,Spend outside the 3 largest vendors of 3 fragmented subcategories with no contract; moving it to them is assumed to cut its price by 3%.
+Payment terms,Raw Materials,32209414.1,106598.303,"Spend paid sooner than net 45; paying at net 45 is valued at 8% a year for the days gained. A financing benefit, not a price cut."
+Payment terms,Professional Services,11415195.83,41854.3022,"Spend paid sooner than net 45; paying at net 45 is valued at 8% a year for the days gained. A financing benefit, not a price cut."
+Payment terms,IT,7722930.9,31888.2988,"Spend paid sooner than net 45; paying at net 45 is valued at 8% a year for the days gained. A financing benefit, not a price cut."
+Payment terms,Freight & Logistics,6152233.29,29926.342,"Spend paid sooner than net 45; paying at net 45 is valued at 8% a year for the days gained. A financing benefit, not a price cut."
+Payment terms,Facilities,7228700.28,27918.8072,"Spend paid sooner than net 45; paying at net 45 is valued at 8% a year for the days gained. A financing benefit, not a price cut."
+Payment terms,Packaging,3705166.2,12576.595,"Spend paid sooner than net 45; paying at net 45 is valued at 8% a year for the days gained. A financing benefit, not a price cut."
+Payment terms,MRO,1964225.98,8249.1708,"Spend paid sooner than net 45; paying at net 45 is valued at 8% a year for the days gained. A financing benefit, not a price cut."
+Payment terms,Office & Admin,1303692.78,4779.9102,"Spend paid sooner than net 45; paying at net 45 is valued at 8% a year for the days gained. A financing benefit, not a price cut."

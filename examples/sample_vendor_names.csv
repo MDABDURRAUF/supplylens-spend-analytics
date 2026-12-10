@@ -1,0 +1,781 @@
+vendor_name,vendor_key,vendor_id,vendor,match_type,confidence,lines,spend
+Ditherstead Metals Co.,ditherstead metal,VG-0001,Ditherstead Metals Co.,exact,1.0,252,6892644.29
+Ditherstead Mtls. Co.,ditherstead mtls,VG-0001,Ditherstead Metals Co.,one word abbreviated,0.93,92,2985864.99
+DITHERSTEAD METALS,ditherstead metal,VG-0001,Ditherstead Metals Co.,same after clean-up,1.0,77,1909348.48
+Fizzleholt Metals Inc.,fizzleholt metal,VG-0002,Fizzleholt Metals Inc.,exact,1.0,195,3984000.19
+FIZZLEHOLT METALS (A,fizzleholt metal a,VG-0002,Fizzleholt Metals Inc.,cut-off or shortened name,0.93,99,2177035.32
+Whifflecombe Polymers Co.,whifflecombe polymer,VG-0003,Whifflecombe Polymers Co.,exact,1.0,174,3079461.11
+"Whifflecombe Polymers, Co.",whifflecombe polymer,VG-0003,Whifflecombe Polymers Co.,same after clean-up,1.0,73,1310426.67
+Whifflecombe Polymers Co. - DC,whifflecombe polymer,VG-0003,Whifflecombe Polymers Co.,same after clean-up,1.0,38,765395.61
+Wigglemere Steel Inc.,wigglemere steel,VG-0004,Wigglemere Steel Inc.,exact,1.0,107,2493112.2
+Wigglemere Stl Inc.,wigglemere stl,VG-0004,Wigglemere Steel Inc.,one word abbreviated,0.93,30,834838.78
+Fizzleshaw Aluminum,fizzleshaw aluminum,VG-0005,Fizzleshaw Aluminum,exact,1.0,102,2034007.16
+Fizzle Shaw Aluminum,fizzle shaw aluminum,VG-0005,Fizzleshaw Aluminum,"same letters, different spacing",0.97,21,346211.36
+Squabbleholt Workforce Solutions,squabbleholt workforce solution,VG-0006,Squabbleholt Workforce Solutions,exact,1.0,284,1884046.29
+SQUABBLEHOLT WORKFORCE SOLUTIONS,squabbleholt workforce solution,VG-0006,Squabbleholt Workforce Solutions,same after clean-up,1.0,67,472325.4
+Sizzlewick Advisory Group,sizzlewick advisory group,VG-0007,Sizzlewick Advisory Group,exact,1.0,50,1405552.31
+Sizzlewick Advisory Group Co,sizzlewick advisory group,VG-0007,Sizzlewick Advisory Group,same after clean-up,1.0,27,889605.89
+Drizzlewick Aluminum Inc.,drizzlewick aluminum,VG-0008,Drizzlewick Aluminum Inc.,exact,1.0,50,1304607.4
+Drizzlewick Aluminum Inc,drizzlewick aluminum,VG-0008,Drizzlewick Aluminum Inc.,same after clean-up,1.0,25,608410.55
+drizzlewick aluminum inc,drizzlewick aluminum,VG-0008,Drizzlewick Aluminum Inc.,same after clean-up,1.0,20,317090.42
+Tumblemere Cloud Co.,tumblemere cloud,VG-0009,Tumblemere Cloud Co.,exact,1.0,57,525694.33
+Tumblemere Cloud Co. (ACH),tumblemere cloud,VG-0009,Tumblemere Cloud Co.,same after clean-up,1.0,37,451484.59
+The Tumblemere Cloud Co.,tumblemere cloud,VG-0009,Tumblemere Cloud Co.,same after clean-up,1.0,26,322943.07
+TUMBLEMERE CLOUD CO.,tumblemere cloud,VG-0009,Tumblemere Cloud Co.,same after clean-up,1.0,13,119269.94
+TUMBLEMERE CLOUD,tumblemere cloud,VG-0009,Tumblemere Cloud Co.,same after clean-up,1.0,11,94309.89
+Wobblegarth Technology Solutions Corp.,wobblegarth technology solution,VG-0010,Wobblegarth Technology Solutions Corp.,exact,1.0,58,617350.45
+Woblegarth Technology Solns Corp.,woblegarth technology solns,VG-0010,Wobblegarth Technology Solutions Corp.,one-letter difference in the leading word,0.95,27,285708.8
+wobblegarth tech solutions corp.,wobblegarth technology solution,VG-0010,Wobblegarth Technology Solutions Corp.,same after clean-up,1.0,25,216234.93
+"Wobblegarth Tech Solutions, Corp.",wobblegarth technology solution,VG-0010,Wobblegarth Technology Solutions Corp.,same after clean-up,1.0,20,144747.27
+Wobblegorth Technology Solutions Inc.,wobblegorth technology solution,VG-0010,Wobblegarth Technology Solutions Corp.,one-letter difference in the leading word,0.95,8,86316.14
+Wobblegarth Technology Solns. Corp. *USE THIS*,wobblegarth technology solns,VG-0010,Wobblegarth Technology Solutions Corp.,one-letter difference in the leading word,0.95,6,72117.45
+Wobblegorth Technology Inc.,wobblegorth technology,VG-0010,Wobblegarth Technology Solutions Corp.,cut-off or shortened name,0.93,2,18071.83
+Jumbleholt Water Authority LLC,jumbleholt water authority,VG-0011,Jumbleholt Water Authority LLC,exact,1.0,44,1010163.5
+JUMBLEHOLT WATER AUTHORITY LLC,jumbleholt water authority,VG-0011,Jumbleholt Water Authority LLC,same after clean-up,1.0,12,239164.03
+jumbleholt water authority llc,jumbleholt water authority,VG-0011,Jumbleholt Water Authority LLC,same after clean-up,1.0,9,172761.34
+GUZZLEMERE PARTNERS,guzzlemere partner,VG-0012,GUZZLEMERE PARTNERS,exact,1.0,18,464062.58
+Guzzlemere Partners Corp.,guzzlemere partner,VG-0012,GUZZLEMERE PARTNERS,same after clean-up,1.0,17,830152.55
+Guzzlemere Partners,guzzlemere partner,VG-0012,GUZZLEMERE PARTNERS,same after clean-up,1.0,3,64555.08
+Guzzlemere Partners Corp,guzzlemere partner,VG-0012,GUZZLEMERE PARTNERS,same after clean-up,1.0,1,47334.81
+Gobblegarth Technologies,gobblegarth technology,VG-0013,Gobblegarth Technologies,exact,1.0,194,833083.77
+GOBBLEGARTH TECHNOLOGIES LLC,gobblegarth technology,VG-0013,Gobblegarth Technologies,same after clean-up,1.0,74,279042.27
+GOBBLEGARTH TECH,gobblegarth technology,VG-0013,Gobblegarth Technologies,same after clean-up,1.0,46,226455.43
+Squabblewick Forwarding,squabblewick forwarding,VG-0014,Squabblewick Forwarding,exact,1.0,65,591382.98
+Squabblewick Forwarding - Branch 14,squabblewick forwarding,VG-0014,Squabblewick Forwarding,same after clean-up,1.0,37,257872.71
+SQUABBLEWICK FORWARDING,squabblewick forwarding,VG-0014,Squabblewick Forwarding,same after clean-up,1.0,26,183649.07
+Squabbllewick Forwarding Inc,squabbllewick forwarding,VG-0014,Squabblewick Forwarding,one-letter difference in the leading word,0.95,15,176962.78
+Sizzleholt Distribution LLC,sizzleholt distribution,VG-0015,Sizzleholt Distribution LLC,exact,1.0,61,592390.08
+Sizzleholt Distriution,sizzleholt distriution,VG-0015,Sizzleholt Distribution LLC,one-letter difference,0.95,29,300620.81
+sizzleholt distribution llc,sizzleholt distribution,VG-0015,Sizzleholt Distribution LLC,same after clean-up,1.0,21,279782.76
+Bumblecombe Steel Inc.,bumblecombe steel,VG-0016,Bumblecombe Steel Inc.,exact,1.0,41,808988.26
+BUMBLECOMBE STEEL INC.,bumblecombe steel,VG-0016,Bumblecombe Steel Inc.,same after clean-up,1.0,20,336581.5
+Crumblewick Accounting LLC,crumblewick accounting,VG-0017,Crumblewick Accounting LLC,exact,1.0,23,300059.91
+"CRUMBLEWICK ACCTG, LLC",crumblewick accounting,VG-0017,Crumblewick Accounting LLC,same after clean-up,1.0,21,328106.34
+CRUMBLEWICK ACCOUNTING L,crumblewick accounting l,VG-0017,Crumblewick Accounting LLC,cut-off or shortened name,0.93,9,357778.61
+CRUMBLEWICK ACCOUNTING,crumblewick accounting,VG-0017,Crumblewick Accounting LLC,same after clean-up,1.0,4,95211.67
+Rufflethwaite Trucking LLC,rufflethwaite trucking,VG-0018,Rufflethwaite Trucking LLC,exact,1.0,197,621462.22
+Rufflethwaite Trucking L.L.C. - West,rufflethwaite trucking,VG-0018,Rufflethwaite Trucking LLC,same after clean-up,1.0,61,176932.99
+Rufflethwaite Trucking,rufflethwaite trucking,VG-0018,Rufflethwaite Trucking LLC,same after clean-up,1.0,46,138487.02
+Rufflethwaite Trkg Llc,rufflethwaite trkg,VG-0018,Rufflethwaite Trucking LLC,one word abbreviated,0.93,45,118316.8
+Crumblefen Corrugated Corp.,crumblefen corrugated,VG-0019,Crumblefen Corrugated Corp.,exact,1.0,131,354897.0
+Crumblefen Corrugated Corp. #2,crumblefen corrugated,VG-0019,Crumblefen Corrugated Corp.,same after clean-up,1.0,87,255736.45
+Crumblefen Corrugated (ACH),crumblefen corrugated,VG-0019,Crumblefen Corrugated Corp.,same after clean-up,1.0,80,254362.3
+Crumblefen Corrugated,crumblefen corrugated,VG-0019,Crumblefen Corrugated Corp.,same after clean-up,1.0,44,120571.13
+Crumbleefn Corrugated Corp.,crumbleefn corrugated,VG-0019,Crumblefen Corrugated Corp.,one-letter difference in the leading word,0.95,22,64877.41
+Hobbleholt Steel Co.,hobbleholt steel,VG-0020,Hobbleholt Steel Co.,exact,1.0,52,989113.55
+TOGGLEMERE LEGAL PA,togglemere legal pa,VG-0021,Togglemere Legal Partners Corp.,cut-off or shortened name,0.93,20,303832.42
+Togglemere Legal Partners Corp.,togglemere legal partner,VG-0021,Togglemere Legal Partners Corp.,exact,1.0,20,270675.46
+Togglemere Legal Partnes Corp.,togglemere legal partnes,VG-0021,Togglemere Legal Partners Corp.,one-letter difference,0.95,20,212183.59
+Togglemere Legal Partners Corp,togglemere legal partner,VG-0021,Togglemere Legal Partners Corp.,same after clean-up,1.0,15,163378.74
+TOGGLEMERE LEGAL PAR,togglemere legal par,VG-0021,Togglemere Legal Partners Corp.,one word abbreviated,0.93,1,22408.11
+Tattlecombe Alloys,tattlecombe alloy,VG-0022,Tattlecombe Alloys,exact,1.0,30,796297.34
+Tattlecombe Alloys Inc,tattlecombe alloy,VG-0022,Tattlecombe Alloys,same after clean-up,1.0,4,48315.27
+TATTLECOMBE ALLOYS CO,tattlecombe alloy,VG-0022,Tattlecombe Alloys,same after clean-up,1.0,2,43607.46
+Wobblestead Metals LLC,wobblestead metal,VG-0023,Wobblestead Metals LLC,exact,1.0,18,475228.53
+wobblestead metals llc,wobblestead metal,VG-0023,Wobblestead Metals LLC,same after clean-up,1.0,5,126874.71
+Wobbletead Metals LLC,wobbletead metal,VG-0023,Wobblestead Metals LLC,one-letter difference in the leading word,0.95,3,67082.14
+Wobblestead Metals Llc,wobblestead metal,VG-0023,Wobblestead Metals LLC,same after clean-up,1.0,2,54942.24
+Wobbblestead Metals LLC,wobbblestead metal,VG-0023,Wobblestead Metals LLC,one-letter difference in the leading word,0.95,2,47873.65
+Crumblemere Workforce Solutions Co.,crumblemere workforce solution,VG-0024,Crumblemere Workforce Solutions Co.,exact,1.0,28,459106.59
+CRUMBLEMERE WORKFORCE,crumblemere workforce,VG-0024,Crumblemere Workforce Solutions Co.,cut-off or shortened name,0.93,9,157892.27
+Crumblemere Workfoce Solutions Co.,crumblemere workfoce solution,VG-0024,Crumblemere Workforce Solutions Co.,one-letter difference,0.95,7,63949.32
+Crumble Mere Workforce Solns Co.,crumble mere workforce solns,VG-0024,Crumblemere Workforce Solutions Co.,"same letters, different spacing",0.97,6,50059.12
+CRUMBLEMERE WORKFORCE SOLNS CO,crumblemere workforce solns,VG-0024,Crumblemere Workforce Solutions Co.,"same letters, different spacing",0.97,2,10532.08
+Mizzlemere Packaging LLC,mizzlemere packaging,VG-0025,Mizzlemere Packaging LLC,exact,1.0,171,544974.09
+Mizzlemere Packaging - East,mizzlemere packaging,VG-0025,Mizzlemere Packaging LLC,same after clean-up,1.0,46,137600.01
+Bobblegarth Accounting Inc.,bobblegarth accounting,VG-0026,Bobblegarth Accounting Inc.,exact,1.0,20,332728.63
+Bobblegarth Acctg Inc.,bobblegarth accounting,VG-0026,Bobblegarth Accounting Inc.,same after clean-up,1.0,7,198816.95
+BOBBLEGARTH ACCOUNTING INC.,bobblegarth accounting,VG-0026,Bobblegarth Accounting Inc.,same after clean-up,1.0,4,127514.71
+Bobblegarth Accounting,bobblegarth accounting,VG-0026,Bobblegarth Accounting Inc.,same after clean-up,1.0,2,22491.26
+Gigglecombe Plastics Co.,gigglecombe plastic,VG-0027,Gigglecombe Plastics Co.,exact,1.0,9,141910.57
+Gigglecombe Plastics Co,gigglecombe plastic,VG-0027,Gigglecombe Plastics Co.,same after clean-up,1.0,8,195828.88
+GIGGLECOMBE PLASTICS COM,gigglecombe plastic com,VG-0027,Gigglecombe Plastics Co.,cut-off or shortened name,0.93,8,147080.8
+Gigglecombe Plastics,gigglecombe plastic,VG-0027,Gigglecombe Plastics Co.,same after clean-up,1.0,3,121494.05
+"Gigglecombe Plstcs, Co.",gigglecombe plstcs,VG-0027,Gigglecombe Plastics Co.,one word abbreviated,0.93,1,48096.48
+Gigglecombe Plstcs Co.,gigglecombe plstcs,VG-0027,Gigglecombe Plastics Co.,one word abbreviated,0.93,1,12695.28
+Noodlegarth Systems Ltd.,noodlegarth system,VG-0028,Noodlegarth Systems Ltd.,exact,1.0,34,458628.78
+noodlegarth systems ltd.,noodlegarth system,VG-0028,Noodlegarth Systems Ltd.,same after clean-up,1.0,10,106181.4
+"Noodlegarth Sys, Ltd.",noodlegarth system,VG-0028,Noodlegarth Systems Ltd.,same after clean-up,1.0,8,92788.43
+Squabblecombe Film & Tape LLC,squabblecombe film tape,VG-0029,Squabblecombe Film & Tape LLC,exact,1.0,248,500265.32
+SQUABBLECOMBE FILM,squabblecombe film,VG-0029,Squabblecombe Film & Tape LLC,cut-off or shortened name,0.93,33,58462.54
+"Squabbleocmbe Film and Tape, LLC",squabbleocmbe film tape,VG-0029,Squabblecombe Film & Tape LLC,one-letter difference in the leading word,0.95,31,56751.57
+Jumblegarth Transport,jumblegarth transport,VG-0030,Jumblegarth Transport,exact,1.0,154,609928.98
+Gigglestead Forwarding Co.,gigglestead forwarding,VG-0031,Gigglestead Forwarding Co.,exact,1.0,36,310112.26
+Gigglestead Forwarding Co,gigglestead forwarding,VG-0031,Gigglestead Forwarding Co.,same after clean-up,1.0,15,105113.51
+gigglestead forwarding co.,gigglestead forwarding,VG-0031,Gigglestead Forwarding Co.,same after clean-up,1.0,13,184643.68
+Nibbleholt Mechanical Co.,nibbleholt mechanical,VG-0032,Nibbleholt Mechanical Co.,exact,1.0,69,274645.41
+NIBBLEHOLT MECHANICAL,nibbleholt mechanical,VG-0032,Nibbleholt Mechanical Co.,same after clean-up,1.0,36,187928.27
+NIBBLEHOLT MECHANICAL CO.,nibbleholt mechanical,VG-0032,Nibbleholt Mechanical Co.,same after clean-up,1.0,31,128877.9
+Rumblefen Alloys Inc.,rumblefen alloy,VG-0033,Rumblefen Alloys Inc.,exact,1.0,14,261190.54
+RUMBLEFEN ALLOYS INC,rumblefen alloy,VG-0033,Rumblefen Alloys Inc.,same after clean-up,1.0,9,218248.69
+Rumble Fen Alloys Incorporated,rumble fen alloy,VG-0033,Rumblefen Alloys Inc.,"same letters, different spacing",0.97,8,106033.95
+Nibbleshaw Power & Light LLC,nibbleshaw power light,VG-0034,Nibbleshaw Power & Light LLC,exact,1.0,12,232691.85
+Nibble Shaw Power & Light LLC - DC,nibble shaw power light,VG-0034,Nibbleshaw Power & Light LLC,"same letters, different spacing",0.97,6,132855.07
+nibbleshaw power & light l.l.c.,nibbleshaw power light,VG-0034,Nibbleshaw Power & Light LLC,same after clean-up,1.0,6,85172.35
+nibbleshaw power & light llc,nibbleshaw power light,VG-0034,Nibbleshaw Power & Light LLC,same after clean-up,1.0,4,90405.8
+NIBBLESHAW POWER & LIGHT L.L.C.,nibbleshaw power light,VG-0034,Nibbleshaw Power & Light LLC,same after clean-up,1.0,2,25929.05
+Nibbleshaw Power & Light - Plant 2,nibbleshaw power light,VG-0034,Nibbleshaw Power & Light LLC,same after clean-up,1.0,2,14505.07
+Fiddlethwoite Waste Services Corp.,fiddlethwoite waste service,VG-0035,Fiddlethwoite Waste Services Corp.,exact,1.0,20,305912.86
+Fiddlethwoite Waste Services Inc.,fiddlethwoite waste service,VG-0035,Fiddlethwoite Waste Services Corp.,same after clean-up,1.0,15,120090.07
+Fiddlethwoite Waste Services Corp,fiddlethwoite waste service,VG-0035,Fiddlethwoite Waste Services Corp.,same after clean-up,1.0,5,93426.99
+Fiddlethwoite Waste Svcs.,fiddlethwoite waste service,VG-0035,Fiddlethwoite Waste Services Corp.,same after clean-up,1.0,3,50958.76
+Togglecombe Wood Products Inc.,togglecombe wood product,VG-0036,Togglecombe Wood Products Inc.,exact,1.0,155,550055.37
+Kibbleholt Protective Services Inc.,kibbleholt protective service,VG-0037,Kibbleholt Protective Services Inc.,exact,1.0,28,290097.79
+Kibbleholt Protective Services Inc. *USE THIS*,kibbleholt protective service,VG-0037,Kibbleholt Protective Services Inc.,same after clean-up,1.0,12,135856.59
+Kibble Holt Protective Svcs. Inc.,kibble holt protective service,VG-0037,Kibbleholt Protective Services Inc.,"same letters, different spacing",0.97,10,118638.5
+Crumbleholt Global Logistics LLC,crumbleholt global logistics,VG-0038,Crumbleholt Global Logistics LLC,exact,1.0,57,532337.08
+Scuttlecombe Technology Solutions,scuttlecombe technology solution,VG-0039,Scuttlecombe Technology Solutions,exact,1.0,31,262403.66
+scuttlecombe technology solutions inc,scuttlecombe technology solution,VG-0039,Scuttlecombe Technology Solutions,same after clean-up,1.0,15,156112.98
+Scuttlecombe Technology LLC,scuttlecombe technology,VG-0039,Scuttlecombe Technology Solutions,cut-off or shortened name,0.93,13,94782.24
+scuttlecombe technology,scuttlecombe technology,VG-0039,Scuttlecombe Technology Solutions,cut-off or shortened name,0.93,2,15334.27
+Drizzlemore Heating & Cooling LLC,drizzlemore heating cooling,VG-0040,Drizzlemore Heating & Cooling LLC,exact,1.0,21,255188.08
+DRIZZLEMORE HEATIN,drizzlemore heatin,VG-0040,Drizzlemore Heating & Cooling LLC,cut-off or shortened name,0.93,8,181004.5
+"Drizzlemore Heating and Cooling, LLC.",drizzlemore heating cooling,VG-0040,Drizzlemore Heating & Cooling LLC,same after clean-up,1.0,7,35308.46
+Drizzlemore Heating and Cooling LLC,drizzlemore heating cooling,VG-0040,Drizzlemore Heating & Cooling LLC,same after clean-up,1.0,3,56595.04
+Wigglecombe Marketing Group Corp.,wigglecombe marketing group,VG-0041,Wigglecombe Marketing Group Corp.,exact,1.0,83,334941.36
+Wigglecombe Marketing Group Corp. (ACH),wigglecombe marketing group,VG-0041,Wigglecombe Marketing Group Corp.,same after clean-up,1.0,27,119232.14
+Wiggglecombe Marketing Group Corp.,wiggglecombe marketing group,VG-0041,Wigglecombe Marketing Group Corp.,one-letter difference in the leading word,0.95,10,39438.05
+Fiddlecombe Legal Partners Inc.,fiddlecombe legal partner,VG-0042,Fiddlecombe Legal Partners Inc.,exact,1.0,20,266174.23
+Fiddlecombe Legal Partners Incorporated,fiddlecombe legal partner,VG-0042,Fiddlecombe Legal Partners Inc.,same after clean-up,1.0,16,131312.45
+The Fiddlecoombe Legal Partners Inc.,fiddlecoombe legal partner,VG-0042,Fiddlecombe Legal Partners Inc.,one-letter difference in the leading word,0.95,3,73401.93
+"Fiddlecombe Legal Partners, Inc.",fiddlecombe legal partner,VG-0042,Fiddlecombe Legal Partners Inc.,same after clean-up,1.0,2,15833.88
+Fiddlethwaite Waste Services Inc.,fiddlethwaite waste service,VG-0043,Fiddlethwaite Waste Services Inc.,exact,1.0,33,145826.27
+Fiddlethwaite Waste Svcs Inc,fiddlethwaite waste service,VG-0043,Fiddlethwaite Waste Services Inc.,same after clean-up,1.0,18,71699.74
+Fiddlethwaite Waste Services,fiddlethwaite waste service,VG-0043,Fiddlethwaite Waste Services Inc.,same after clean-up,1.0,18,54664.91
+THE FIDDLETHWAITE WASTE SERVICES INC.,fiddlethwaite waste service,VG-0043,Fiddlethwaite Waste Services Inc.,same after clean-up,1.0,17,73888.31
+FIDDLETHWAITE WASTE SERVICES INC.,fiddlethwaite waste service,VG-0043,Fiddlethwaite Waste Services Inc.,same after clean-up,1.0,15,44222.75
+FIDDLETHWAITE WASTE SERVICES INCORPORATED,fiddlethwaite waste service,VG-0043,Fiddlethwaite Waste Services Inc.,same after clean-up,1.0,9,75339.72
+FIDDLETHWAITE WASTE SERV,fiddlethwaite waste serv,VG-0043,Fiddlethwaite Waste Services Inc.,one word abbreviated,0.93,8,8104.87
+Tootleshaw Advisory Group,tootleshaw advisory group,VG-0044,Tootleshaw Advisory Group,exact,1.0,13,303332.99
+TOOTLESHAW ADVISORY GROUP #2,tootleshaw advisory group,VG-0044,Tootleshaw Advisory Group,same after clean-up,1.0,5,164842.77
+Guzzleshaw Steel Service Co.,guzzleshaw steel service,VG-0045,Guzzleshaw Steel Service Co.,exact,1.0,8,432662.47
+Guzzleshaw Stl. Service Co.,guzzleshaw stl service,VG-0045,Guzzleshaw Steel Service Co.,one word abbreviated,0.93,3,32170.92
+Quibblestead Express LLC,quibblestead express,VG-0046,Quibblestead Express LLC,exact,1.0,12,103273.23
+"Quibblestead Express, LLC",quibblestead express,VG-0046,Quibblestead Express LLC,same after clean-up,1.0,11,89585.69
+Quibblestead Express,quibblestead express,VG-0046,Quibblestead Express LLC,same after clean-up,1.0,7,26418.84
+Quibblestead Express LLC - DC,quibblestead express,VG-0046,Quibblestead Express LLC,same after clean-up,1.0,5,60459.69
+QUIBBLESTEAD EXPRESS LL,quibblestead express ll,VG-0046,Quibblestead Express LLC,cut-off or shortened name,0.93,5,53645.34
+quibblestead express llc,quibblestead express,VG-0046,Quibblestead Express LLC,same after clean-up,1.0,4,14662.37
+quibblestead express llc (new),quibblestead express,VG-0046,Quibblestead Express LLC,same after clean-up,1.0,2,93553.68
+Gigglewold Property Services Ltd.,gigglewold property service,VG-0047,Gigglewold Property Services Ltd.,exact,1.0,104,344810.16
+Gigglewold Property Svcs Ltd.,gigglewold property service,VG-0047,Gigglewold Property Services Ltd.,same after clean-up,1.0,19,51452.44
+Gigglewold Property,gigglewold property,VG-0047,Gigglewold Property Services Ltd.,cut-off or shortened name,0.93,13,45279.01
+Tumblewold Partners Inc,tumblewold partner,VG-0048,Tumblewold Partners Inc,exact,1.0,4,85663.93
+Tumblewold Partners,tumblewold partner,VG-0048,Tumblewold Partners Inc,same after clean-up,1.0,4,83119.06
+Tumble Wold Partners,tumble wold partner,VG-0048,Tumblewold Partners Inc,"same letters, different spacing",0.97,2,212508.3
+Tumblewold Partners Co,tumblewold partner,VG-0048,Tumblewold Partners Inc,same after clean-up,1.0,2,56784.16
+Picklecombe Law Group LLC,picklecombe law group,VG-0049,Picklecombe Law Group LLC,exact,1.0,31,421055.48
+PICKLECOMBE LAW GRP LLC,picklecombe law group,VG-0049,Picklecombe Law Group LLC,same after clean-up,1.0,1,12346.38
+Nibblewold Power & Light Ltd.,nibblewold power light,VG-0050,Nibblewold Power & Light Ltd.,exact,1.0,5,143406.55
+Nibblewold Power & Light Ltd,nibblewold power light,VG-0050,Nibblewold Power & Light Ltd.,same after clean-up,1.0,4,60368.92
+NIBBLEWOLD POWER & LIG,nibblewold power lig,VG-0050,Nibblewold Power & Light Ltd.,one word abbreviated,0.93,2,71153.07
+NIBBLEWOLD POWIR,nibblewold powir,VG-0050,Nibblewold Power & Light Ltd.,one-letter difference,0.95,2,50822.94
+NIBBLEWOLD POWER LTD.,nibblewold power,VG-0050,Nibblewold Power & Light Ltd.,one-letter difference,0.95,2,41568.74
+Nibblewold Power & Liight Ltd.,nibblewold power liight,VG-0050,Nibblewold Power & Light Ltd.,one-letter difference,0.95,2,22285.12
+"NIBBLEWOLD POWER AND LIGHT, LTD.",nibblewold power light,VG-0050,Nibblewold Power & Light Ltd.,same after clean-up,1.0,2,10905.35
+nibblewold power & light,nibblewold power light,VG-0050,Nibblewold Power & Light Ltd.,same after clean-up,1.0,1,17832.98
+Crumblewold Cloud LLC,crumblewold cloud,VG-0051,Crumblewold Cloud LLC,exact,1.0,28,209946.44
+Crumblewold Clod LLC,crumblewold clod,VG-0051,Crumblewold Cloud LLC,one-letter difference,0.95,15,98565.84
+CRUMBLEWOLD CLOUD LLC,crumblewold cloud,VG-0051,Crumblewold Cloud LLC,same after clean-up,1.0,5,53708.02
+CRUMBLEWOLD CLOUD LL,crumblewold cloud ll,VG-0051,Crumblewold Cloud LLC,cut-off or shortened name,0.93,4,55302.98
+Rufflemere Software Inc.,rufflemere software,VG-0052,Rufflemere Software Inc.,exact,1.0,15,178839.6
+"Rufflemere Software, Incorporated",rufflemere software,VG-0052,Rufflemere Software Inc.,same after clean-up,1.0,9,76978.83
+Rufflemere Software Inc,rufflemere software,VG-0052,Rufflemere Software Inc.,same after clean-up,1.0,8,89905.76
+RUFFLEMERE SOFTWARE INC.,rufflemere software,VG-0052,Rufflemere Software Inc.,same after clean-up,1.0,5,48597.81
+RUFFLEMERE SOFTWRAE INC,rufflemere softwrae,VG-0052,Rufflemere Software Inc.,one-letter difference,0.95,2,22573.62
+Muddlegarth Networks Inc.,muddlegarth network,VG-0053,Muddlegarth Networks Inc.,exact,1.0,72,174776.58
+"Muddlegarth Networks, Inc.",muddlegarth network,VG-0053,Muddlegarth Networks Inc.,same after clean-up,1.0,31,82878.13
+MUDDLEGARTH NETWORKS INC. - WEST,muddlegarth network,VG-0053,Muddlegarth Networks Inc.,same after clean-up,1.0,19,35783.38
+MUDDLEGARTH NETWORKS IN,muddlegarth network in,VG-0053,Muddlegarth Networks Inc.,cut-off or shortened name,0.93,18,46965.63
+"Muddlegarth Networks, INC",muddlegarth network,VG-0053,Muddlegarth Networks Inc.,same after clean-up,1.0,17,37863.56
+MUDDLEGARTH NETWORKS INC,muddlegarth network,VG-0053,Muddlegarth Networks Inc.,same after clean-up,1.0,9,24728.83
+Rufflefen Staffing Corp.,rufflefen staffing,VG-0054,Rufflefen Staffing Corp.,exact,1.0,27,214497.74
+Rufflefen Staffing Corp,rufflefen staffing,VG-0054,Rufflefen Staffing Corp.,same after clean-up,1.0,12,96424.88
+RUFFLEFEN STAFFING CORP,rufflefen staffing,VG-0054,Rufflefen Staffing Corp.,same after clean-up,1.0,11,58382.18
+RUFFLEFEN STAFFING COR,rufflefen staffing cor,VG-0054,Rufflefen Staffing Corp.,cut-off or shortened name,0.93,5,20543.42
+Snufflecombe Warehousing LLC,snufflecombe warehousing,VG-0055,Snufflecombe Warehousing LLC,exact,1.0,25,211425.76
+"Snufflecombe Warehousing, LLC",snufflecombe warehousing,VG-0055,Snufflecombe Warehousing LLC,same after clean-up,1.0,11,101591.47
+SNUFFLECOMBE WAREHOUSING LLC,snufflecombe warehousing,VG-0055,Snufflecombe Warehousing LLC,same after clean-up,1.0,8,74192.5
+Drizzlemere Heating & Cooling Corp.,drizzlemere heating cooling,VG-0056,Drizzlemere Heating & Cooling Corp.,exact,1.0,58,283313.37
+Drizzlemere Heating & Cooilng Corporation,drizzlemere heating cooilng,VG-0056,Drizzlemere Heating & Cooling Corp.,one-letter difference,0.95,19,103020.12
+Bumblewold Pallet,bumblewold pallet,VG-0057,Bumblewold Pallet,exact,1.0,112,382657.69
+Bristlethwaite Accounting Inc.,bristlethwaite accounting,VG-0058,Bristlethwaite Accounting Inc.,exact,1.0,14,371245.96
+Puddleshaw Logistics Inc.,puddleshaw logistics,VG-0059,Puddleshaw Logistics Inc.,exact,1.0,8,105190.19
+Puddleshaw Logis INC,puddleshaw logis,VG-0059,Puddleshaw Logistics Inc.,one word abbreviated,0.93,7,163934.04
+Puddleshaw Logistics Inc. (ACH),puddleshaw logistics,VG-0059,Puddleshaw Logistics Inc.,same after clean-up,1.0,2,37419.48
+"Puddlsehaw Logistics, Inc.",puddlsehaw logistics,VG-0059,Puddleshaw Logistics Inc.,one-letter difference in the leading word,0.95,2,26376.07
+"Puddleshaw Logistics, Inc. - West",puddleshaw logistics,VG-0059,Puddleshaw Logistics Inc.,same after clean-up,1.0,1,8782.86
+Puddleshaw Logistics,puddleshaw logistics,VG-0059,Puddleshaw Logistics Inc.,same after clean-up,1.0,1,3203.64
+Hobblecombe Motor Freight Inc.,hobblecombe motor freight,VG-0060,Hobblecombe Motor Freight Inc.,exact,1.0,507,340473.21
+Togglecmobe Wood Products Inc.,togglecmobe wood product,VG-0061,Togglecmobe Wood Products Inc.,exact,1.0,86,330808.1
+Wafflewold Plastics Inc.,wafflewold plastic,VG-0062,Wafflewold Plastics Inc.,exact,1.0,11,252659.35
+WAFFLEWOLD PLASTICS IN,wafflewold plastic in,VG-0062,Wafflewold Plastics Inc.,cut-off or shortened name,0.93,6,75381.64
+Bumblemere Telecom LLC,bumblemere telecom,VG-0063,Bumblemere Telecom LLC,exact,1.0,29,257782.82
+"BUMBLEMERE TELECOM, LLC",bumblemere telecom,VG-0063,Bumblemere Telecom LLC,same after clean-up,1.0,7,50793.63
+Bumbleholt CPA Group Corp.,bumbleholt cpa group,VG-0064,Bumbleholt CPA Group Corp.,exact,1.0,15,298319.29
+Puddlewick Tooling LLC,puddlewick tooling,VG-0065,Puddlewick Tooling LLC,exact,1.0,352,216996.63
+"puddlewick tooling, llc",puddlewick tooling,VG-0065,Puddlewick Tooling LLC,same after clean-up,1.0,110,80662.83
+Tootlestead Film & Tape LLC,tootlestead film tape,VG-0066,Tootlestead Film and Tape LLC OLD ACCT,cut-off or shortened name,0.93,29,100321.48
+Tootlestead Film and Tape LLC OLD ACCT,tootlestead film tape llc old acct,VG-0066,Tootlestead Film and Tape LLC OLD ACCT,exact,1.0,27,106683.97
+Tootlestead Film & Tape LLC OLD ACCT,tootlestead film tape llc old acct,VG-0066,Tootlestead Film and Tape LLC OLD ACCT,same after clean-up,1.0,18,86042.25
+Squabblethwaite Lubricants LLC,squabblethwaite lubricants,VG-0067,Squabblethwaite Lubricants LLC,exact,1.0,118,127393.71
+SQUABBLETHWAITE LUBRICANTS LLC,squabblethwaite lubricants,VG-0067,Squabblethwaite Lubricants LLC,same after clean-up,1.0,69,85993.98
+SQUABBLETHWAITE LUBRICANTS,squabblethwaite lubricants,VG-0067,Squabblethwaite Lubricants LLC,same after clean-up,1.0,60,62455.46
+"SQUABBLETHWAITE LUBRICANTS, LLC",squabblethwaite lubricants,VG-0067,Squabblethwaite Lubricants LLC,same after clean-up,1.0,15,13315.29
+Puddlefen Polymers Inc.,puddlefen polymer,VG-0068,Puddlefen Polymers Inc.,exact,1.0,12,287568.48
+Tootleholt General Supply LLC,tootleholt general supply,VG-0069,Tootleholt General Supply LLC,exact,1.0,242,240539.63
+"Tootleholt General Supply, LLC",tootleholt general supply,VG-0069,Tootleholt General Supply LLC,same after clean-up,1.0,52,44674.75
+Kibbleshaw Security Co.,kibbleshaw security,VG-0070,Kibbleshaw Security Co.,exact,1.0,45,234463.76
+Kibbleshaw Security,kibbleshaw security,VG-0070,Kibbleshaw Security Co.,same after clean-up,1.0,8,42578.59
+Dithershaw Power & Light Inc.,dithershaw power light,VG-0071,Dithershaw Power & Light Inc.,exact,1.0,9,160823.19
+DITHERSHAW POWER & LIGH,dithershaw power ligh,VG-0071,Dithershaw Power & Light Inc.,one-letter difference,0.95,5,58388.26
+Dithershaw Power Inc.,dithershaw power,VG-0071,Dithershaw Power & Light Inc.,cut-off or shortened name,0.93,3,56894.44
+Snufflethwaite Energy LLC,snufflethwaite energy,VG-0072,Snufflethwaite Energy LLC,exact,1.0,9,65768.7
+Snufflethwaite Energy L.L.C.,snufflethwaite energy,VG-0072,Snufflethwaite Energy LLC,same after clean-up,1.0,7,118500.2
+SNUFFLETHWAITE ENERRGY LLC,snufflethwaite enerrgy,VG-0072,Snufflethwaite Energy LLC,one-letter difference,0.95,7,40699.41
+"Snufflethwaite Energy, LLC",snufflethwaite energy,VG-0072,Snufflethwaite Energy LLC,same after clean-up,1.0,6,32513.59
+SNUFFLETHWAITE ENERGY LLC,snufflethwaite energy,VG-0072,Snufflethwaite Energy LLC,same after clean-up,1.0,1,16210.29
+Gobblefen Landscaping LLC,gobblefen landscaping,VG-0073,Gobblefen Landscaping LLC,exact,1.0,42,119374.2
+GOBBLEFEN LANDSCAPING LLC,gobblefen landscaping,VG-0073,Gobblefen Landscaping LLC,same after clean-up,1.0,18,52549.09
+Gobblefen Landscaping LLC. - East,gobblefen landscaping,VG-0073,Gobblefen Landscaping LLC,same after clean-up,1.0,15,30466.31
+GOBBLEFEN LANDSCAP,gobblefen landscap,VG-0073,Gobblefen Landscaping LLC,one-letter difference,0.95,12,54204.98
+GOBBLEFEN LANDSCAPI,gobblefen landscapi,VG-0073,Gobblefen Landscaping LLC,one-letter difference,0.95,7,14149.01
+Jumblemere Staffing Ltd.,jumblemere staffing,VG-0074,Jumblemere Staffing Ltd.,exact,1.0,11,68166.18
+JUMBLEMERE STAFFING,jumblemere staffing,VG-0074,Jumblemere Staffing Ltd.,same after clean-up,1.0,10,96625.1
+Jumblemere Staffing Limited,jumblemere staffing,VG-0074,Jumblemere Staffing Ltd.,same after clean-up,1.0,8,53472.08
+"jumblemere staffinng, ltd.",jumblemere staffinng,VG-0074,Jumblemere Staffing Ltd.,one-letter difference,0.95,4,19842.05
+JUMBLMEERE STAFFING LTD.,jumblmeere staffing,VG-0074,Jumblemere Staffing Ltd.,one-letter difference in the leading word,0.95,3,8803.83
+Jumble Mere Staffing Ltd.,jumble mere staffing,VG-0074,Jumblemere Staffing Ltd.,"same letters, different spacing",0.97,2,20892.86
+Giggleshaw Packaging Co.,giggleshaw packaging,VG-0075,Giggleshaw Packaging Co.,exact,1.0,85,149914.01
+Giggleshaw Packaging,giggleshaw packaging,VG-0075,Giggleshaw Packaging Co.,same after clean-up,1.0,30,51728.98
+GIGGLESHAW PKGNG. CO,giggleshaw pkgng,VG-0075,Giggleshaw Packaging Co.,one word abbreviated,0.93,17,28424.12
+Giggleshaw Packaging Company,giggleshaw packaging,VG-0075,Giggleshaw Packaging Co.,same after clean-up,1.0,7,13029.2
+Drizzlewold Landscaping Inc.,drizzlewold landscaping,VG-0076,Drizzlewold Landscaping Inc.,exact,1.0,47,160818.33
+Drizzlewold Landscaping Incorporated,drizzlewold landscaping,VG-0076,Drizzlewold Landscaping Inc.,same after clean-up,1.0,15,47083.31
+"DRIZZLEWOLD LANDSCAPING, INC.",drizzlewold landscaping,VG-0076,Drizzlewold Landscaping Inc.,same after clean-up,1.0,6,26779.89
+Drizzle Wold Landscaping Inc.,drizzle wold landscaping,VG-0076,Drizzlewold Landscaping Inc.,"same letters, different spacing",0.97,4,8057.01
+Jumbleshaw Industrial Supply LLC,jumbleshaw industrial supply,VG-0077,Jumbleshaw Industrial Supply LLC,exact,1.0,82,83910.72
+The Jumbleshaw Industrial Sply LLC,jumbleshaw industrial sply,VG-0077,Jumbleshaw Industrial Supply LLC,one word abbreviated,0.93,58,44178.85
+Jumbleshaw Industrial Supply LLC.,jumbleshaw industrial supply,VG-0077,Jumbleshaw Industrial Supply LLC,same after clean-up,1.0,55,48410.26
+"Jumbleshaw Industrial Supply, LLC",jumbleshaw industrial supply,VG-0077,Jumbleshaw Industrial Supply LLC,same after clean-up,1.0,35,30983.68
+Jumbleshaw Industrial Suplpy Llc,jumbleshaw industrial suplpy,VG-0077,Jumbleshaw Industrial Supply LLC,one-letter difference,0.95,22,22332.62
+Gobblewick Label & Print,gobblewick label print,VG-0078,Gobblewick Label & Print,exact,1.0,120,109234.29
+Gobblewick Label & Print LLC OLD ACCT,gobblewick label print llc old acct,VG-0078,Gobblewick Label & Print,cut-off or shortened name,0.93,54,50421.74
+gobblewick label & print llc,gobblewick label print,VG-0078,Gobblewick Label & Print,same after clean-up,1.0,28,26414.6
+GOBBLEWICK LABEL & PRINT,gobblewick label print,VG-0078,Gobblewick Label & Print,same after clean-up,1.0,18,21151.9
+"Gobblewick Label and Print, Inc",gobblewick label print,VG-0078,Gobblewick Label & Print,same after clean-up,1.0,17,20478.08
+Hobblegarth Industrial Supply Corp.,hobblegarth industrial supply,VG-0079,Hobblegarth Industrial Supply Corp.,exact,1.0,263,92209.18
+HOBBLEGARTH INDUST,hobblegarth indust,VG-0079,Hobblegarth Industrial Supply Corp.,one word abbreviated,0.93,107,35691.62
+Hobblegarth Industrial Corp.,hobblegarth industrial,VG-0079,Hobblegarth Industrial Supply Corp.,one word abbreviated,0.93,107,35260.85
+Hobblegarth Industrial Supply Corp. (NEW),hobblegarth industrial supply,VG-0079,Hobblegarth Industrial Supply Corp.,same after clean-up,1.0,97,29489.79
+HOBBLEGARTH INDUSTRIAL SUPPLY CORP.,hobblegarth industrial supply,VG-0079,Hobblegarth Industrial Supply Corp.,same after clean-up,1.0,88,32741.12
+Tattlestead Communications,tattlestead communications,VG-0080,Tattlestead Communications,exact,1.0,64,180287.46
+Tattlestead Comm,tattlestead comm,VG-0080,Tattlestead Communications,one word abbreviated,0.93,13,22030.69
+Tattlestead Communications Inc c/o AP,tattlestead communications,VG-0080,Tattlestead Communications,same after clean-up,1.0,6,6130.78
+Muddlewold Polymers Co.,muddlewold polymer,VG-0081,Muddlewold Polymers Co.,exact,1.0,5,76273.09
+MUDDLE WOLD POLYMERS CO.,muddle wold polymer,VG-0081,Muddlewold Polymers Co.,"same letters, different spacing",0.97,5,74386.96
+"Muddlewwold Polymers, Co.",muddlewwold polymer,VG-0081,Muddlewold Polymers Co.,one-letter difference in the leading word,0.95,1,45570.0
+muddlewold polymers co,muddlewold polymer,VG-0081,Muddlewold Polymers Co.,same after clean-up,1.0,1,8644.9
+Kibblegarth Logistics,kibblegarth logistics,VG-0082,Kibblegarth Logistics,exact,1.0,10,129981.87
+Kibblegarth Logistics - Plant 2,kibblegarth logistics,VG-0082,Kibblegarth Logistics,same after clean-up,1.0,3,35934.34
+Kibblegarth Logis. Co,kibblegarth logis,VG-0082,Kibblegarth Logistics,one word abbreviated,0.93,1,29900.29
+Bublewold Pallet,bublewold pallet,VG-0083,Bublewold Pallet,exact,1.0,46,193521.66
+Wafflestead Event Services,wafflestead event service,VG-0084,Wafflestead Event Services,exact,1.0,35,67671.61
+WAFFLESTEAD EVENT SERVICES,wafflestead event service,VG-0084,Wafflestead Event Services,same after clean-up,1.0,26,70209.48
+Waffle Stead Event Services,waffle stead event service,VG-0084,Wafflestead Event Services,"same letters, different spacing",0.97,26,34766.18
+Wafflestead Event,wafflestead event,VG-0084,Wafflestead Event Services,cut-off or shortened name,0.93,8,19450.75
+Guzzlefen Logistics Co.,guzzlefen logistics,VG-0085,Guzzlefen Logistics Co.,exact,1.0,7,61032.71
+"Guzzlefen Logis., Co.",guzzlefen logis,VG-0085,Guzzlefen Logistics Co.,one word abbreviated,0.93,5,31527.27
+GUZZLEFEN LOGIS CO.,guzzlefen logis,VG-0085,Guzzlefen Logistics Co.,one word abbreviated,0.93,3,24886.43
+Guzzlefen Logis. Co.,guzzlefen logis,VG-0085,Guzzlefen Logistics Co.,one word abbreviated,0.93,2,18343.42
+Guzzlefen Logistics,guzzlefen logistics,VG-0085,Guzzlefen Logistics Co.,same after clean-up,1.0,2,16997.12
+Guzzlefen Logistics Co,guzzlefen logistics,VG-0085,Guzzlefen Logistics Co.,same after clean-up,1.0,1,19435.37
+Guzzlefen Logistics Company,guzzlefen logistics,VG-0085,Guzzlefen Logistics Co.,same after clean-up,1.0,1,14615.32
+Kibblethwaite Electric Supply Co.,kibblethwaite electric supply,VG-0086,Kibblethwaite Electric Supply Co.,exact,1.0,132,80974.63
+Kibblethwaite Electric Supply,kibblethwaite electric supply,VG-0086,Kibblethwaite Electric Supply Co.,same after clean-up,1.0,50,31391.13
+KIBBLETHWAITE ELECTRIC SUPPLY,kibblethwaite electric supply,VG-0086,Kibblethwaite Electric Supply Co.,same after clean-up,1.0,38,20926.09
+KIBBLETHWAITE ELECTRIC SUPPLY CO.,kibblethwaite electric supply,VG-0086,Kibblethwaite Electric Supply Co.,same after clean-up,1.0,37,18586.78
+kibblethwaite electric supply co.,kibblethwaite electric supply,VG-0086,Kibblethwaite Electric Supply Co.,same after clean-up,1.0,34,23455.46
+The Kibblethwaite Electric Supply Co.,kibblethwaite electric supply,VG-0086,Kibblethwaite Electric Supply Co.,same after clean-up,1.0,14,10366.45
+Wafflegarth Printing LLC,wafflegarth printing,VG-0087,Wafflegarth Printing LLC,exact,1.0,24,104109.23
+Wafflegarth Prtg. LLC,wafflegarth prtg,VG-0087,Wafflegarth Printing LLC,one word abbreviated,0.93,14,70398.12
+Picklegarth Trucking,picklegarth trucking,VG-0088,Picklegarth Trucking,exact,1.0,61,74480.91
+picklegarth turcking,picklegarth turcking,VG-0088,Picklegarth Trucking,one-letter difference,0.95,31,44804.65
+Picklegarth Trkg,picklegarth trkg,VG-0088,Picklegarth Trucking,one word abbreviated,0.93,24,49231.96
+Crumblethwaite Lubricants LLC,crumblethwaite lubricants,VG-0089,Crumblethwaite Lubricants LLC,exact,1.0,95,108578.35
+Crumblethwaite Lubricants,crumblethwaite lubricants,VG-0089,Crumblethwaite Lubricants LLC,same after clean-up,1.0,48,59389.87
+Puddlewick Staffing Inc.,puddlewick staffing,VG-0090,Puddlewick Staffing Inc.,exact,1.0,16,102281.24
+PUDDLEWICK STAFFING I,puddlewick staffing i,VG-0090,Puddlewick Staffing Inc.,cut-off or shortened name,0.93,6,39495.61
+PUDDLEWICK STAFFING INC,puddlewick staffing,VG-0090,Puddlewick Staffing Inc.,same after clean-up,1.0,4,9785.03
+"Puddlewick Staffing, Inc. (NEW)",puddlewick staffing,VG-0090,Puddlewick Staffing Inc.,same after clean-up,1.0,3,14713.42
+Togglethwaite Paper & Supply,togglethwaite paper supply,VG-0091,Togglethwaite Paper & Supply,exact,1.0,122,46995.31
+TOGGLETHWAITE PAPE,togglethwaite pape,VG-0091,Togglethwaite Paper & Supply,one-letter difference,0.95,73,27082.32
+Togglethwaite Paper & Sply. c/o AP,togglethwaite paper sply,VG-0091,Togglethwaite Paper & Supply,one word abbreviated,0.93,63,27355.29
+TOGGLETHWAITE PAPER AND SUPPLY,togglethwaite paper supply,VG-0091,Togglethwaite Paper & Supply,same after clean-up,1.0,55,20775.85
+Togglethwaite Paper & Sply,togglethwaite paper sply,VG-0091,Togglethwaite Paper & Supply,one word abbreviated,0.93,38,14203.78
+Toggxethwaite Paper and Supply,toggxethwaite paper supply,VG-0091,Togglethwaite Paper & Supply,one-letter difference in the leading word,0.95,25,9673.57
+Togglethwaite Paper and Supply,togglethwaite paper supply,VG-0091,Togglethwaite Paper & Supply,same after clean-up,1.0,23,11896.64
+Togglethwaite Paper,togglethwaite paper,VG-0091,Togglethwaite Paper & Supply,one-letter difference,0.95,23,8218.13
+Wobbleholt Recycling Inc.,wobbleholt recycling,VG-0092,Wobbleholt Recycling Inc.,exact,1.0,30,111943.65
+WOBBLEHOLT RECYCLIN,wobbleholt recyclin,VG-0092,Wobbleholt Recycling Inc.,one-letter difference,0.95,15,52978.32
+Rumblemere Steel Inc.,rumblemere steel,VG-0093,Rumblemere Steel Inc.,exact,1.0,6,164818.84
+Tootlewick Distribution Inc.,tootlewick distribution,VG-0094,Tootlewick Distribution Inc.,exact,1.0,198,132311.44
+TOOTLEWICK DISTRIBUTION,tootlewick distribution,VG-0094,Tootlewick Distribution Inc.,same after clean-up,1.0,23,31004.28
+Noodlecombe Trucking Co.,noodlecombe trucking,VG-0095,Noodlecombe Trucking Co.,exact,1.0,43,114173.42
+NOODLECOMBE TRUCKING CO,noodlecombe trucking,VG-0095,Noodlecombe Trucking Co.,same after clean-up,1.0,19,47187.84
+JUMBLEGARRTH TRANSP,jumblegarrth transp,VG-0096,JUMBLEGARRTH TRANSP,exact,1.0,39,154819.51
+SIZZLETHWAITE MARKETING,sizzlethwaite marketing,VG-0097,SIZZLETHWAITE MARKETING,exact,1.0,14,60925.56
+Sizzlethwaite Marketing Group Co.,sizzlethwaite marketing group,VG-0097,SIZZLETHWAITE MARKETING,one-letter difference,0.95,14,42327.68
+Sizzlethwaite Masketing Grp Co.,sizzlethwaite masketing group,VG-0097,SIZZLETHWAITE MARKETING,one-letter difference,0.95,6,25295.67
+SIZZLETHWAITE MARKETING GROUP CO.,sizzlethwaite marketing group,VG-0097,SIZZLETHWAITE MARKETING,one-letter difference,0.95,3,14038.21
+Sizzlethwaite Marketing,sizzlethwaite marketing,VG-0097,SIZZLETHWAITE MARKETING,same after clean-up,1.0,3,10554.33
+Bobblefen Industrial Supply,bobblefen industrial supply,VG-0098,Bobblefen Industrial Supply,exact,1.0,402,124214.11
+Bobblefen Industrial Sply,bobblefen industrial sply,VG-0098,Bobblefen Industrial Supply,one word abbreviated,0.93,89,28094.18
+Waddlecombe Courier,waddlecombe courier,VG-0099,Waddlecombe Courier,exact,1.0,141,62352.08
+Waddlecombe Courier #2,waddlecombe courier,VG-0099,Waddlecombe Courier,same after clean-up,1.0,101,47277.97
+Waddnecombe Courier,waddnecombe courier,VG-0099,Waddlecombe Courier,one-letter difference in the leading word,0.95,46,21729.81
+WADDLECOMBE COURIER INC,waddlecombe courier,VG-0099,Waddlecombe Courier,same after clean-up,1.0,35,16035.12
+Tootleshaw Advisoy,tootleshaw advisoy,VG-0100,Tootleshaw Advisoy,exact,1.0,6,146862.95
+Mizzlethwaite Associates Corp.,mizzlethwaite associates,VG-0101,Mizzlethwaite Associates Corp.,exact,1.0,5,145663.22
+Bristlemere Mechanical Co.,bristlemere mechanical,VG-0102,Bristlemere Mechanical Co.,exact,1.0,31,145608.98
+Noodleholt Power & Light Inc.,noodleholt power light,VG-0103,Noodleholt Power & Light Inc.,exact,1.0,8,145590.97
+Bobblecombe Mechanical LLC,bobblecombe mechanical,VG-0104,Bobblecombe Mechanical LLC,exact,1.0,31,71180.01
+bobblecombe mechanical llc,bobblecombe mechanical,VG-0104,Bobblecombe Mechanical LLC,same after clean-up,1.0,20,67839.62
+Tattlewick Energy Inc.,tattlewick energy,VG-0105,Tattlewick Energy Inc.,exact,1.0,7,137856.44
+Gigglewick Event Services LLC,gigglewick event service,VG-0106,Gigglewick Event Services LLC,exact,1.0,99,95216.36
+Gigglewick Event Services,gigglewick event service,VG-0106,Gigglewick Event Services LLC,same after clean-up,1.0,29,24359.46
+Gigglewick Event Services LLC. (ACH),gigglewick event service,VG-0106,Gigglewick Event Services LLC,same after clean-up,1.0,17,16809.29
+Sizzleshaw Advisory Group LLC,sizzleshaw advisory group,VG-0107,Sizzleshaw Advisory Group LLC,exact,1.0,2,135999.0
+Picklefen Technology Solutions LLC,picklefen technology solution,VG-0108,Picklefen Technology Solutions LLC,exact,1.0,6,48952.92
+Picklefen Technology Solns LLC,picklefen technology solns,VG-0108,Picklefen Technology Solutions LLC,one word abbreviated,0.93,4,21101.35
+PICKLEFEN TECHNOLOGY SOLUTIONS LLC.,picklefen technology solution,VG-0108,Picklefen Technology Solutions LLC,same after clean-up,1.0,2,46058.26
+Picklefen Technology Solutions LLC.,picklefen technology solution,VG-0108,Picklefen Technology Solutions LLC,same after clean-up,1.0,2,11684.7
+Picklefen Tech Solutions LLC,picklefen technology solution,VG-0108,Picklefen Technology Solutions LLC,same after clean-up,1.0,1,5703.49
+Tootlewold Protective Services Inc.,tootlewold protective service,VG-0109,Tootlewold Protective Services Inc.,exact,1.0,22,81774.27
+tootlewold protective services inc.,tootlewold protective service,VG-0109,Tootlewold Protective Services Inc.,same after clean-up,1.0,10,33235.85
+Tootlewold Protective Svcs. Inc.,tootlewold protective service,VG-0109,Tootlewold Protective Services Inc.,same after clean-up,1.0,8,18027.01
+Waddlewick Metals LLC,waddlewick metal,VG-0110,Waddlewick Metals LLC,exact,1.0,3,131389.93
+Fiddlestead Technology Solutions LLC,fiddlestead technology solution,VG-0111,Fiddlestead Technology Solutions LLC,exact,1.0,14,131252.51
+Hobblethwaite Shipping Inc.,hobblethwaite shipping,VG-0112,Hobblethwaite Shipping Inc.,exact,1.0,7,73360.96
+hobblethwaite shipping inc.,hobblethwaite shipping,VG-0112,Hobblethwaite Shipping Inc.,same after clean-up,1.0,7,29631.37
+"hobblethwaite shipping, inc.",hobblethwaite shipping,VG-0112,Hobblethwaite Shipping Inc.,same after clean-up,1.0,1,14864.57
+Hobblethwaite Shipping Inc,hobblethwaite shipping,VG-0112,Hobblethwaite Shipping Inc.,same after clean-up,1.0,1,11709.14
+Tattlemere Office Products Inc.,tattlemere office product,VG-0113,Tattlemere Office Products Inc.,exact,1.0,79,56398.47
+"The Tattlemere Office Products, INC",tattlemere office product,VG-0113,Tattlemere Office Products Inc.,same after clean-up,1.0,31,30225.21
+The Tattlemere Office Products Inc.,tattlemere office product,VG-0113,Tattlemere Office Products Inc.,same after clean-up,1.0,23,10981.22
+Tattleemere Office Products Inc.,tattleemere office product,VG-0113,Tattlemere Office Products Inc.,one-letter difference in the leading word,0.95,18,14261.19
+Tattlemere Office Prods. Inc.,tattlemere office product,VG-0113,Tattlemere Office Products Inc.,same after clean-up,1.0,12,7255.07
+"Tattlemere Office Products, Inc.",tattlemere office product,VG-0113,Tattlemere Office Products Inc.,same after clean-up,1.0,12,6795.0
+Tootlefen Pallet Inc.,tootlefen pallet,VG-0114,Tootlefen Pallet Inc.,exact,1.0,13,57302.49
+Tootlefen Pallet Inc. #2,tootlefen pallet,VG-0114,Tootlefen Pallet Inc.,same after clean-up,1.0,12,49183.44
+TOOTLEFEN PALLET INC,tootlefen pallet,VG-0114,Tootlefen Pallet Inc.,same after clean-up,1.0,5,10992.62
+"Tootlefen Pallet, Incorporated",tootlefen pallet,VG-0114,Tootlefen Pallet Inc.,same after clean-up,1.0,2,7390.34
+Fiddlethwite Waste Services Corp. OLD ACCT,fiddlethwite waste service corp old acct,VG-0115,Fiddlethwite Waste Services Corp. OLD ACCT,exact,1.0,8,124648.19
+Noodlestead Partners,noodlestead partner,VG-0116,Noodlestead Partners,exact,1.0,5,96437.71
+Noodlestead Partners Inc.,noodlestead partner,VG-0116,Noodlestead Partners,same after clean-up,1.0,2,26461.68
+Hobblefen Distribution LLC,hobblefen distribution,VG-0117,Hobblefen Distribution LLC,exact,1.0,46,49797.81
+HOBBLEFEN DISTRIBUTI,hobblefen distributi,VG-0117,Hobblefen Distribution LLC,one word abbreviated,0.93,22,13267.44
+Hobblefen Distribution LLC - HQ,hobblefen distribution,VG-0117,Hobblefen Distribution LLC,same after clean-up,1.0,21,29241.14
+Hobblefen Distribution,hobblefen distribution,VG-0117,Hobblefen Distribution LLC,same after clean-up,1.0,19,19000.38
+hobblefen distribution l.l.c.,hobblefen distribution,VG-0117,Hobblefen Distribution LLC,same after clean-up,1.0,12,3192.31
+Tooxleholt General Supply LLC.,tooxleholt general supply,VG-0118,Tooxleholt General Supply LLC.,exact,1.0,80,112414.02
+pickleholt systems,pickleholt system,VG-0119,pickleholt systems,exact,1.0,3,43564.96
+Pickleholt Systems Corp.,pickleholt system,VG-0119,pickleholt systems,same after clean-up,1.0,3,36498.61
+Pickleholt Systems Corporation,pickleholt system,VG-0119,pickleholt systems,same after clean-up,1.0,3,25034.92
+Pickle Holt Systems Corp.,pickle holt system,VG-0119,pickleholt systems,"same letters, different spacing",0.97,1,6654.42
+Kibblemere Landscaping Inc.,kibblemere landscaping,VG-0120,Kibblemere Landscaping Inc.,exact,1.0,13,36101.54
+"Kibblemere Landscaping, Incorporated",kibblemere landscaping,VG-0120,Kibblemere Landscaping Inc.,same after clean-up,1.0,9,25657.15
+Kibblemere Landscaping,kibblemere landscaping,VG-0120,Kibblemere Landscaping Inc.,same after clean-up,1.0,7,20606.9
+KIBBLEMERE LANDSCAPING INC.,kibblemere landscaping,VG-0120,Kibblemere Landscaping Inc.,same after clean-up,1.0,6,11981.98
+kibblemere landscaping inc.,kibblemere landscaping,VG-0120,Kibblemere Landscaping Inc.,same after clean-up,1.0,5,17077.25
+Noodlestead Partnems Inc.,noodlestead partnems,VG-0121,Noodlestead Partnems Inc.,exact,1.0,5,108135.35
+Scuttleshaw Transport,scuttleshaw transport,VG-0122,Scuttleshaw Transport,exact,1.0,40,61626.14
+Scuttleshaw Transport c/o AP,scuttleshaw transport,VG-0122,Scuttleshaw Transport,same after clean-up,1.0,19,23536.51
+SCUTTLESHAW TRANSPORT,scuttleshaw transport,VG-0122,Scuttleshaw Transport,same after clean-up,1.0,13,22518.5
+Fizzlewick Alloys Inc.,fizzlewick alloy,VG-0123,Fizzlewick Alloys Inc.,exact,1.0,7,104845.87
+Twiddleshaw General Supply LLC,twiddleshaw general supply,VG-0124,Twiddleshaw General Supply LLC,exact,1.0,57,63393.74
+twiddleshaw general supply llc,twiddleshaw general supply,VG-0124,Twiddleshaw General Supply LLC,same after clean-up,1.0,20,38647.76
+Nibblecombe Recycling Inc.,nibblecombe recycling,VG-0125,Nibblecombe Recycling Inc.,exact,1.0,23,56616.2
+NIBBLECOMBE RECYCLING,nibblecombe recycling,VG-0125,Nibblecombe Recycling Inc.,same after clean-up,1.0,10,23626.03
+NIBBLECOMBE RECYCL,nibblecombe recycl,VG-0125,Nibblecombe Recycling Inc.,one word abbreviated,0.93,9,16853.14
+Kibblethwaite Software LLC,kibblethwaite software,VG-0126,Kibblethwaite Software LLC,exact,1.0,7,46939.67
+Kibblethwaite Software LLC.,kibblethwaite software,VG-0126,Kibblethwaite Software LLC,same after clean-up,1.0,3,23924.72
+KIBBLETHWAITE SOFT,kibblethwaite soft,VG-0126,Kibblethwaite Software LLC,one word abbreviated,0.93,1,11022.65
+"KIBBLETHWAITE SOFTWARE, LLC.",kibblethwaite software,VG-0126,Kibblethwaite Software LLC,same after clean-up,1.0,1,9518.05
+Kibblethwaite Software,kibblethwaite software,VG-0126,Kibblethwaite Software LLC,same after clean-up,1.0,1,1871.25
+Rufflewick Alloys,rufflewick alloy,VG-0127,Rufflewick Alloys,exact,1.0,4,43481.26
+Rufflewick Alloys (ACH),rufflewick alloy,VG-0127,Rufflewick Alloys,same after clean-up,1.0,2,46580.77
+Ruffleffen Staffing Corporation,ruffleffen staffing,VG-0128,Ruffleffen Staffing Corporation,exact,1.0,15,89203.75
+Picklestead Legal Partners LLC,picklestead legal partner,VG-0129,Picklestead Legal Partners LLC,exact,1.0,9,88657.92
+Puddlestead Aluminum INC,puddlestead aluminum,VG-0130,Puddlestead Aluminum INC,exact,1.0,2,55879.5
+"Puddlestead Aluminum, Inc. OLD ACCT",puddlestead aluminum inc old acct,VG-0130,Puddlestead Aluminum INC,cut-off or shortened name,0.93,2,30862.74
+Guzzleholt Technology Solutions Inc.,guzzleholt technology solution,VG-0131,Guzzleholt Technology Solutions Inc.,exact,1.0,5,58719.11
+GUZZLEHOLT TECHNOLO,guzzleholt technolo,VG-0131,Guzzleholt Technology Solutions Inc.,cut-off or shortened name,0.93,3,13604.28
+Guzzleholt Technology Solns Inc.,guzzleholt technology solns,VG-0131,Guzzleholt Technology Solutions Inc.,one word abbreviated,0.93,1,12416.41
+guzzleholt technology solutions inc.,guzzleholt technology solution,VG-0131,Guzzleholt Technology Solutions Inc.,same after clean-up,1.0,1,1681.82
+Guzzlehalt Technology Solutions Corp.,guzzlehalt technology solution,VG-0132,Guzzlehalt Technology Solutions Corp.,exact,1.0,3,22781.4
+GUZZLEHLAT TECHNOLOGY SOLUTIONS CORP. - WEST,guzzlehlat technology solution,VG-0132,Guzzlehalt Technology Solutions Corp.,one-letter difference in the leading word,0.95,2,30101.34
+"Guzzlehalt Technology Solutions, Corp.",guzzlehalt technology solution,VG-0132,Guzzlehalt Technology Solutions Corp.,same after clean-up,1.0,2,16004.83
+Guzzlehalt Technology Solutions,guzzlehalt technology solution,VG-0132,Guzzlehalt Technology Solutions Corp.,same after clean-up,1.0,1,12571.02
+guzzlehalt tech. solutions corp.,guzzlehalt technology solution,VG-0132,Guzzlehalt Technology Solutions Corp.,same after clean-up,1.0,1,4599.26
+Dabbleholt Consulting LLC,dabbleholt consulting,VG-0133,Dabbleholt Consulting LLC,exact,1.0,2,85892.58
+Tootlemere Power Transmission Inc.,tootlemere power transmission,VG-0134,Tootlemere Power Transmission Inc.,exact,1.0,75,40095.97
+The Tootlemere Power Transmission Inc.,tootlemere power transmission,VG-0134,Tootlemere Power Transmission Inc.,same after clean-up,1.0,37,21506.69
+"Tootlemere Power Trans, Inc.",tootlemere power transmission,VG-0134,Tootlemere Power Transmission Inc.,same after clean-up,1.0,36,16036.95
+TOOTLEMERE POWER INC.,tootlemere power,VG-0134,Tootlemere Power Transmission Inc.,cut-off or shortened name,0.93,14,5937.12
+Bobblemere Packaging Inc,bobblemere packaging,VG-0135,Bobblemere Packaging Inc,exact,1.0,12,53357.27
+Bobblemere Packaging Inc.,bobblemere packaging,VG-0135,Bobblemere Packaging Inc,same after clean-up,1.0,8,21889.65
+Bobblemere Packaging Inc - DC,bobblemere packaging,VG-0135,Bobblemere Packaging Inc,same after clean-up,1.0,3,7499.5
+Gobblegarth Technnologies Inc,gobblegarth technnologies,VG-0136,Gobblegarth Technnologies Inc,exact,1.0,23,81154.28
+Bumblewick Box & Container LLC,bumblewick box container,VG-0137,Bumblewick Box & Container LLC,exact,1.0,12,31105.58
+Bumblewick Box & Containr,bumblewick box containr,VG-0137,Bumblewick Box & Container LLC,one-letter difference,0.95,7,21389.3
+Bumblewick Box & Cntr LLC.,bumblewick box cntr,VG-0137,Bumblewick Box & Container LLC,one word abbreviated,0.93,5,8942.02
+Bumblewick Box & Container L.L.C.,bumblewick box container,VG-0137,Bumblewick Box & Container LLC,same after clean-up,1.0,3,19017.39
+Kibbleholt Packaging Supply Inc.,kibbleholt packaging supply,VG-0138,Kibbleholt Packaging Supply Inc.,exact,1.0,26,77841.43
+Bristlegarth Distribution,bristlegarth distribution,VG-0139,Bristlegarth Distribution,exact,1.0,86,40226.43
+Bristle Garth Distribution,bristle garth distribution,VG-0139,Bristlegarth Distribution,"same letters, different spacing",0.97,43,27456.49
+Bristle Garth Distribution - Eastfield,bristle garth distribution eastfield,VG-0139,Bristlegarth Distribution,cut-off or shortened name,0.93,19,9946.78
+Snuffleholt Computer Systems Corp.,snuffleholt computer system,VG-0140,Snuffleholt Computer Systems Corp.,exact,1.0,22,58764.44
+SNUFFLEHOLT COMPUTER SYSTEMS CORP.,snuffleholt computer system,VG-0140,Snuffleholt Computer Systems Corp.,same after clean-up,1.0,5,17503.31
+Waddlestead Power Transmission LLC,waddlestead power transmission,VG-0141,Waddlestead Power Transmission LLC,exact,1.0,44,24542.6
+WADDLESTEAD POWER TRANSMISSION LLC,waddlestead power transmission,VG-0141,Waddlestead Power Transmission LLC,same after clean-up,1.0,23,13231.87
+Waddlestead Power Traansmission LLC,waddlestead power traansmission,VG-0141,Waddlestead Power Transmission LLC,one-letter difference,0.95,22,15797.29
+Waddlestead Power Trans. LLC,waddlestead power transmission,VG-0141,Waddlestead Power Transmission LLC,same after clean-up,1.0,21,10176.3
+Waddlestead Power Transmission,waddlestead power transmission,VG-0141,Waddlestead Power Transmission LLC,same after clean-up,1.0,15,9398.9
+WADDLESTEAD POWER TRA,waddlestead power tra,VG-0141,Waddlestead Power Transmission LLC,one word abbreviated,0.93,4,2134.85
+Togglemere Legal Corp.,togglemere legal,VG-0142,Togglemere Legal Corp.,exact,1.0,5,73390.71
+Noodleombe Trkg Co.,noodleombe trkg,VG-0143,Noodleombe Trkg Co.,exact,1.0,22,68894.42
+Rufflegarth Mechanical Co.,rufflegarth mechanical,VG-0144,Rufflegarth Mechanical Co.,exact,1.0,8,35265.61
+THE RUFFLEGARTH MECHANICAL CO.,rufflegarth mechanical,VG-0144,Rufflegarth Mechanical Co.,same after clean-up,1.0,4,11000.34
+Rufflegarth Mechanicul Co.,rufflegarth mechanicul,VG-0144,Rufflegarth Mechanical Co.,one-letter difference,0.95,3,17659.23
+Rufflegarth Mech,rufflegarth mechanical,VG-0144,Rufflegarth Mechanical Co.,same after clean-up,1.0,1,4541.74
+Fumblegarth Freightways LLC,fumblegarth freightways,VG-0145,Fumblegarth Freightways LLC,exact,1.0,39,25689.72
+FUMBLEGARTH FREIGHTWAYY,fumblegarth freightwayy,VG-0145,Fumblegarth Freightways LLC,one-letter difference,0.95,22,11906.15
+Fumblegarth Freightways Llc,fumblegarth freightways,VG-0145,Fumblegarth Freightways LLC,same after clean-up,1.0,20,16850.91
+Fumble Garth Freightways LLC.,fumble garth freightways,VG-0145,Fumblegarth Freightways LLC,"same letters, different spacing",0.97,11,9601.17
+Fumblegarth Freightways Inc,fumblegarth freightways,VG-0145,Fumblegarth Freightways LLC,same after clean-up,1.0,4,4047.81
+Bristleshaw Resin Corp.,bristleshaw resin,VG-0146,Bristleshaw Resin Corp.,exact,1.0,6,66527.61
+Tootlegarth Stationers Inc.,tootlegarth stationers,VG-0147,Tootlegarth Stationers Inc.,exact,1.0,166,41443.22
+TOOTLEGARTH STATIONERS,tootlegarth stationers,VG-0147,Tootlegarth Stationers Inc.,same after clean-up,1.0,72,15341.64
+Tootlegarth Stationers Incorporated,tootlegarth stationers,VG-0147,Tootlegarth Stationers Inc.,same after clean-up,1.0,43,8225.14
+Ditherholt Transport LLC,ditherholt transport,VG-0148,Ditherholt Transport LLC,exact,1.0,14,49095.48
+Ditherholt Transport,ditherholt transport,VG-0148,Ditherholt Transport LLC,same after clean-up,1.0,3,13715.74
+Rumblewick Shipping Co.,rumblewick shipping,VG-0149,Rumblewick Shipping Co.,exact,1.0,6,45403.24
+RUMBLEWICK SHIPPING CO.,rumblewick shipping,VG-0149,Rumblewick Shipping Co.,same after clean-up,1.0,2,16238.12
+Rumbleshaw Metals LLC,rumbleshaw metal,VG-0150,Rumbleshaw Metals LLC,exact,1.0,4,59163.06
+Muddlefen Pallet & Crate Inc.,muddlefen pallet crate,VG-0151,Muddlefen Pallet & Crate Inc.,exact,1.0,21,30070.37
+MUDDLEFEN PALLET & CRATE INC.,muddlefen pallet crate,VG-0151,Muddlefen Pallet & Crate Inc.,same after clean-up,1.0,11,23180.51
+"Muddlefen Pallet and Crate, Inc.",muddlefen pallet crate,VG-0151,Muddlefen Pallet & Crate Inc.,same after clean-up,1.0,3,3681.58
+Tattleshaw Cutting Tools Inc.,tattleshaw cutting tool,VG-0152,Tattleshaw Cutting Tools Inc.,exact,1.0,27,14366.33
+The Tattleshaw Cutting Inc.,tattleshaw cutting,VG-0152,Tattleshaw Cutting Tools Inc.,cut-off or shortened name,0.93,19,12809.37
+"Tattleshaw Cutting Tools, Inc.",tattleshaw cutting tool,VG-0152,Tattleshaw Cutting Tools Inc.,same after clean-up,1.0,18,10392.28
+Tattle Shaw Cutting Tools Incorporated,tattle shaw cutting tool,VG-0152,Tattleshaw Cutting Tools Inc.,"same letters, different spacing",0.97,14,10309.45
+Tattle Shaw Cutting Tools Inc.,tattle shaw cutting tool,VG-0152,Tattleshaw Cutting Tools Inc.,"same letters, different spacing",0.97,13,8962.38
+Fumblewick Distribution Inc.,fumblewick distribution,VG-0153,Fumblewick Distribution Inc.,exact,1.0,4,54040.51
+Scuttleshhaw Transport,scuttleshhaw transport,VG-0154,Scuttleshhaw Transport,exact,1.0,20,53814.97
+WADDLETHWAITE BOX AND,waddlethwaite box,VG-0155,Waddlethwaite Box & Container Inc.,cut-off or shortened name,0.93,18,21060.18
+Waddlethwaite Box & Container Inc.,waddlethwaite box container,VG-0155,Waddlethwaite Box & Container Inc.,exact,1.0,14,17955.23
+Waddlethwaite Box and Container Incorporated,waddlethwaite box container,VG-0155,Waddlethwaite Box & Container Inc.,same after clean-up,1.0,14,14779.3
+Jigglestead Cloud LLC,jigglestead cloud,VG-0156,Jigglestead Cloud LLC,exact,1.0,4,51944.16
+Gobblewick Technology,gobblewick technology,VG-0157,Gobblewick Technology,exact,1.0,3,16775.63
+Gobblewick Technology Co,gobblewick technology,VG-0157,Gobblewick Technology,same after clean-up,1.0,2,7982.86
+Gobblewick Technology LLC - West,gobblewick technology,VG-0157,Gobblewick Technology,same after clean-up,1.0,1,24415.08
+gobblewick technology,gobblewick technology,VG-0157,Gobblewick Technology,same after clean-up,1.0,1,2311.87
+Dabblewold Electric Supply LLC,dabblewold electric supply,VG-0158,Dabblewold Electric Supply LLC,exact,1.0,37,18376.19
+Dabblewold Electric Supply LLC - West,dabblewold electric supply,VG-0158,Dabblewold Electric Supply LLC,same after clean-up,1.0,19,14258.68
+Dabblewold Electric Suupply LLC,dabblewold electric suupply,VG-0158,Dabblewold Electric Supply LLC,one-letter difference,0.95,11,5855.49
+dabble wold electric supply llc,dabble wold electric supply,VG-0158,Dabblewold Electric Supply LLC,"same letters, different spacing",0.97,10,5495.15
+Dabblewold Electric Supply LLC - HQ,dabblewold electric supply,VG-0158,Dabblewold Electric Supply LLC,same after clean-up,1.0,9,6408.7
+Noodlsetead Partners Inc.,noodlsetead partner,VG-0159,Noodlsetead Partners Inc.,exact,1.0,3,49706.32
+Squabblegarth Global Logistics Inc.,squabblegarth global logistics,VG-0160,Squabblegarth Global Logistics Inc.,exact,1.0,2,26554.87
+SQUABBLEGARTH GLOBAL LOGISTICS INC.,squabblegarth global logistics,VG-0160,Squabblegarth Global Logistics Inc.,same after clean-up,1.0,1,22661.59
+Puddlewick Building Services Co.,puddlewick building service,VG-0161,Puddlewick Building Services Co.,exact,1.0,20,25579.26
+"Puddlewick Building Services, Co",puddlewick building service,VG-0161,Puddlewick Building Services Co.,same after clean-up,1.0,8,7703.76
+PUDDLEWICK BUILDING SER,puddlewick building ser,VG-0161,Puddlewick Building Services Co.,one word abbreviated,0.93,5,12404.38
+PUDDLEWICK BUILDING,puddlewick building,VG-0161,Puddlewick Building Services Co.,cut-off or shortened name,0.93,5,3207.68
+Fizzlestead Tool & Abrasive Co.,fizzlestead tool abrasive,VG-0162,Fizzlestead Tool & Abrasive Co.,exact,1.0,72,42450.34
+Fizzlestead Tool and Abrasive Co.,fizzlestead tool abrasive,VG-0162,Fizzlestead Tool & Abrasive Co.,same after clean-up,1.0,10,6244.35
+Muddlethwaite Personnel Corp.,muddlethwaite personnel,VG-0163,Muddlethwaite Personnel Corp.,exact,1.0,7,26462.89
+Muddlethwaite Personnel Corporation,muddlethwaite personnel,VG-0163,Muddlethwaite Personnel Corp.,same after clean-up,1.0,4,21906.12
+Drizzlestead Power Transmission LLC,drizzlestead power transmission,VG-0164,Drizzlestead Power Transmission LLC,exact,1.0,61,33558.54
+Drizzlestead Power Transmssion,drizzlestead power transmssion,VG-0164,Drizzlestead Power Transmission LLC,one-letter difference,0.95,16,8527.25
+DRIZZLESTEAD POWER TRANSMISSION LLC,drizzlestead power transmission,VG-0164,Drizzlestead Power Transmission LLC,same after clean-up,1.0,9,5439.11
+Whifflewick Law Group Co.,whifflewick law group,VG-0165,Whifflewick Law Group Co.,exact,1.0,2,17471.51
+WHIFFLEWICK LAW GROUP CO.,whifflewick law group,VG-0165,Whifflewick Law Group Co.,same after clean-up,1.0,1,29377.51
+Gobblecombe Workforce Solutions Limited,gobblecombe workforce solution,VG-0166,Gobblecombe Workforce Solutions Limited,exact,1.0,4,38948.32
+Gobblecombe Workforce Solutions Ltd.,gobblecombe workforce solution,VG-0166,Gobblecombe Workforce Solutions Limited,same after clean-up,1.0,3,7553.14
+Rumblewold Wood Products Inc.,rumblewold wood product,VG-0167,Rumblewold Wood Products Inc.,exact,1.0,11,46474.79
+WADLECOMBE COURIER,wadlecombe courier,VG-0168,WADLECOMBE COURIER,exact,1.0,86,45684.62
+Bobbleshaw Tool & Abrasive Ltd.,bobbleshaw tool abrasive,VG-0169,Bobbleshaw Tool & Abrasive Ltd.,exact,1.0,42,28364.52
+Bobbleshaw Tool & Abrasiive Ltd.,bobbleshaw tool abrasiive,VG-0169,Bobbleshaw Tool & Abrasive Ltd.,one-letter difference,0.95,16,10880.58
+BOBBLESHAW TOOL & ABBRASIVE LTD.,bobbleshaw tool abbrasive,VG-0169,Bobbleshaw Tool & Abrasive Ltd.,one-letter difference,0.95,11,5638.79
+Quibblewick Security Corp.,quibblewick security,VG-0170,Quibblewick Security Corp.,exact,1.0,5,44539.87
+Wafflewick Freight Lines,wafflewick freight line,VG-0171,Wafflewick Freight Lines,exact,1.0,53,36207.88
+Wafflewick Frt Lines,wafflewick frt line,VG-0171,Wafflewick Freight Lines,one word abbreviated,0.93,9,6804.64
+Sizzlecombe Technologies Corp.,sizzlecombe technology,VG-0172,Sizzlecombe Technologies Corp.,exact,1.0,9,42926.12
+Snuffleshaw Stationers,snuffleshaw stationers,VG-0173,Snuffleshaw Stationers,exact,1.0,42,42391.17
+Twiddlegarth Film & Tape Inc.,twiddlegarth film tape,VG-0174,Twiddlegarth Film & Tape Inc.,exact,1.0,11,20107.37
+the twiddlegarth film & tape inc.,twiddlegarth film tape,VG-0174,Twiddlegarth Film & Tape Inc.,same after clean-up,1.0,6,12836.07
+"Twiddlegarth Film and Tape, Inc.",twiddlegarth film tape,VG-0174,Twiddlegarth Film & Tape Inc.,same after clean-up,1.0,2,4651.19
+Twiddlegarth Film and Tape Inc.,twiddlegarth film tape,VG-0174,Twiddlegarth Film & Tape Inc.,same after clean-up,1.0,2,4026.02
+TWIDDLEGARTH FILM & TAPE INC.,twiddlegarth film tape,VG-0174,Twiddlegarth Film & Tape Inc.,same after clean-up,1.0,1,566.72
+SQUABBLETHWAITE LUBES LLC,squabblethwaite lubes,VG-0175,SQUABBLETHWAITE LUBES LLC,exact,1.0,38,42106.42
+Wobblethwaite Packaging Corp.,wobblethwaite packaging,VG-0176,Wobblethwaite Packaging Corp.,exact,1.0,31,36474.3
+Wobblethwaite Packaging Corp. - West,wobblethwaite packaging,VG-0176,Wobblethwaite Packaging Corp.,same after clean-up,1.0,4,2338.61
+Puddlemere Landscaping Inc.,puddlemere landscaping,VG-0177,Puddlemere Landscaping Inc.,exact,1.0,5,22990.57
+PUDDLEMERE LANDSCAP,puddlemere landscap,VG-0177,Puddlemere Landscaping Inc.,one word abbreviated,0.93,3,6679.65
+"Puddle Mere Landscaping, Inc.",puddle mere landscaping,VG-0177,Puddlemere Landscaping Inc.,"same letters, different spacing",0.97,2,6221.29
+"Puddlemere Landscaping, Inc.",puddlemere landscaping,VG-0177,Puddlemere Landscaping Inc.,same after clean-up,1.0,2,1824.89
+Wafflethwaite IT Services Inc.,wafflethwaite it service,VG-0178,Wafflethwaite IT Services Inc.,exact,1.0,4,37148.42
+Bumblefen CPA Group Inc.,bumblefen cpa group,VG-0179,Bumblefen CPA Group Inc.,exact,1.0,2,36684.13
+Waddleocmbe Courier,waddleocmbe courier,VG-0180,Waddleocmbe Courier,exact,1.0,80,36396.78
+Mizzlestead Pallet & Crate Inc.,mizzlestead pallet crate,VG-0181,Mizzlestead Pallet & Crate Inc.,exact,1.0,9,33210.87
+Mitzlestead Pallet & Crate Inc.,mitzlestead pallet crate,VG-0181,Mizzlestead Pallet & Crate Inc.,one-letter difference in the leading word,0.95,1,1499.24
+Scuttle Shaw Transp.,scuttle shaw transp,VG-0182,Scuttle Shaw Transp.,exact,1.0,21,34401.19
+Wafflemere Event Services,wafflemere event service,VG-0183,Wafflemere Event Services,exact,1.0,17,11668.68
+Wafflemere Event Services LLC *USE THIS*,wafflemere event service,VG-0183,Wafflemere Event Services,same after clean-up,1.0,13,14008.58
+Wafflemere Event Svcs Co,wafflemere event service,VG-0183,Wafflemere Event Services,same after clean-up,1.0,8,4670.8
+WAFFLEMERE EVENT SVCS,wafflemere event service,VG-0183,Wafflemere Event Services,same after clean-up,1.0,4,2258.64
+Wafflemeer Event Services,wafflemeer event service,VG-0183,Wafflemere Event Services,one-letter difference in the leading word,0.95,3,1351.58
+Wafflemere Event Services Inc,wafflemere event service,VG-0183,Wafflemere Event Services,same after clean-up,1.0,1,226.0
+Kibblestead Environmental Inc.,kibblestead environmental,VG-0184,Kibblestead Environmental Inc.,exact,1.0,19,19542.63
+Kibblestead Environmental Incorporated,kibblestead environmental,VG-0184,Kibblestead Environmental Inc.,same after clean-up,1.0,10,5135.79
+"Kibblestead Envtl, Inc.",kibblestead envtl,VG-0184,Kibblestead Environmental Inc.,one word abbreviated,0.93,4,9454.84
+Dithergarth Marketing Group Inc.,dithergarth marketing group,VG-0185,Dithergarth Marketing Group Inc.,exact,1.0,4,11960.48
+dithergarth marketing group inc.,dithergarth marketing group,VG-0185,Dithergarth Marketing Group Inc.,same after clean-up,1.0,3,21901.75
+Bristlecombe Workforce Solutions Inc.,bristlecombe workforce solution,VG-0186,Bristlecombe Workforce Solutions Inc.,exact,1.0,6,33560.16
+Squabblestead Associates Co.,squabblestead associates,VG-0187,Squabblestead Associates Co.,exact,1.0,3,33336.34
+Whifflefen Building Services Co.,whifflefen building service,VG-0188,Whifflefen Building Services Co.,exact,1.0,4,32458.81
+Tootlethwaite Advisory Group Co.,tootlethwaite advisory group,VG-0189,Tootlethwaite Advisory Group Co.,exact,1.0,2,32457.18
+Gigglestead Building Services Inc.,gigglestead building service,VG-0190,Gigglestead Building Services Inc.,exact,1.0,10,29698.7
+Gigglestead Bldg Inc.,gigglestead building,VG-0190,Gigglestead Building Services Inc.,cut-off or shortened name,0.93,1,2413.9
+Rumblecombe Heating & Cooling,rumblecombe heating cooling,VG-0191,Rumblecombe Heating & Cooling,exact,1.0,4,30802.89
+Rumblecombe Heating and Cooling,rumblecombe heating cooling,VG-0191,Rumblecombe Heating & Cooling,same after clean-up,1.0,1,867.0
+Nibblestead Fastener LLC,nibblestead fastener,VG-0192,Nibblestead Fastener LLC,exact,1.0,33,14268.82
+nibblestead fastener llc,nibblestead fastener,VG-0192,Nibblestead Fastener LLC,same after clean-up,1.0,21,11551.46
+Nibblestead Fastener LLC (Remit),nibblestead fastener,VG-0192,Nibblestead Fastener LLC,same after clean-up,1.0,12,5340.25
+Dithercombe Industrial Supply Inc.,dithercombe industrial supply,VG-0193,Dithercombe Industrial Supply Inc.,exact,1.0,57,26339.6
+DITHERCOMBE INDUSTRIAL SUPPLY INC.,dithercombe industrial supply,VG-0193,Dithercombe Industrial Supply Inc.,same after clean-up,1.0,7,2501.08
+DITHER COMBE INDUSTRIAL SUPPLY INC.,dither combe industrial supply,VG-0193,Dithercombe Industrial Supply Inc.,"same letters, different spacing",0.97,7,1787.82
+Drizzlecombe Controls Inc.,drizzlecombe control,VG-0194,Drizzlecombe Controls Inc.,exact,1.0,31,18184.85
+DRIZZLECOMBE CONTROLS IN,drizzlecombe control in,VG-0194,Drizzlecombe Controls Inc.,cut-off or shortened name,0.93,11,6329.13
+Drizzlecombe Controls Inc - HQ,drizzlecombe control,VG-0194,Drizzlecombe Controls Inc.,same after clean-up,1.0,8,5884.58
+Kibblewold Waste Services Corp.,kibblewold waste service,VG-0195,Kibblewold Waste Services Corp.,exact,1.0,24,27121.45
+Kibblewold Waste Corp.,kibblewold waste,VG-0195,Kibblewold Waste Services Corp.,cut-off or shortened name,0.93,8,3224.72
+CRUMBLETHWAITE LBURICANT,crumblethwaite lburicant,VG-0196,CRUMBLETHWAITE LBURICANT,exact,1.0,28,29318.92
+Gobblethwaite Janitorial Supply,gobblethwaite janitorial supply,VG-0197,Gobblethwaite Janitorial Supply,exact,1.0,35,14059.47
+"Gobblethwaite Janitorial Supply, Co",gobblethwaite janitorial supply,VG-0197,Gobblethwaite Janitorial Supply,same after clean-up,1.0,17,7160.84
+Gobblethwaite Janitorial Sply. Co,gobblethwaite janitorial sply,VG-0197,Gobblethwaite Janitorial Supply,one word abbreviated,0.93,14,4875.39
+Gobblethwaite Janitorial Supply - DC,gobblethwaite janitorial supply,VG-0197,Gobblethwaite Janitorial Supply,same after clean-up,1.0,7,2323.45
+PCKLESTEAD LEGAL PARTNERS LLC,pcklestead legal partner,VG-0198,PCKLESTEAD LEGAL PARTNERS LLC,exact,1.0,3,28138.03
+Guzzlethwaite Marketing Group LLC,guzzlethwaite marketing group,VG-0199,Guzzlethwaite Marketing Group LLC,exact,1.0,6,15792.24
+"Guzzlethwaite Marketing Group, LLC",guzzlethwaite marketing group,VG-0199,Guzzlethwaite Marketing Group LLC,same after clean-up,1.0,2,12157.19
+Togglefen Alarm Co.,togglefen alarm,VG-0200,Togglefen Alarm Co.,exact,1.0,3,10100.46
+"TOGGLEFEN ALARM, CO.",togglefen alarm,VG-0200,Togglefen Alarm Co.,same after clean-up,1.0,2,8710.8
+togglefen alarm co.,togglefen alarm,VG-0200,Togglefen Alarm Co.,same after clean-up,1.0,1,8708.16
+Mizzleholt IT Services Corp.,mizzleholt it service,VG-0201,Mizzleholt IT Services Corp.,exact,1.0,1,25699.07
+Picklewick Hospitality,picklewick hospitality,VG-0202,Picklewick Hospitality,exact,1.0,24,19630.23
+The Picklewick Hospitality,picklewick hospitality,VG-0202,Picklewick Hospitality,same after clean-up,1.0,5,5690.1
+Fumblecombe Metals Inc.,fumblecombe metal,VG-0203,Fumblecombe Metals Inc.,exact,1.0,1,25226.3
+Crumbleshaw Networks,crumbleshaw network,VG-0204,Crumbleshaw Networks,exact,1.0,5,13145.04
+CRUMBLESHAW NETWORKS LLC,crumbleshaw network,VG-0204,Crumbleshaw Networks,same after clean-up,1.0,2,6268.64
+Crumbleshaw Networks c/o AP,crumbleshaw network,VG-0204,Crumbleshaw Networks,same after clean-up,1.0,1,5160.47
+Rufflestead Tax & Audit Inc.,rufflestead tax audit,VG-0205,Rufflestead Tax & Audit Inc.,exact,1.0,1,24391.37
+Giggleholt Packaging Inc.,giggleholt packaging,VG-0206,Giggleholt Packaging Inc.,exact,1.0,8,14249.52
+GIGGLEHOLT PACKAGING INC. - EAST,giggleholt packaging,VG-0206,Giggleholt Packaging Inc.,same after clean-up,1.0,2,6253.76
+giggleholt packaging inc.,giggleholt packaging,VG-0206,Giggleholt Packaging Inc.,same after clean-up,1.0,1,2806.3
+Whiffleholt Packaging LLC,whiffleholt packaging,VG-0207,Whiffleholt Packaging LLC,exact,1.0,21,17475.42
+WHIFFLEHOLT PKGNG. LLC,whiffleholt pkgng,VG-0207,Whiffleholt Packaging LLC,one word abbreviated,0.93,5,3322.55
+Whiffleholt Packaging LLC.,whiffleholt packaging,VG-0207,Whiffleholt Packaging LLC,same after clean-up,1.0,3,1646.29
+Puddleholt Shipping Corp.,puddleholt shipping,VG-0208,Puddleholt Shipping Corp.,exact,1.0,4,21544.81
+Quibblegarth Stationers LLC,quibblegarth stationers,VG-0209,Quibblegarth Stationers LLC,exact,1.0,3,14814.59
+"Quibblegarth Stationers, LLC",quibblegarth stationers,VG-0209,Quibblegarth Stationers LLC,same after clean-up,1.0,1,4484.15
+The Quibblegarth Stationers LLC,quibblegarth stationers,VG-0209,Quibblegarth Stationers LLC,same after clean-up,1.0,1,1096.82
+Quibblegarth Staioners LLC - Plant 2,quibblegarth staioners,VG-0209,Quibblegarth Stationers LLC,one-letter difference,0.95,1,976.65
+Wigglewold Workforce Solutions Corp.,wigglewold workforce solution,VG-0210,Wigglewold Workforce Solutions Corp.,exact,1.0,2,21191.34
+Dabblestead Event Services Inc.,dabblestead event service,VG-0211,Dabblestead Event Services Inc.,exact,1.0,14,20877.76
+Hobbleefn Distribution LLC,hobbleefn distribution,VG-0212,Hobbleefn Distribution LLC,exact,1.0,25,20803.46
+Wobblemere Law Group LLC,wobblemere law group,VG-0213,Wobblemere Law Group LLC,exact,1.0,3,19890.25
+Jumblethwaite Building Services LLC,jumblethwaite building service,VG-0214,Jumblethwaite Building Services LLC,exact,1.0,5,12356.1
+JUMBLETHWAITE BUILDING SERVICES LLC,jumblethwaite building service,VG-0214,Jumblethwaite Building Services LLC,same after clean-up,1.0,2,7498.75
+Scuttlefen Water Authority LLC,scuttlefen water authority,VG-0215,Scuttlefen Water Authority LLC,exact,1.0,2,19809.5
+Puddlethwaite Motor Freight Corp.,puddlethwaite motor freight,VG-0216,Puddlethwaite Motor Freight Corp.,exact,1.0,15,9330.68
+PUDDLETHWAITE MOTOR FREIGHT CORP,puddlethwaite motor freight,VG-0216,Puddlethwaite Motor Freight Corp.,same after clean-up,1.0,10,6156.24
+puddlethwaite motor freight corp.,puddlethwaite motor freight,VG-0216,Puddlethwaite Motor Freight Corp.,same after clean-up,1.0,6,4191.24
+Bristlestead Telecom LLC,bristlestead telecom,VG-0217,Bristlestead Telecom LLC,exact,1.0,2,9729.82
+Bristlertead Telecom LLC,bristlertead telecom,VG-0217,Bristlestead Telecom LLC,one-letter difference in the leading word,0.95,2,3684.05
+Bristlestead Telecom Inc,bristlestead telecom,VG-0217,Bristlestead Telecom LLC,same after clean-up,1.0,1,3665.45
+BRISTLESTEAD TELECOM LLC,bristlestead telecom,VG-0217,Bristlestead Telecom LLC,same after clean-up,1.0,1,2421.6
+Jigglecombe Packaging Corp.,jigglecombe packaging,VG-0218,Jigglecombe Packaging Corp.,exact,1.0,4,18903.4
+Quibblecombe Bolt & Screw LLC,quibblecombe bolt screw,VG-0219,Quibblecombe Bolt & Screw LLC,exact,1.0,17,9193.74
+QUIBBLECOMBE BOLT & SCREW LLC - HQ,quibblecombe bolt screw,VG-0219,Quibblecombe Bolt & Screw LLC,same after clean-up,1.0,12,8676.82
+Fumblethwaite Fastener Corp.,fumblethwaite fastener,VG-0220,Fumblethwaite Fastener Corp.,exact,1.0,23,6749.53
+Fumblethwaite Fstnr. Corp.,fumblethwaite fstnr,VG-0220,Fumblethwaite Fastener Corp.,one word abbreviated,0.93,11,3016.04
+Fumblethwaote Fastener Corp.,fumblethwaote fastener,VG-0220,Fumblethwaite Fastener Corp.,one-letter difference in the leading word,0.95,7,3112.79
+Fumblethwaite Fstnr Corp.,fumblethwaite fstnr,VG-0220,Fumblethwaite Fastener Corp.,one word abbreviated,0.93,7,2862.42
+FUMBLETHWAITE FASTENER CORP.,fumblethwaite fastener,VG-0220,Fumblethwaite Fastener Corp.,same after clean-up,1.0,7,1557.41
+Fumblethwaite Fstnr. Corporation,fumblethwaite fstnr,VG-0220,Fumblethwaite Fastener Corp.,one word abbreviated,0.93,2,459.29
+Tattleholt Property Services Inc.,tattleholt property service,VG-0221,Tattleholt Property Services Inc.,exact,1.0,4,17428.85
+KIBBLESTEAD ENVIRONMMEN,kibblestead environmmen,VG-0222,KIBBLESTEAD ENVIRONMMEN,exact,1.0,15,17209.89
+Quibblewold IT Services Co.,quibblewold it service,VG-0223,Quibblewold IT Services Co.,exact,1.0,2,16972.16
+Waffleshaw Technology Inc.,waffleshaw technology,VG-0224,Waffleshaw Technology Inc.,exact,1.0,4,16504.49
+Nibblemere Wood Products,nibblemere wood product,VG-0225,Nibblemere Wood Products,exact,1.0,4,16367.66
+RUMBLEGARTH IT SERV,rumblegarth it serv,VG-0226,RUMBLEGARTH IT SERV,exact,1.0,1,9472.69
+Rumblegarth IT Services Inc.,rumblegarth it service,VG-0226,RUMBLEGARTH IT SERV,one word abbreviated,0.93,1,6581.42
+Drizzleshaw Industrial Supply,drizzleshaw industrial supply,VG-0227,Drizzleshaw Industrial Supply,exact,1.0,19,15882.96
+Sizzlestead Tax & Audit LLC,sizzlestead tax audit,VG-0228,Sizzlestead Tax & Audit LLC,exact,1.0,2,15060.95
+Crumblecombe Transport Inc.,crumblecombe transport,VG-0229,Crumblecombe Transport Inc.,exact,1.0,4,9569.91
+Crumblecombe Transp. Inc,crumblecombe transp,VG-0229,Crumblecombe Transport Inc.,one word abbreviated,0.93,3,5263.69
+Togglewick Tool & Abrasive Co.,togglewick tool abrasive,VG-0230,Togglewick Tool & Abrasive Co.,exact,1.0,13,5880.07
+TOGGLEWICK TOOL & ABR,togglewick tool abr,VG-0230,Togglewick Tool & Abrasive Co.,one word abbreviated,0.93,6,7021.12
+Togglewick Tool & Abrasive Co,togglewick tool abrasive,VG-0230,Togglewick Tool & Abrasive Co.,same after clean-up,1.0,2,944.0
+"TOGGLEWICK TOOL AND ABRASIVE, CO.",togglewick tool abrasive,VG-0230,Togglewick Tool & Abrasive Co.,same after clean-up,1.0,1,770.04
+Fizzlegarth Sanitary Supply Co.,fizzlegarth sanitary supply,VG-0231,Fizzlegarth Sanitary Supply Co.,exact,1.0,37,14257.34
+Gigglethwaite Tax Co.,gigglethwaite tax,VG-0232,Gigglethwaite Tax Co.,exact,1.0,1,9630.24
+Gigglethwaite Tax & Audit Co.,gigglethwaite tax audit,VG-0232,Gigglethwaite Tax Co.,cut-off or shortened name,0.93,1,4611.2
+Rufflewold Freight Lines LLC,rufflewold freight line,VG-0233,Rufflewold Freight Lines LLC,exact,1.0,4,13877.62
+Guzzlecombe Marketing Group,guzzlecombe marketing group,VG-0234,Guzzlecombe Marketing Group,exact,1.0,6,13694.57
+Bumblegarth Controls Inc.,bumblegarth control,VG-0235,Bumblegarth Controls Inc.,exact,1.0,21,9925.77
+Bumblegarth Controls Co,bumblegarth control,VG-0235,Bumblegarth Controls Inc.,same after clean-up,1.0,5,3288.27
+Waddlewold Travel,waddlewold travel,VG-0236,Waddlewold Travel,exact,1.0,25,12631.24
+The Waddlewold Travel,waddlewold travel,VG-0236,Waddlewold Travel,same after clean-up,1.0,1,379.73
+Crumblestead Electric Supply Corp.,crumblestead electric supply,VG-0237,Crumblestead Electric Supply Corp.,exact,1.0,10,7776.73
+Crumblestead Electric Supply,crumblestead electric supply,VG-0237,Crumblestead Electric Supply Corp.,same after clean-up,1.0,8,4657.72
+The Whfflewold Pallet LLC,whfflewold pallet,VG-0238,The Whfflewold Pallet LLC,exact,1.0,2,5974.76
+WHIFFLE WOLD PALLET LLC,whiffle wold pallet,VG-0238,The Whfflewold Pallet LLC,"same letters, different spacing",0.97,1,4659.05
+Whifflewold Pallet LLC,whifflewold pallet,VG-0238,The Whfflewold Pallet LLC,"same letters, different spacing",0.97,1,1707.42
+Jiggleholt Safety Supply LLC,jiggleholt safety supply,VG-0239,Jiggleholt Safety Supply LLC,exact,1.0,21,6702.0
+Jiggleholt Saafety Supply LLC,jiggleholt saafety supply,VG-0239,Jiggleholt Safety Supply LLC,one-letter difference,0.95,9,3762.85
+Jiggleholt Sfty Supply LLC,jiggleholt sfty supply,VG-0239,Jiggleholt Safety Supply LLC,one word abbreviated,0.93,5,1122.66
+"Jiggleholt Safety Supply, LLC",jiggleholt safety supply,VG-0239,Jiggleholt Safety Supply LLC,same after clean-up,1.0,2,651.36
+Wafflecombe Cloud Inc.,wafflecombe cloud,VG-0240,Wafflecombe Cloud Inc.,exact,1.0,1,7889.04
+wafflecombe cloud inc. - west,wafflecombe cloud,VG-0240,Wafflecombe Cloud Inc.,same after clean-up,1.0,1,4329.68
+Toggleholt Pallet Inc.,toggleholt pallet,VG-0241,Toggleholt Pallet Inc.,exact,1.0,5,12188.64
+Whifflestead Landscaping Corp.,whifflestead landscaping,VG-0242,Whifflestead Landscaping Corp.,exact,1.0,2,11953.22
+Squabblefen Advisory Group,squabblefen advisory group,VG-0243,Squabblefen Advisory Group,exact,1.0,1,11805.34
+Kibblecombe Heating & Cooling Co.,kibblecombe heating cooling,VG-0244,Kibblecombe Heating & Cooling Co.,exact,1.0,2,11203.02
+Noodleshaw Freight Lines Co.,noodleshaw freight line,VG-0245,Noodleshaw Freight Lines Co.,exact,1.0,6,10718.66
+Quibblethwaite Controls LLC,quibblethwaite control,VG-0246,Quibblethwaite Controls LLC,exact,1.0,8,7031.49
+"Quibblethwaite Controls, LLC",quibblethwaite control,VG-0246,Quibblethwaite Controls LLC,same after clean-up,1.0,6,3137.99
+Dithermere Networks Inc.,dithermere network,VG-0247,Dithermere Networks Inc.,exact,1.0,1,7854.59
+DITHERMERE NETWORK,dithermere network,VG-0247,Dithermere Networks Inc.,same after clean-up,1.0,1,2072.85
+Jigglewold Lubricants Co.,jigglewold lubricants,VG-0248,Jigglewold Lubricants Co.,exact,1.0,6,8099.48
+JIGGLEWOLD LUBRICANTS CO.,jigglewold lubricants,VG-0248,Jigglewold Lubricants Co.,same after clean-up,1.0,1,1691.43
+Pickleshaw Express Co.,pickleshaw express,VG-0249,Pickleshaw Express Co.,exact,1.0,15,6694.35
+PICKLESHAW EXPRESS CO,pickleshaw express,VG-0249,Pickleshaw Express Co.,same after clean-up,1.0,5,2619.41
+Drizzlegarth Heating & Cooling Co.,drizzlegarth heating cooling,VG-0250,Drizzlegarth Heating & Cooling Co.,exact,1.0,3,9218.78
+Guzzlegarth Freightways Corp.,guzzlegarth freightways,VG-0251,Guzzlegarth Freightways Corp.,exact,1.0,6,8339.83
+Guzzlegartth Freightways Corp.,guzzlegartth freightways,VG-0251,Guzzlegarth Freightways Corp.,one-letter difference in the leading word,0.95,1,731.2
+Kibble Holt Packaging Suppyl Incorporated,kibble holt packaging suppyl,VG-0252,Kibble Holt Packaging Suppyl Incorporated,exact,1.0,2,8860.53
+"Kibblegarth Travel, Co.",kibblegarth travel,VG-0253,"Kibblegarth Travel, Co.",exact,1.0,6,3981.93
+Kibblegarth Travel Co.,kibblegarth travel,VG-0253,"Kibblegarth Travel, Co.",same after clean-up,1.0,4,4516.58
+Quibblemere Recycling Inc.,quibblemere recycling,VG-0254,Quibblemere Recycling Inc.,exact,1.0,5,6449.54
+QUIBBLE MERE RECYCLING,quibble mere recycling,VG-0254,Quibblemere Recycling Inc.,"same letters, different spacing",0.97,2,1671.52
+Ditherthwaite Technologies Co.,ditherthwaite technology,VG-0255,Ditherthwaite Technologies Co.,exact,1.0,2,8069.6
+WADDLEWOLD TRAVEL C,waddlewold travel c,VG-0256,WADDLEWOLD TRAVEL C,exact,1.0,11,7648.45
+Hobblestead Bearing & Drive Inc.,hobblestead bearing drive,VG-0257,Hobblestead Bearing & Drive Inc.,exact,1.0,10,7621.97
+"Scuttlestead Building Services, Inc. - DC",scuttlestead building service,VG-0258,"Scuttlestead Building Services, Inc. - DC",exact,1.0,2,7617.56
+Togglegarth Mechanical Co.,togglegarth mechanical,VG-0259,Togglegarth Mechanical Co.,exact,1.0,2,7492.28
+Snufflemere Software Inc.,snufflemere software,VG-0260,Snufflemere Software Inc.,exact,1.0,1,7290.04
+Gobbleshaw Label & Print LLC,gobbleshaw label print,VG-0261,Gobbleshaw Label & Print LLC,exact,1.0,7,7243.21
+Wafflemere Event Servces,wafflemere event servces,VG-0262,Wafflemere Event Servces,exact,1.0,6,7223.36
+Scuttlewold Industrial Supply LLC,scuttlewold industrial supply,VG-0263,Scuttlewold Industrial Supply LLC,exact,1.0,9,7149.01
+Bristlewold Hospitality Inc.,bristlewold hospitality,VG-0264,Bristlewold Hospitality Inc.,exact,1.0,7,7033.09
+TWIDDLESHAW GENERAL SP,twiddleshaw general sp,VG-0265,TWIDDLESHAW GENERAL SP,exact,1.0,9,7022.2
+Puddlecombe Polymers Inc.,puddlecombe polymer,VG-0266,Puddlecombe Polymers Inc.,exact,1.0,1,7008.48
+Tumblestead Technology Co.,tumblestead technology,VG-0267,Tumblestead Technology Co.,exact,1.0,1,6970.0
+Muddleholt Waste Services LLC,muddleholt waste service,VG-0268,Muddleholt Waste Services LLC,exact,1.0,5,5182.16
+MUDDLEHOLT WASTE SERVICES LLC,muddleholt waste service,VG-0268,Muddleholt Waste Services LLC,same after clean-up,1.0,1,1022.57
+MUDDLEHOLT WASTE SERVIC,muddleholt waste servic,VG-0268,Muddleholt Waste Services LLC,one-letter difference,0.95,1,451.18
+Wigglegarth Cloud Co.,wigglegarth cloud,VG-0269,Wigglegarth Cloud Co.,exact,1.0,1,6641.06
+Fumbleshaw Event Services Co.,fumbleshaw event service,VG-0270,Fumbleshaw Event Services Co.,exact,1.0,6,3405.76
+"Fumbleshaw Event Services, Co.",fumbleshaw event service,VG-0270,Fumbleshaw Event Services Co.,same after clean-up,1.0,1,3124.88
+Gigglemere Building Maintenance LLC,gigglemere building maintenance,VG-0271,Gigglemere Building Maintenance LLC,exact,1.0,2,4792.31
+Gigglemere Building Maintenance LLC - Eastfield,gigglemere building maintenance llc eastfield,VG-0271,Gigglemere Building Maintenance LLC,cut-off or shortened name,0.93,1,1487.52
+Guzzlestead Environmental Corp.,guzzlestead environmental,VG-0272,Guzzlestead Environmental Corp.,exact,1.0,6,6050.85
+Fiddlefen Automation Inc.,fiddlefen automation,VG-0273,Fiddlefen Automation Inc.,exact,1.0,8,6025.79
+SQUABBLEWOLD BEARING & DRIVE INC.,squabblewold bearing drive,VG-0274,SQUABBLEWOLD BEARING & DRIVE INC.,exact,1.0,7,3993.75
+Squabblewold Bearing & Drive Inc.,squabblewold bearing drive,VG-0274,SQUABBLEWOLD BEARING & DRIVE INC.,same after clean-up,1.0,6,1981.08
+Waffleholt Cutting Tools Corp.,waffleholt cutting tool,VG-0275,Waffleholt Cutting Tools Corp.,exact,1.0,10,5621.79
+Wobblewick Creative Inc.,wobblewick creative,VG-0276,Wobblewick Creative Inc.,exact,1.0,2,5419.8
+Twiddleholt Warehousing Co.,twiddleholt warehousing,VG-0277,Twiddleholt Warehousing Co.,exact,1.0,1,5143.96
+Waddleshaw Freightways Corp.,waddleshaw freightways,VG-0278,Waddleshaw Freightways Corp.,exact,1.0,4,3972.56
+WADDLESHAW FREIGHTWAYS,waddleshaw freightways,VG-0278,Waddleshaw Freightways Corp.,same after clean-up,1.0,3,1115.01
+Guzzlewick Packaging Co.,guzzlewick packaging,VG-0279,Guzzlewick Packaging Co.,exact,1.0,2,3317.1
+GUZZLEWICK PACKAGING CO. *USE THIS*,guzzlewick packaging,VG-0279,Guzzlewick Packaging Co.,same after clean-up,1.0,1,1674.44
+Dabbleshaw Express LLC,dabbleshaw express,VG-0280,Dabbleshaw Express LLC,exact,1.0,5,4149.69
+Dabbleshaw Express,dabbleshaw express,VG-0280,Dabbleshaw Express LLC,same after clean-up,1.0,1,681.76
+Snufflewold Corrugated LLC,snufflewold corrugated,VG-0281,Snufflewold Corrugated LLC,exact,1.0,1,4766.4
+Snufflewick Heating & Cooling Inc.,snufflewick heating cooling,VG-0282,Snufflewick Heating & Cooling Inc.,exact,1.0,1,4659.66
+Mizzlecombe Courier LLC,mizzlecombe courier,VG-0283,Mizzlecombe Courier LLC,exact,1.0,5,1483.5
+Mizzlecombe Courier,mizzlecombe courier,VG-0283,Mizzlecombe Courier LLC,same after clean-up,1.0,4,2046.21
+Mizzlecombe Courier LLC - East,mizzlecombe courier,VG-0283,Mizzlecombe Courier LLC,same after clean-up,1.0,1,1102.33
+bumblegarth cotrols inc.,bumblegarth cotrols,VG-0284,bumblegarth cotrols inc.,exact,1.0,8,4600.85
+Bumblgarth Controls Inc.,bumblgarth control,VG-0285,Bumblgarth Controls Inc.,exact,1.0,7,4465.14
+Twiddlethwaite Computer Systems,twiddlethwaite computer system,VG-0286,Twiddlethwaite Computer Systems,exact,1.0,1,3397.26
+Twiddlethwaite Computer Systems LLC,twiddlethwaite computer system,VG-0286,Twiddlethwaite Computer Systems,same after clean-up,1.0,1,894.24
+"Whiffleshaw Security, Inc",whiffleshaw security,VG-0287,"Whiffleshaw Security, Inc",exact,1.0,1,3725.84
+Muddleshaw Packaging Co.,muddleshaw packaging,VG-0288,Muddleshaw Packaging Co.,exact,1.0,2,3251.44
+Dabblewick Cloud LLC,dabblewick cloud,VG-0289,Dabblewick Cloud LLC,exact,1.0,1,3155.92
+Fizzlethwaite Office Supply,fizzlethwaite office supply,VG-0290,Fizzlethwaite Office Supply,exact,1.0,11,3125.78
+Wobblecombe Communications Corp.,wobblecombe communications,VG-0291,Wobblecombe Communications Corp.,exact,1.0,1,3066.73
+Waddlewold Travel - Eastfield,waddlewold travel eastfield,VG-0292,Waddlewold Travel - Eastfield,exact,1.0,7,3061.39
+MIZZLEWOLD MARKETIN,mizzlewold marketin,VG-0293,MIZZLEWOLD MARKETIN,exact,1.0,1,3048.03
+Scuttlethwaite Packaging,scuttlethwaite packaging,VG-0294,Scuttlethwaite Packaging,exact,1.0,5,2622.96
+Scuttlethwaite Packaging - Branch 14,scuttlethwaite packaging,VG-0294,Scuttlethwaite Packaging,same after clean-up,1.0,1,291.36
+Ditherwold Freight Lines LLC,ditherwold freight line,VG-0295,Ditherwold Freight Lines LLC,exact,1.0,3,2881.36
+Rumblethwaite CPA Group Corp.,rumblethwaite cpa group,VG-0296,Rumblethwaite CPA Group Corp.,exact,1.0,1,2877.05
+Crumblegarth Paper & Supply Inc.,crumblegarth paper supply,VG-0297,Crumblegarth Paper & Supply Inc.,exact,1.0,5,2537.86
+Crumblegarth Paper & Supply Incorporated (ACH),crumblegarth paper supply,VG-0297,Crumblegarth Paper & Supply Inc.,same after clean-up,1.0,1,192.76
+"CRUMBLEGARTH PAPER AND SUPPLY, INC.",crumblegarth paper supply,VG-0297,Crumblegarth Paper & Supply Inc.,same after clean-up,1.0,1,77.86
+Noodlefen Fastener LLC,noodlefen fastener,VG-0298,Noodlefen Fastener LLC,exact,1.0,9,2659.2
+Bobbleholt Technology Corp.,bobbleholt technology,VG-0299,Bobbleholt Technology Corp.,exact,1.0,1,2588.63
+Ditherwick Logistics Inc.,ditherwick logistics,VG-0300,Ditherwick Logistics Inc.,exact,1.0,1,2508.57
+Tootlecombe Oil & Chemical Inc.,tootlecombe oil chemical,VG-0301,TOOTLECOMBE OIL & CHEMI,one word abbreviated,0.93,1,1557.4
+TOOTLECOMBE OIL & CHEMI,tootlecombe oil chemi,VG-0301,TOOTLECOMBE OIL & CHEMI,exact,1.0,1,821.66
+Scuttleholt Electric Supply Corp.,scuttleholt electric supply,VG-0302,Scuttleholt Electric Supply Corp.,exact,1.0,4,2122.94
+Scuttleholt Electric Sply Corp.,scuttleholt electric sply,VG-0302,Scuttleholt Electric Supply Corp.,one word abbreviated,0.93,1,180.22
+Bobblemere Industrial Supply Inc.,bobblemere industrial supply,VG-0303,Bobblemere Industrial Supply Inc.,exact,1.0,1,2295.35
+Noodlewick Global Logistics LLC,noodlewick global logistics,VG-0304,Noodlewick Global Logistics LLC,exact,1.0,1,2255.87
+Picklemere Bearing & Drive LLC,picklemere bearing drive,VG-0305,Picklemere Bearing & Drive LLC,exact,1.0,7,2216.49
+Sizzlefen Express Inc.,sizzlefen express,VG-0306,Sizzlefen Express Inc.,exact,1.0,6,2109.14
+Guzzlewold Environmental Corp.,guzzlewold environmental,VG-0307,Guzzlewold Environmental Corp.,exact,1.0,2,2041.07
+Mizzlefen Safety Supply LLC,mizzlefen safety supply,VG-0308,Mizzlefen Safety Supply LLC,exact,1.0,6,2025.14
+JIGGLESHAW FASTENER,jiggleshaw fastener,VG-0309,JIGGLESHAW FASTENER,exact,1.0,2,999.32
+Jiggleshaw Fastener LLC,jiggleshaw fastener,VG-0309,JIGGLESHAW FASTENER,same after clean-up,1.0,1,633.64
+JIGGLESHAW FASTENER LLC OLD ACCT,jiggleshaw fastener llc old acct,VG-0309,JIGGLESHAW FASTENER,cut-off or shortened name,0.93,1,224.39
+Jiggleshaw Fstnr LLC,jiggleshaw fstnr,VG-0309,JIGGLESHAW FASTENER,one word abbreviated,0.93,1,110.25
+Dabblemere Label Inc.,dabblemere label,VG-0310,Dabblemere Label Inc.,exact,1.0,2,900.07
+DABBLEMERE LABEL INC.,dabblemere label,VG-0310,Dabblemere Label Inc.,same after clean-up,1.0,1,1066.4
+Fumblestead Safety Supply,fumblestead safety supply,VG-0311,Fumblestead Safety Supply,exact,1.0,5,1010.73
+Fumblestead Sfty. Supply,fumblestead sfty supply,VG-0311,Fumblestead Safety Supply,one word abbreviated,0.93,2,482.52
+Fumblestead Safety Supply LLC,fumblestead safety supply,VG-0311,Fumblestead Safety Supply,same after clean-up,1.0,2,354.32
+Puddlewold Safety Products Inc.,puddlewold safety product,VG-0312,Puddlewold Safety Products Inc.,exact,1.0,4,1642.02
+Gobblestead Safety Products Co.,gobblestead safety product,VG-0313,Gobblestead Safety Products Co.,exact,1.0,8,1616.68
+Wobblewold Tooling,wobblewold tooling,VG-0314,Wobblewold Tooling,exact,1.0,3,1474.11
+Hobblestead Janitorial Supply Ltd.,hobblestead janitorial supply,VG-0315,Hobblestead Janitorial Supply Ltd.,exact,1.0,5,1428.22
+Puddlewodl Safety Products INC,puddlewodl safety product,VG-0316,Puddlewodl Safety Products INC,exact,1.0,6,1405.11
+Ditherfen Packaging Corp,ditherfen packaging,VG-0317,Ditherfen Packaging Corp,exact,1.0,2,1386.99
+Whifflethwaite Courier Inc.,whifflethwaite courier,VG-0318,Whifflethwaite Courier Inc.,exact,1.0,2,1051.15
+Tumblecombe Safety Prods Co.,tumblecombe safety product,VG-0319,Tumblecombe Safety Prods Co.,exact,1.0,2,1042.19
+Fizzlecombe Industrial Supply Inc.,fizzlecombe industrial supply,VG-0320,Fizzlecombe Industrial Supply Inc.,exact,1.0,1,973.96
+bomblewold cutting tools llc,bomblewold cutting tool,VG-0321,bomblewold cutting tools llc,exact,1.0,1,920.55
+Bumblethwaite Recycling Inc.,bumblethwaite recycling,VG-0322,Bumblethwaite Recycling Inc.,exact,1.0,1,901.03
+Waddleholt Industrial Supply LLC,waddleholt industrial supply,VG-0323,Waddleholt Industrial Supply LLC,exact,1.0,3,712.89
+Bobblemere Industrial Sply. Inc. OLD ACCT,bobblemere industrial sply inc old acct,VG-0324,Bobblemere Industrial Sply. Inc. OLD ACCT,exact,1.0,1,663.05
+Jigglewick Bearing & Drive Inc.,jigglewick bearing drive,VG-0325,Jigglewick Bearing & Drive Inc.,exact,1.0,2,661.23
+Puddlegarth Office Products,puddlegarth office product,VG-0326,Puddlegarth Office Products,exact,1.0,3,472.14
+Puddlegarth Ofc Products,puddlegarth ofc product,VG-0326,Puddlegarth Office Products,one word abbreviated,0.93,1,169.76
+WAFFLEMERE EVENT,wafflemere event,VG-0327,WAFFLEMERE EVENT,exact,1.0,2,618.51
+Bumblestead Industrial Supply,bumblestead industrial supply,VG-0328,Bumblestead Industrial Supply,exact,1.0,1,471.68
+Bumblestead Indl Supply,bumblestead industrial supply,VG-0328,Bumblestead Industrial Supply,same after clean-up,1.0,1,143.92
+Bristlefen Safety Products Corp.,bristlefen safety product,VG-0329,Bristlefen Safety Products Corp.,exact,1.0,2,532.64
+Wigglefen Travel Corp.,wigglefen travel,VG-0330,Wigglefen Travel Corp.,exact,1.0,1,464.6
+Twiddlewick Office Products,twiddlewick office product,VG-0331,Twiddlewick Office Products,exact,1.0,2,417.09
+Wiggleholt Express,wiggleholt express,VG-0332,Wiggleholt Express,exact,1.0,1,393.55
+Bristlestead Fastener Inc.,bristlestead fastener,VG-0333,Bristlestead Fastener Inc.,exact,1.0,1,322.83
+JIGGLESHAAW FASTENE,jiggleshaaw fastene,VG-0334,JIGGLESHAAW FASTENE,exact,1.0,2,285.76
+Bumbleshaw Fastener Co.,bumbleshaw fastener,VG-0335,Bumbleshaw Fastener Co.,exact,1.0,1,250.25
+Rufflegarth Stationers Inc.,rufflegarth stationers,VG-0336,Rufflegarth Stationers Inc.,exact,1.0,2,228.97
+Fumblestead Safeny,fumblestead safeny,VG-0337,Fumblestead Safeny,exact,1.0,1,165.0
+Rumbleholt Sanitary Supply Co.,rumbleholt sanitary supply,VG-0338,Rumbleholt Sanitary Supply Co.,exact,1.0,1,102.87

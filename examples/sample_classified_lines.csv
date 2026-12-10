@@ -1,0 +1,401 @@
+line_id,po_date,vendor_name,vendor,description,amount,category,subcategory,category_source,confidence,needs_review
+L012860,2026-01-01,WAFFLESTEAD EVENT SERVICES,Wafflestead Event Services,PROMOTIONAL BANNER AN,13401.69,Office & Admin,Print & Marketing,model,0.8229,False
+L012861,2026-01-01,SQUABBLETHWAITE LUBRICANTS,Squabblethwaite Lubricants LLC,cutting fld semi-,665.7,MRO,Lubricants & Chemicals,model,0.934,False
+L012862,2026-01-01,CRUMBLEWOLD CLOUD LLC,Crumblewold Cloud LLC,cloud hosting,26852.98,IT,Software & Subscriptions,model,0.862,False
+L012863,2026-01-01,WADDLESTEAD POWER TRANSMISSION LLC,Waddlestead Power Transmission LLC,pillow blk bearing ucp205,1320.48,MRO,Bearings & Power Transmission,model,0.9306,False
+L012864,2026-01-01,Whifflecombe Polymers Co. - DC,Whifflecombe Polymers Co.,COLOR MB BLUE,10711.56,Raw Materials,Resins & Plastics,model,0.9207,False
+L012865,2026-01-01,Sizzlewick Advisory Group Co,Sizzlewick Advisory Group,PROCESS IMPR,6576.59,Professional Services,Consulting,model,0.8812,False
+L012866,2026-01-01,Ditherstead Metals Co.,Ditherstead Metals Co.,steel plate A36 1in,25928.42,Raw Materials,Steel,model,0.9601,False
+L012867,2026-01-01,Rumbleshaw Metals LLC,Rumbleshaw Metals LLC,ALUMINUM SHEET 5052 .090 48X96 (GG-7344),21802.3,Raw Materials,Aluminum,model,0.7253,False
+L012868,2026-01-01,Squabbleholt Workforce Solutions,Squabbleholt Workforce Solutions,temp to hire conversion fee,2130.55,Professional Services,Temporary Labor,model,0.9724,False
+L012869,2026-01-01,Hobblecombe Motor Freight Inc.,Hobblecombe Motor Freight Inc.,LTL volume quote 256 skids E7-DC1,743.89,Freight & Logistics,LTL,model,0.9332,False
+L012870,2026-01-01,DITHERSTEAD METALS,Ditherstead Metals Co.,stl bar 1018 1in round P/N AD-5071,43736.96,Raw Materials,Steel,model,0.9596,False
+L012871,2026-01-01,"Whifflecombe Polymers, Co.",Whifflecombe Polymers Co.,HDPE resin pellets injection grade #LM-1066,12116.92,Raw Materials,Resins & Plastics,model,0.9335,False
+L012872,2026-01-01,TOGGLETHWAITE PAPE,Togglethwaite Paper & Supply,degrsr cleaner kitchen 1 gal,265.42,Facilities,Janitorial Supplies,model,0.9645,False
+L012873,2026-01-01,Gigglecombe Plastics Co,Gigglecombe Plastics Co.,hdpe resin pellets injection grade,15766.47,Raw Materials,Resins & Plastics,model,0.936,False
+L012874,2026-01-01,Kibblethwaite Electric Supply Co.,Kibblethwaite Electric Supply Co.,CNTCTR 24VDC 9A P/N D,1306.14,MRO,Electrical Supplies,model,0.9541,False
+L012875,2026-01-01,Wafflewick Frt Lines,Wafflewick Freight Lines,"delivery, same day cou",268.06,Freight & Logistics,LTL,model,0.4297,False
+L012876,2026-01-01,Sizzleholt Distribution LLC,Sizzleholt Distribution LLC,pallet storage mthly Jan 85 pallets,19877.85,Freight & Logistics,Warehousing,model,0.9259,False
+L012877,2026-01-01,Gigglestead Forwarding Co.,Gigglestead Forwarding Co.,pallet storage mthly jan 2026 299 plts,4569.12,Freight & Logistics,Warehousing,model,0.8983,False
+L012878,2026-01-01,SQUABBLETHWAITE LUBRICANTS LLC,Squabblethwaite Lubricants LLC,CUT FLUID SEMI-SYNTHETIC 5 GAL,1780.16,MRO,Lubricants & Chemicals,model,0.8935,False
+L012879,2026-01-01,Bobblefen Industrial Supply,Bobblefen Industrial Supply,hi-vis safety vest class 2 XL (NA-6593),611.73,MRO,Safety & PPE,model,0.8951,False
+L012880,2026-01-01,Tootlemere Power Transmission Inc.,Tootlemere Power Transmission Inc.,"6306-2RS, ball bearing (PR-2545)",845.31,MRO,Bearings & Power Transmission,model,0.9376,False
+L012881,2026-01-01,Snuffleshaw Stationers,Snuffleshaw Stationers,employee travel reimbursement,391.68,Office & Admin,Travel & Events,model,0.9261,False
+L012882,2026-01-01,Puddlewick Staffing Inc.,Puddlewick Staffing Inc.,temp to hire conversion fee,3987.76,Professional Services,Temporary Labor,model,0.9387,False
+L012883,2026-01-01,"Snufflethwaite Energy, LLC",Snufflethwaite Energy LLC,see PO text,2853.07,Facilities,HVAC & Building Repair,model,0.2866,True
+L012884,2026-01-01,Wafflegarth Prtg. LLC,Wafflegarth Printing LLC,brochure printing 180 copies,2585.99,Office & Admin,Print & Marketing,model,0.9271,False
+L012885,2026-01-02,Ditherstead Metals Co.,Ditherstead Metals Co.,STEEL BAR 1018 2IN ROUND,24111.18,Raw Materials,Steel,model,0.946,False
+L012886,2026-01-02,WADLECOMBE COURIER,WADLECOMBE COURIER,SAME DAY COURIER DELIVERY - AS PER CONTRACT,956.13,Freight & Logistics,Parcel,model,0.6339,False
+L012887,2026-01-02,Mizzlemere Packaging LLC,Mizzlemere Packaging LLC,corrugated divider set 12 cell (blanket),1364.3,Packaging,Corrugated Boxes,model,0.9329,False
+L012888,2026-01-02,Bublewold Pallet,Bublewold Pallet,wood plt 48x40 GMA grade B per quote 10573,2589.62,Packaging,Pallets & Crates,model,0.9108,False
+L012889,2026-01-02,FIZZLEHOLT METALS (A,Fizzleholt Metals Inc.,ALUMINUM PLATE 6061 1/2IN,11816.61,Raw Materials,Aluminum,model,0.9339,False
+L012890,2026-01-02,Hobblegarth Industrial Supply Corp.,Hobblegarth Industrial Supply Corp.,per quote 83866: threade,330.85,MRO,Fasteners,model,0.9307,False
+L012891,2026-01-02,RUFFLEMERE SOFTWARE INC.,Rufflemere Software Inc.,CLOUD HOSTING CHGS JAN 2026,20631.81,IT,Software & Subscriptions,model,0.9316,False
+L012892,2026-01-02,Crumblethwaite Lubricants LLC,Crumblethwaite Lubricants LLC,grease cartridge EP2 case of 10 #WW-8628,1395.24,MRO,Lubricants & Chemicals,model,0.9409,False
+L012893,2026-01-02,Wobbleholt Recycling Inc.,Wobbleholt Recycling Inc.,pest control quarterly svc,2170.3,Facilities,Building Services,model,0.9094,False
+L012894,2026-01-02,bobblecombe mechanical llc,Bobblecombe Mechanical LLC,dock door repair spring replacement,4984.67,Facilities,HVAC & Building Repair,model,0.9156,False
+L012895,2026-01-02,Puddlewick Tooling LLC,Puddlewick Tooling LLC,"bi-metal, band saw blade 93in",391.04,MRO,Cutting Tools & Abrasives,model,0.9319,False
+L012896,2026-01-02,Wigglemere Steel Inc.,Wigglemere Steel Inc.,WO#45474 STEEL TUBE 2IN SQUARE 11 GA,21674.58,Raw Materials,Steel,model,0.9535,False
+L012897,2026-01-02,Quibblethwaite Controls LLC,Quibblethwaite Controls LLC,sensor,847.28,MRO,Electrical Supplies,model,0.8705,False
+L012898,2026-01-02,Crumblefen Corrugated,Crumblefen Corrugated Corp.,corrugated box rsc 18x12x10,2282.94,Packaging,Corrugated Boxes,model,0.9566,False
+L012899,2026-01-02,KIBBLETHWAITE ELECTRIC SUPPLY CO.,Kibblethwaite Electric Supply Co.,FUSE 10A CLASS CC,1066.24,MRO,Electrical Supplies,model,0.9644,False
+L012900,2026-01-02,Tattlestead Communications,Tattlestead Communications,SIP TRUNK VOICE SVC JAN,441.17,IT,Telecom,model,0.8948,False
+L012901,2026-01-02,Wigglecombe Marketing Group Corp.,Wigglecombe Marketing Group Corp.,wesite design and hosting,7779.4,Office & Admin,Print & Marketing,model,0.9275,False
+L012902,2026-01-02,"SQUABBLETHWAITE LUBRICANTS, LLC",Squabblethwaite Lubricants LLC,penetrating oil aerosol case of 12 P/N RF-7218,421.05,MRO,Lubricants & Chemicals,model,0.973,False
+L012903,2026-01-02,Twiddleshaw General Supply LLC,Twiddleshaw General Supply LLC,stretch film 18in 80 gauge case of 4 (pk-6655),1490.58,Packaging,Stretch Film & Tape,model,0.9325,False
+L012904,2026-01-02,NIBBLEHOLT MECHANICAL,Nibbleholt Mechanical Co.,roof leak repair,1401.43,Facilities,HVAC & Building Repair,model,0.9456,False
+L012905,2026-01-02,Puddlewick Staffing Inc.,Puddlewick Staffing Inc.,contr labor forklift operator 322 hours,7030.25,Professional Services,Temporary Labor,model,0.9025,False
+L012906,2026-01-02,Puddlewick Tooling LLC,Puddlewick Tooling LLC,drill bit hss 1/4in #cc-5812 inv 3004,295.48,MRO,Cutting Tools & Abrasives,model,0.9692,False
+L012907,2026-01-02,Gigglewick Event Services,Gigglewick Event Services LLC,parts per quote 83626,1250.64,Office & Admin,Travel & Events,model,0.5851,False
+L012908,2026-01-02,Togglethwaite Paper & Supply,Togglethwaite Paper & Supply,SOAP REFILL P/N NE,290.4,Facilities,Janitorial Supplies,model,0.9508,False
+L012909,2026-01-02,BUMBLECOMBE STEEL INC.,Bumblecombe Steel Inc.,HDPE RESIN PE,11709.4,Raw Materials,Resins & Plastics,model,0.832,False
+L012910,2026-01-02,Togglecombe Wood Products Inc.,Togglecombe Wood Products Inc.,WOODEN SHIPPING CRT 48X40X36 #DH-1020,3485.44,Packaging,Pallets & Crates,model,0.9627,False
+L012911,2026-01-02,Drizzlewold Landscaping Incorporated,Drizzlewold Landscaping Inc.,electrical repair labor lighting,817.4,Facilities,HVAC & Building Repair,model,0.9367,False
+L012912,2026-01-02,Crumblefen Corrugated Corp. #2,Crumblefen Corrugated Corp.,wo#12721 corrugated pad 40x48,1532.09,Packaging,Corrugated Boxes,model,0.9646,False
+L012913,2026-01-02,Gobblewick Label & Print LLC OLD ACCT,Gobblewick Label & Print,HAZARD WARNING LBL GHS 4X4 #WC-8875,281.07,Packaging,Labels,model,0.9341,False
+L012914,2026-01-02,Drizzlemore Heating & Cooling LLC,Drizzlemore Heating & Cooling LLC,eletricity service Jan 387 kWh,11455.85,Facilities,Utilities,model,0.8481,False
+L012915,2026-01-02,Hobblecombe Motor Freight Inc.,Hobblecombe Motor Freight Inc.,ltl frt class 70 25 plts e8-dc2,2168.96,Freight & Logistics,LTL,model,0.9657,False
+L012916,2026-01-03,Pickleholt Systems Corporation,pickleholt systems,SERVER MIGRATION,4935.13,IT,IT Services,model,0.872,False
+L012917,2026-01-03,Squabblecombe Film & Tape LLC,Squabblecombe Film & Tape LLC,PER QUOTE 23398: STRETCH FILM MACHINE 20IN 63 GAUGE,959.16,Packaging,Stretch Film & Tape,model,0.9539,False
+L012918,2026-01-03,Noodlecombe Trucking Co.,Noodlecombe Trucking Co.,tl freight,4219.0,Freight & Logistics,Truckload,model,0.9431,False
+L012919,2026-01-03,Squabbleholt Workforce Solutions,Squabbleholt Workforce Solutions,temp labor assemblers week end 1/3,11495.34,Professional Services,Temporary Labor,model,0.9345,False
+L012920,2026-01-03,Gobblegarth Technologies,Gobblegarth Technologies,LCD MONITOR 24IN,6980.58,IT,IT Hardware,model,0.868,False
+L012921,2026-01-03,Ditherstead Metals Co.,Ditherstead Metals Co.,cold rolled steel coil 20 ga,26280.8,Raw Materials,Steel,model,0.9711,False
+L012922,2026-01-03,HOBBLEGARTH INDUSTRIAL SUPPLY CORP.,Hobblegarth Industrial Supply Corp.,SOCKET HEAD CAP SCR M6X20 P/N PP-3054,443.34,MRO,Fasteners,model,0.9413,False
+L012923,2026-01-03,Drizzlewold Landscaping Inc.,Drizzlewold Landscaping Inc.,materials,2622.53,Facilities,HVAC & Building Repair,model,0.5116,False
+L012924,2026-01-03,Togglecmobe Wood Products Inc.,Togglecmobe Wood Products Inc.,wooden shipping crt 48x40x36,2951.91,Packaging,Pallets & Crates,model,0.9515,False
+L012925,2026-01-03,Rufflewold Freight Lines LLC,Rufflewold Freight Lines LLC,FULL TL FUEL SURCHARGE,126.51,Freight & Logistics,Truckload,model,0.8045,False
+L012926,2026-01-03,Rufflethwaite Trucking L.L.C. - West,Rufflethwaite Trucking LLC,"e2-dc2, flatbed shipment wo 7779",759.16,Freight & Logistics,Truckload,model,0.9705,False
+L012927,2026-01-03,Tumblemere Cloud Co.,Tumblemere Cloud Co.,LCD mon 24in (WW-8377),5040.89,IT,IT Hardware,model,0.8565,False
+L012928,2026-01-03,Crumbleefn Corrugated Corp.,Crumblefen Corrugated Corp.,CORR DIVIDER SET 1,2095.09,Packaging,Corrugated Boxes,model,0.924,False
+L012929,2026-01-03,Rufflethwaite Trucking LLC,Rufflethwaite Trucking LLC,FTL dry van W1-DC3,5998.53,Freight & Logistics,Truckload,model,0.9479,False
+L012930,2026-01-03,Hobblegarth Industrial Supply Corp.,Hobblegarth Industrial Supply Corp.,SCR P/N PP-3054,65.04,MRO,Fasteners,model,0.9192,False
+L012931,2026-01-03,Tooxleholt General Supply LLC.,Tooxleholt General Supply LLC.,v-belt 3vx400 p/n ak-7670,1494.0,MRO,Bearings & Power Transmission,model,0.8689,False
+L012932,2026-01-03,Jumbleshaw Industrial Supply LLC,Jumbleshaw Industrial Supply LLC,"ROLLS, THERMAL XFER LBL 4X2 CASE OF 8",579.84,Packaging,Labels,model,0.8935,False
+L012933,2026-01-03,Tootlemere Power Transmission Inc.,Tootlemere Power Transmission Inc.,JAW COUPLING L100 #GA-8703,186.06,MRO,Bearings & Power Transmission,model,0.9536,False
+L012934,2026-01-03,KIBBLETHWAITE ELECTRIC SUPPLY CO.,Kibblethwaite Electric Supply Co.,CONTACTOR 24VDC 9A ATTN RECEIVING,583.2,MRO,Electrical Supplies,model,0.959,False
+L012935,2026-01-03,drizzlewick aluminum inc,Drizzlewick Aluminum Inc.,al extr 6061 T6 channel,6208.86,Raw Materials,Aluminum,model,0.9077,False
+L012936,2026-01-04,Hobbleholt Steel Co.,Hobbleholt Steel Co.,STEEL BAR 1018 1IN ROUND,41863.51,Raw Materials,Steel,model,0.8949,False
+L012937,2026-01-04,Jumblemere Staffing Limited,Jumblemere Staffing Ltd.,staffing agency warehouse associates week end 1/4,12409.6,Professional Services,Temporary Labor,model,0.9164,False
+L012938,2026-01-04,Kibblethwaite Electric Supply Co.,Kibblethwaite Electric Supply Co.,"9A, cntctr 24VDC",463.92,MRO,Electrical Supplies,model,0.9482,False
+L012939,2026-01-04,Sizzleholt Distribution LLC,Sizzleholt Distribution LLC,RUSH pallet stg mthly Jan 2026 133 pallets,39804.58,Freight & Logistics,Warehousing,model,0.9116,False
+L012940,2026-01-04,Rufflefen Staffing Corp,Rufflefen Staffing Corp.,"fee, temp to hire conversion",11901.77,Professional Services,Temporary Labor,model,0.9424,False
+L012941,2026-01-04,The Jumbleshaw Industrial Sply LLC,Jumbleshaw Industrial Supply LLC,TIMING BELT HTD 5M-450 P/N GK-6024,329.94,MRO,Bearings & Power Transmission,model,0.7969,False
+L012942,2026-01-04,Kibblethwaite Electric Supply Co.,Kibblethwaite Electric Supply Co.,TERM BLOCK DIN RAIL 20A INV 21462,1165.13,MRO,Electrical Supplies,model,0.9527,False
+L012943,2026-01-04,Drizzlewold Landscaping Incorporated,Drizzlewold Landscaping Inc.,rooftop unit rpr compressor replacement,2403.46,Facilities,HVAC & Building Repair,model,0.9088,False
+L012944,2026-01-04,Hobblecombe Motor Freight Inc.,Hobblecombe Motor Freight Inc.,"fee, LTL residential delivery",332.19,Freight & Logistics,LTL,model,0.9666,False
+L012945,2026-01-04,Jumbleshaw Industrial Suplpy Llc,Jumbleshaw Industrial Supply LLC,GRINDING WHL 4-1/2IN #DM-3459,1596.21,MRO,Cutting Tools & Abrasives,model,0.9257,False
+L012946,2026-01-04,Hobblegarth Industrial Supply Corp. (NEW),Hobblegarth Industrial Supply Corp.,flat wshr M8 (AP-4113),498.96,MRO,Fasteners,model,0.9675,False
+L012947,2026-01-04,Crumblewold Cloud LLC,Crumblewold Cloud LLC,endpoint antivirus,3220.2,IT,Software & Subscriptions,model,0.7452,False
+L012948,2026-01-04,Tooxleholt General Supply LLC.,Tooxleholt General Supply LLC.,RUSH BLIND RIVET 3/16 ALUMINUM,130.0,MRO,Fasteners,model,0.1897,True
+L012949,2026-01-04,Fizzleholt Metals Inc.,Fizzleholt Metals Inc.,"2X2, ALUMINUM EXTR 6061 T6 ANGLE",21935.08,Raw Materials,Aluminum,model,0.8377,False
+L012950,2026-01-04,Fiddlecombe Legal Partners Incorporated,Fiddlecombe Legal Partners Inc.,EMPLOYMENT LAW,4879.11,Professional Services,Legal,model,0.9011,False
+L012951,2026-01-04,Whifflecombe Polymers Co.,Whifflecombe Polymers Co.,nylon 6/6 resin 30% glass filled #KB-9691,9640.18,Raw Materials,Resins & Plastics,model,0.9613,False
+L012952,2026-01-04,Crumblefen Corrugated (ACH),Crumblefen Corrugated Corp.,corrugated box RSC 18x12x10 #TN-2926,2445.45,Packaging,Corrugated Boxes,model,0.9632,False
+L012953,2026-01-04,Scuttleshaw Transport,Scuttleshaw Transport,LTL FREIGHT CLASS 85 S5-DC1,683.48,Freight & Logistics,LTL,model,0.7429,False
+L012954,2026-01-04,Tootleholt General Supply LLC,Tootleholt General Supply LLC,bc label 2x1 polyester (TT-3257) - as per contract,651.69,Packaging,Labels,model,0.9075,False
+L012955,2026-01-04,Fizzlegarth Sanitary Supply Co.,Fizzlegarth Sanitary Supply Co.,trash can lnrs 33 gal case of 250 (blanket),1165.46,Facilities,Janitorial Supplies,model,0.9179,False
+L012956,2026-01-04,Rufflethwaite Trucking LLC,Rufflethwaite Trucking LLC,freight charges n1-dc1,2328.67,Freight & Logistics,Truckload,model,0.9462,False
+L012957,2026-01-04,WADDLETHWAITE BOX AND,Waddlethwaite Box & Container Inc.,RUSH thermal transfer label 4x2 case of 8 rolls,980.28,Packaging,Labels,model,0.9528,False
+L012958,2026-01-04,Whifflecombe Polymers Co.,Whifflecombe Polymers Co.,COLOR MASTERBATCH BLUE,8125.95,Raw Materials,Resins & Plastics,model,0.8853,False
+L012959,2026-01-04,Squabblewick Forwarding,Squabblewick Forwarding,services rendered,65235.09,Freight & Logistics,Ocean & Air,model,0.4501,False
+L012960,2026-01-04,Fizzleholt Metals Inc.,Fizzleholt Metals Inc.,aluminum extr 6061 t6 angle 2x2,15645.76,Raw Materials,Aluminum,model,0.8276,False
+L012961,2026-01-04,Wigglemere Steel Inc.,Wigglemere Steel Inc.,steel coil #ng-4026,8472.1,Raw Materials,Steel,model,0.9398,False
+L012962,2026-01-04,Hobblecombe Motor Freight Inc.,Hobblecombe Motor Freight Inc.,ltl liftgate delivery accessorial,588.22,Freight & Logistics,LTL,model,0.9689,False
+L012963,2026-01-04,Hobblecombe Motor Freight Inc.,Hobblecombe Motor Freight Inc.,LTL volume quote 84 skids E8-DC3,210.02,Freight & Logistics,LTL,model,0.933,False
+L012964,2026-01-04,Rufflegarth Stationers Inc.,Rufflegarth Stationers Inc.,PO RELEASE - STICKY NOTES 3X3 PACK OF 12,131.53,Office & Admin,Office Supplies,model,0.8923,False
+L012965,2026-01-04,tootlewold protective services inc.,Tootlewold Protective Services Inc.,snow removal plow and salt,2035.86,Facilities,Building Services,model,0.904,False
+L012966,2026-01-04,KIBBLETHWAITE SOFT,Kibblethwaite Software LLC,endpoint antivirus license renewal 54 users,11022.65,IT,Software & Subscriptions,model,0.6851,False
+L012967,2026-01-04,Tattlecombe Alloys Inc,Tattlecombe Alloys,aluminum bar 6061 1in round P/N WP-1349,9751.6,Raw Materials,Aluminum,model,0.9222,False
+L012968,2026-01-04,Gobblethwaite Janitorial Supply,Gobblethwaite Janitorial Supply,DEGREASER CLEANER KITCHEN 1 GAL INV 13362,2019.28,Facilities,Janitorial Supplies,model,0.9377,False
+L012969,2026-01-04,Squabblethwaite Lubricants LLC,Squabblethwaite Lubricants LLC,OIL,557.6,MRO,Lubricants & Chemicals,model,0.9492,False
+L012970,2026-01-05,Fizzlegarth Sanitary Supply Co.,Fizzlegarth Sanitary Supply Co.,trash can lnrs 3,313.4,Facilities,Janitorial Supplies,model,0.868,False
+L012971,2026-01-05,Togglethwaite Paper & Sply,Togglethwaite Paper & Supply,paper twls multifold case of 4000,709.72,Facilities,Janitorial Supplies,model,0.9709,False
+L012972,2026-01-05,Guzzleholt Technology Solutions Inc.,Guzzleholt Technology Solutions Inc.,SERVER MIGRATION PROJECT SERVICES,5635.28,IT,IT Services,model,0.8975,False
+L012973,2026-01-05,Dithershaw Power & Light Inc.,Dithershaw Power & Light Inc.,water and sewer chgs Jan,18800.91,Facilities,Utilities,model,0.909,False
+L012974,2026-01-05,Puddlewick Tooling LLC,Puddlewick Tooling LLC,INSERT CNMG 432,233.22,MRO,Cutting Tools & Abrasives,model,0.908,False
+L012975,2026-01-05,Squabblethwaite Lubricants LLC,Squabblethwaite Lubricants LLC,see attached quote,661.44,MRO,Lubricants & Chemicals,model,0.7458,False
+L012976,2026-01-05,Dabblewold Electric Supply LLC,Dabblewold Electric Supply LLC,contactor 120VAC,553.84,MRO,Electrical Supplies,model,0.854,False
+L012977,2026-01-05,Waddlecombe Courier,Waddlecombe Courier,same day courier delivery,1076.4,Freight & Logistics,Parcel,model,0.7111,False
+L012978,2026-01-05,Bobbleshaw Tool & Abrasive Ltd.,Bobbleshaw Tool & Abrasive Ltd.,materials,443.3,MRO,Cutting Tools & Abrasives,model,0.6979,False
+L012979,2026-01-05,TOGGLETHWAITE PAPE,Togglethwaite Paper & Supply,toilet tissue 2 ply case of 96 (WW-2118),78.36,Facilities,Janitorial Supplies,model,0.9388,False
+L012980,2026-01-05,Snuffleshaw Stationers,Snuffleshaw Stationers,CONFERENCE REGISTRATION FEES,2377.17,Office & Admin,Travel & Events,model,0.6402,False
+L012981,2026-01-05,Bobblecombe Mechanical LLC,Bobblecombe Mechanical LLC,DOCK DOOR REPAIR SPIRNG REPLACEMENT,3336.53,Facilities,HVAC & Building Repair,model,0.8781,False
+L012982,2026-01-05,"Jumbleshaw Industrial Supply, LLC",Jumbleshaw Industrial Supply LLC,RUSH DRILL BIT HSS 1/4NI #CC-5812,449.82,MRO,Cutting Tools & Abrasives,model,0.9015,False
+L012983,2026-01-05,JUMBLETHWAITE BUILDING SERVICES LLC,Jumblethwaite Building Services LLC,JANITORIAL SERVICE,5378.52,Facilities,Building Services,model,0.8486,False
+L012984,2026-01-05,Drizzlewold Landscaping Inc.,Drizzlewold Landscaping Inc.,FIRE SPRINKLER,1762.94,Facilities,HVAC & Building Repair,model,0.897,False
+L012985,2026-01-05,Gigglewick Event Services LLC,Gigglewick Event Services LLC,conference registration fees,761.51,Office & Admin,Travel & Events,model,0.6114,False
+L012986,2026-01-05,"Jiggleholt Safety Supply, LLC",Jiggleholt Safety Supply LLC,HI-VIS SFTY VEST CLASS 2 XL,226.32,MRO,Safety & PPE,model,0.8939,False
+L012987,2026-01-05,Wigglecombe Marketing Group Corp.,Wigglecombe Marketing Group Corp.,WEBSITE DESIGN AND HOSTING,7980.55,Office & Admin,Print & Marketing,model,0.9259,False
+L012988,2026-01-05,Hobblecombe Motor Freight Inc.,Hobblecombe Motor Freight Inc.,"accessorial, LTL liftgate del",748.74,Freight & Logistics,LTL,model,0.9666,False
+L012989,2026-01-05,Hobblefen Distribution LLC,Hobblefen Distribution LLC,per agreement,669.6,MRO,Fasteners,model,0.4087,False
+L012990,2026-01-05,Crumblefen Corrugated Corp. #2,Crumblefen Corrugated Corp.,DIE CUT MAILER BOX 10X8X4 P/N KD-1617,918.36,Packaging,Corrugated Boxes,model,0.9686,False
+L012991,2026-01-05,Rufflethwaite Trucking LLC,Rufflethwaite Trucking LLC,DEDICATED TRUCK N2-DC1 WEEKLY,1614.19,Freight & Logistics,Truckload,model,0.9716,False
+L012992,2026-01-05,Hobblegarth Industrial Supply Corp.,Hobblegarth Industrial Supply Corp.,blanket PO release,523.27,MRO,Fasteners,model,0.8687,False
+L012993,2026-01-05,Gigglecombe Plastics Co,Gigglecombe Plastics Co.,TPE COMPOUND 60A (DP-2263),13173.3,Raw Materials,Resins & Plastics,model,0.8741,False
+L012994,2026-01-05,FUMBLEGARTH FREIGHTWAYY,Fumblegarth Freightways LLC,as quoted,1414.51,Freight & Logistics,LTL,model,0.7289,False
+L012995,2026-01-05,Bristleshaw Resin Corp.,Bristleshaw Resin Corp.,HDPE resin pellets injection grade P/N LM-1066,3834.6,Raw Materials,Resins & Plastics,model,0.7923,False
+L012996,2026-01-05,TUMBLEMERE CLOUD,Tumblemere Cloud Co.,ntwk switch,5787.12,IT,IT Hardware,model,0.7557,False
+L012997,2026-01-05,Squabblethwaite Lubricants LLC,Squabblethwaite Lubricants LLC,invoice 27869,443.7,MRO,Lubricants & Chemicals,model,0.7991,False
+L012998,2026-01-05,Tootlewick Distribution Inc.,Tootlewick Distribution Inc.,"PNP, proximity sensor M18 - as per contract",522.55,MRO,Electrical Supplies,model,0.911,False
+L012999,2026-01-06,Bobblefen Industrial Sply,Bobblefen Industrial Supply,FACE SHIELD CLEAR VISOR P/N ED-4545,154.98,MRO,Safety & PPE,model,0.9354,False
+L013000,2026-01-06,"Drizzlemore Heating and Cooling, LLC.",Drizzlemore Heating & Cooling LLC,energy audit and rebate study,8504.05,Facilities,Utilities,model,0.9217,False
+L013001,2026-01-06,Togglecmobe Wood Products Inc.,Togglecmobe Wood Products Inc.,plastic pallet 48x40 nestable,2115.54,Packaging,Pallets & Crates,model,0.9512,False
+L013002,2026-01-06,The Tattleshaw Cutting Inc.,Tattleshaw Cutting Tools Inc.,ROLLER CHAIN #40 10FT (PW-9615) PER QUOTE 18467,233.22,MRO,Bearings & Power Transmission,model,0.9029,False
+L013003,2026-01-06,Waddlecombe Courier,Waddlecombe Courier,parcel shipping account Jan,137.52,Freight & Logistics,Parcel,model,0.9288,False
+L013004,2026-01-06,Rufflethwaite Trucking L.L.C. - West,Rufflethwaite Trucking LLC,misc supplies,6302.86,Freight & Logistics,Truckload,model,0.8295,False
+L013005,2026-01-06,Sizzleholt Distriution,Sizzleholt Distribution LLC,WAREHOUSING OVERFLOW STG,6784.26,Freight & Logistics,Warehousing,model,0.9124,False
+L013006,2026-01-06,Bobblefen Industrial Supply,Bobblefen Industrial Supply,nitrile gloves mediuum box of 100,139.5,MRO,Safety & PPE,model,0.9728,False
+L013007,2026-01-06,WAFFLEMERE EVENT SVCS,Wafflemere Event Services,flight and lodging trade show,461.69,Office & Admin,Travel & Events,model,0.8953,False
+L013008,2026-01-06,Gobblegarth Technologies,Gobblegarth Technologies,KB AND MOUSE C,2391.48,IT,IT Hardware,model,0.8655,False
+L013009,2026-01-06,Togglecombe Wood Products Inc.,Togglecombe Wood Products Inc.,WOOD PALLET 48X40 GMA GRADE A,3216.57,Packaging,Pallets & Crates,model,0.9539,False
+L013010,2026-01-06,"Kibblegarth Travel, Co.","Kibblegarth Travel, Co.",car rental,940.26,Office & Admin,Travel & Events,model,0.8901,False
+L013011,2026-01-06,Tattlemere Office Products Inc.,Tattlemere Office Products Inc.,toner cartridge black high yield #ma-6181,448.56,Office & Admin,Office Supplies,model,0.9202,False
+L013012,2026-01-06,Hobblegarth Industrial Supply Corp.,Hobblegarth Industrial Supply Corp.,HEX CAP SCREW M8X40 ZINC,135.98,MRO,Fasteners,model,0.9616,False
+L013013,2026-01-06,Togglethwaite Paper & Supply,Togglethwaite Paper & Supply,toilet tissue 2 ply case of 96 (ww-2118),156.54,Facilities,Janitorial Supplies,model,0.9388,False
+L013014,2026-01-06,Squabbleholt Workforce Solutions,Squabbleholt Workforce Solutions,BLANKET ORDER: TEMP TO HIRE CONVERSION FEE,10069.88,Professional Services,Temporary Labor,model,0.9649,False
+L013015,2026-01-06,Tootlegarth Stationers Inc.,Tootlegarth Stationers Inc.,desk stapler full strip,212.28,Office & Admin,Office Supplies,model,0.9256,False
+L013016,2026-01-06,Bumblewold Pallet,Bumblewold Pallet,plas pallet 48x40 nestable,2123.82,Packaging,Pallets & Crates,model,0.9546,False
+L013017,2026-01-06,noodlegarth systems ltd.,Noodlegarth Systems Ltd.,ERP software license annual subs 2026,8279.63,IT,Software & Subscriptions,model,0.932,False
+L013018,2026-01-06,Crumblefen Corrugated Corp.,Crumblefen Corrugated Corp.,die cut mailer bo,1855.8,Packaging,Corrugated Boxes,model,0.9527,False
+L013019,2026-01-06,Tootleholt General Supply LLC,Tootleholt General Supply LLC,BARCODE LABEL 2X1 POLYESTER #TT-3257,253.05,Packaging,Labels,model,0.921,False
+L013020,2026-01-06,Tootlegarth Stationers Incorporated,Tootlegarth Stationers Inc.,ring bndr 2in white,29.28,Office & Admin,Office Supplies,model,0.9517,False
+L013021,2026-01-06,Squabblecombe Film & Tape LLC,Squabblecombe Film & Tape LLC,plastic pallet 48x40 nestable (FE-4184) 2nd request,2360.25,Packaging,Pallets & Crates,model,0.9278,False
+L013022,2026-01-06,Hobblefen Distribution LLC,Hobblefen Distribution LLC,PER QUOTE 40313: SOCKET HEAD CAP SCREW M6X20 #PP-3054,349.8,MRO,Fasteners,model,0.8199,False
+L013023,2026-01-06,Crumblewold Clod LLC,Crumblewold Cloud LLC,e-signature subscriptoin annual,1971.3,IT,Software & Subscriptions,model,0.7543,False
+L013024,2026-01-06,Twiddleshaw General Supply LLC,Twiddleshaw General Supply LLC,"4, stretch film 18in 80 gauge case of",2407.2,Packaging,Stretch Film & Tape,model,0.921,False
+L013025,2026-01-06,Scuttle Shaw Transp.,Scuttle Shaw Transp.,per quote 90172: flatbed shipment N5-DC3,1016.99,Freight & Logistics,Truckload,model,0.8893,False
+L013026,2026-01-06,Hobblegarth Industrial Corp.,Hobblegarth Industrial Supply Corp.,RUSH CAP SCREW P/N PP-3054,276.08,MRO,Fasteners,model,0.9336,False
+L013027,2026-01-06,Bublewold Pallet,Bublewold Pallet,wood pallet 48x4,11971.27,Packaging,Pallets & Crates,model,0.9196,False
+L013028,2026-01-06,Gobblewick Label & Print,Gobblewick Label & Print,shipping lbl direct thrm 4x6 fanfold attn receiving,490.7,Packaging,Labels,model,0.9044,False
+L013029,2026-01-07,Tumblemere Cloud Co.,Tumblemere Cloud Co.,backup software attn receiving,6554.92,IT,Software & Subscriptions,model,0.9254,False
+L013030,2026-01-07,TOGGLEMERE LEGAL PA,Togglemere Legal Partners Corp.,"REVIEW, LEGAL SERVICES CONTARCT",6826.03,Professional Services,Legal,model,0.9303,False
+L013031,2026-01-07,Squabbleholt Workforce Solutions,Squabbleholt Workforce Solutions,CONTRACT LABOR MAINTENANCE TECH 9 HOURS,5469.12,Professional Services,Temporary Labor,model,0.9229,False
+L013032,2026-01-07,SQUABBLECOMBE FILM,Squabblecombe Film & Tape LLC,SEALING TAPE 3IN TAN CASE OF 24,899.44,Packaging,Stretch Film & Tape,model,0.9495,False
+L013033,2026-01-07,Hobblegarth Industrial Supply Corp. (NEW),Hobblegarth Industrial Supply Corp.,socket head cap screw M,330.36,MRO,Fasteners,model,0.963,False
+L013034,2026-01-07,Tootlewick Distribution Inc.,Tootlewick Distribution Inc.,"1/2x4, wedge anchor bolt",308.34,MRO,Fasteners,model,0.7845,False
+L013035,2026-01-07,Hobblecombe Motor Freight Inc.,Hobblecombe Motor Freight Inc.,LTL LIFTGATE DELIVERY ACCESSORIAL,736.95,Freight & Logistics,LTL,model,0.9689,False
+L013036,2026-01-07,Bobblefen Industrial Supply,Bobblefen Industrial Supply,hard hat white vented,294.6,MRO,Safety & PPE,model,0.9666,False
+L013037,2026-01-07,Fumble Garth Freightways LLC.,Fumblegarth Freightways LLC,RUSH LTL volume quote 32 skids E7-DC2,78.0,Freight & Logistics,LTL,model,0.8524,False
+L013038,2026-01-07,The Picklewick Hospitality,Picklewick Hospitality,catering for customer event,1899.9,Office & Admin,Travel & Events,model,0.9406,False
+L013039,2026-01-07,Bumblemere Telecom LLC,Bumblemere Telecom LLC,PER QUOTE 66587: SIP TR,1022.21,IT,Telecom,model,0.5507,False
+L013040,2026-01-07,Wigglecombe Marketing Group Corp. (ACH),Wigglecombe Marketing Group Corp.,advertising trade magazine,2678.65,Office & Admin,Print & Marketing,model,0.949,False
+L013041,2026-01-07,Bumblegarth Controls Inc.,Bumblegarth Controls Inc.,BEARING,438.48,MRO,Bearings & Power Transmission,model,0.9114,False
+L013042,2026-01-07,Wobbleholt Recycling Inc.,Wobbleholt Recycling Inc.,pest control quarterly service,2682.73,Facilities,Building Services,model,0.9156,False
+L013043,2026-01-07,Puddlewick Tooling LLC,Puddlewick Tooling LLC,CARBIDE END MILL 1,176.18,MRO,Cutting Tools & Abrasives,model,0.9689,False
+L013044,2026-01-07,Kibblethwaite Software LLC.,Kibblethwaite Software LLC,E-SIGNATURE SU,3889.72,IT,IT Services,model,0.138,True
+L013045,2026-01-07,Whifflecombe Polymers Co.,Whifflecombe Polymers Co.,RUSH COLOR MB BLUE,23863.35,Raw Materials,Resins & Plastics,model,0.9114,False
+L013046,2026-01-07,Squabblecombe Film & Tape LLC,Squabblecombe Film & Tape LLC,stretch film machine 20in 63 gauge (TR-9227),1534.06,Packaging,Stretch Film & Tape,model,0.9551,False
+L013047,2026-01-07,twiddleshaw general supply llc,Twiddleshaw General Supply LLC,shiipping label direct thermal 4x6 fanfold (nm-9165),229.12,Packaging,Labels,model,0.8946,False
+L013048,2026-01-07,Puddlewick Tooling LLC,Puddlewick Tooling LLC,flap disc 4-1/2in 120 grit #CD-1789,1160.9,MRO,Cutting Tools & Abrasives,model,0.9738,False
+L013049,2026-01-08,RUFFLEFEN STAFFING COR,Rufflefen Staffing Corp.,contract labor maint tech 198 hours 2nd request,1122.74,Professional Services,Temporary Labor,model,0.8891,False
+L013050,2026-01-08,Hobblecombe Motor Freight Inc.,Hobblecombe Motor Freight Inc.,LESS THAN TRUCKLOAD SHIPMENT PRO 80,1439.22,Freight & Logistics,LTL,model,0.9743,False
+L013051,2026-01-08,tootlewold protective services inc.,Tootlewold Protective Services Inc.,landscaping and lawn care Jan 2026,1977.21,Facilities,Building Services,model,0.9284,False
+L013052,2026-01-08,Puddlewick Tooling LLC,Puddlewick Tooling LLC,per quote 21218: drill bit HSS 8mm (BB-2024),565.95,MRO,Cutting Tools & Abrasives,model,0.9569,False
+L013053,2026-01-08,Crumblefen Corrugated Corp.,Crumblefen Corrugated Corp.,corrugated box RSC 18x12x10 #TN-2926,907.14,Packaging,Corrugated Boxes,model,0.9632,False
+L013054,2026-01-08,Bumblemere Telecom LLC,Bumblemere Telecom LLC,"JAN, HELPDESK MANAGED SVCS",29338.32,IT,IT Services,model,0.7931,False
+L013055,2026-01-08,Waffle Stead Event Services,Wafflestead Event Services,conference registration fees,1257.01,Office & Admin,Travel & Events,model,0.4569,False
+L013056,2026-01-08,Muddlegarth Networks Inc.,Muddlegarth Networks Inc.,CONFERENCE BRIDGE SERVICE,1109.74,IT,Telecom,model,0.9405,False
+L013057,2026-01-08,Bobblefen Industrial Supply,Bobblefen Industrial Supply,safety glasses tinted lens P/N WH-3440,225.25,MRO,Safety & PPE,model,0.9634,False
+L013058,2026-01-08,"Tootleholt General Supply, LLC",Tootleholt General Supply LLC,PROX SENSOR M18 PNP,150.88,MRO,Electrical Supplies,model,0.8794,False
+L013059,2026-01-08,Tattlemere Office Products Inc.,Tattlemere Office Products Inc.,bp pens black box,237.92,Office & Admin,Office Supplies,model,0.8976,False
+L013060,2026-01-08,Squabblecombe Film & Tape LLC,Squabblecombe Film & Tape LLC,bbl wrap 3/16 48in roll,4512.44,Packaging,Stretch Film & Tape,model,0.9525,False
+L013061,2026-01-08,Ditherstead Metals Co.,Ditherstead Metals Co.,STEEL BAR 1018 1IN ROUND (AD-5071),47978.85,Raw Materials,Steel,model,0.9622,False
+L013062,2026-01-08,Gobblewick Label & Print LLC OLD ACCT,Gobblewick Label & Print,THERMAL RIBBON RESIN 4IN CASE OF 12,260.44,Packaging,Labels,model,0.9472,False
+L013063,2026-01-08,Ditherstead Metals Co.,Ditherstead Metals Co.,steel bar 1018 1in round,4650.03,Raw Materials,Steel,model,0.959,False
+L013064,2026-01-08,Puddleshaw Logistics,Puddleshaw Logistics Inc.,cross dock fee 16 pallets,3203.64,Freight & Logistics,Warehousing,model,0.9301,False
+L013065,2026-01-08,Squabbleholt Workforce Solutions,Squabbleholt Workforce Solutions,contract lbr maint technician 96 hrs,6087.8,Professional Services,Temporary Labor,model,0.9362,False
+L013066,2026-01-08,TOGGLETHWAITE PAPER AND SUPPLY,Togglethwaite Paper & Supply,degrsr cleaner kitchen 1 gal (KG-1544),481.32,Facilities,Janitorial Supplies,model,0.9689,False
+L013067,2026-01-08,Bobblefen Industrial Supply,Bobblefen Industrial Supply,hard hat white vented,264.78,MRO,Safety & PPE,model,0.9666,False
+L013068,2026-01-08,Nibbleholt Mechanical Co.,Nibbleholt Mechanical Co.,HVAC AIR FILTER REPLACEMENT SERVICE ATTN RECEIVING,9770.84,Facilities,HVAC & Building Repair,model,0.9575,False
+L013069,2026-01-08,Kibblethwaite Electric Supply Co.,Kibblethwaite Electric Supply Co.,fuse 10A cla,669.94,MRO,Electrical Supplies,model,0.9241,False
+L013070,2026-01-08,Gobblethwaite Janitorial Supply,Gobblethwaite Janitorial Supply,disposable gloves vinyl box of 100 attn receiving,679.45,Facilities,Janitorial Supplies,model,0.9484,False
+L013071,2026-01-08,Hobblegarth Industrial Supply Corp.,Hobblegarth Industrial Supply Corp.,SKT HEAD CAP SCR M,785.28,MRO,Fasteners,model,0.9672,False
+L013072,2026-01-08,Gobblegarth Technologies,Gobblegarth Technologies,lbl printer thermal 4in - as per contract,719.91,IT,IT Hardware,model,0.9323,False
+L013073,2026-01-09,Gigglewick Event Services,Gigglewick Event Services LLC,car rental 385 days,1004.48,Office & Admin,Travel & Events,model,0.942,False
+L013074,2026-01-09,"puddlewick tooling, llc",Puddlewick Tooling LLC,band saw blade,246.05,MRO,Cutting Tools & Abrasives,model,0.9275,False
+L013075,2026-01-09,Squabbleholt Workforce Solutions,Squabbleholt Workforce Solutions,CONTRACT LABOR 2ND REQUEST,2137.62,Professional Services,Temporary Labor,model,0.8881,False
+L013076,2026-01-09,Wigglecombe Marketing Group Corp. (ACH),Wigglecombe Marketing Group Corp.,wo#82112 brochure printing 217 copies,2151.9,Office & Admin,Print & Marketing,model,0.9503,False
+L013077,2026-01-09,Guzzlethwaite Marketing Group LLC,Guzzlethwaite Marketing Group LLC,prtg business cards and letterhead,2959.72,Office & Admin,Print & Marketing,model,0.8991,False
+L013078,2026-01-09,Hobblefen Distribution LLC,Hobblefen Distribution LLC,file fldrs letter manila box of 100 #DE-2803 2nd request,214.0,Office & Admin,Office Supplies,model,0.6768,False
+L013079,2026-01-09,"Tattlemere Office Products, Inc.",Tattlemere Office Products Inc.,address labels 1x2-5/8 pack of 750 (blanket),13.81,Office & Admin,Office Supplies,model,0.8829,False
+L013080,2026-01-09,jumbleholt water authority llc,Jumbleholt Water Authority LLC,stormwater fee (blanket),8184.5,Facilities,Utilities,model,0.9309,False
+L013081,2026-01-09,Whifflecombe Polymers Co.,Whifflecombe Polymers Co.,abs resin na,11406.36,Raw Materials,Resins & Plastics,model,0.9531,False
+L013082,2026-01-09,Bristlethwaite Accounting Inc.,Bristlethwaite Accounting Inc.,bookkeeping an,7632.19,Professional Services,Consulting,model,0.5454,False
+L013083,2026-01-09,TOGGLEMERE LEGAL PA,Togglemere Legal Partners Corp.,LGL SERVICES CONTRACT REVIEW,5856.41,Professional Services,Legal,model,0.9318,False
+L013084,2026-01-09,Quibblestead Express LLC,Quibblestead Express LLC,PICK AND PACK FULFILLMENT FEES JAN 2ND REQUEST,6421.94,Freight & Logistics,Warehousing,model,0.8973,False
+L013085,2026-01-09,Hobblecombe Motor Freight Inc.,Hobblecombe Motor Freight Inc.,LTL FREIGHT,264.34,Freight & Logistics,LTL,model,0.9711,False
+L013086,2026-01-09,SQUABBLETHWAITE LUBES LLC,SQUABBLETHWAITE LUBES LLC,hydraulic oi,560.26,MRO,Lubricants & Chemicals,model,0.8831,False
+L013087,2026-01-09,Ditherstead Metals Co.,Ditherstead Metals Co.,hot rld steel sheet 7 ga 60x120 P/N CN-6928,42325.92,Raw Materials,Steel,model,0.9699,False
+L013088,2026-01-09,FIZZLEHOLT METALS (A,Fizzleholt Metals Inc.,ALUMINUM SHT 5052 .125 48X96 P/N GG-7121,8349.12,Raw Materials,Aluminum,model,0.9478,False
+L013089,2026-01-09,DRIZZLESTEAD POWER TRANSMISSION LLC,Drizzlestead Power Transmission LLC,DEEP GROOVE BALL BEARING 6203-2RS,499.1,MRO,Bearings & Power Transmission,model,0.9465,False
+L013090,2026-01-09,Waddlestead Power Trans. LLC,Waddlestead Power Transmission LLC,jaw coupling l075 (blanket),592.2,MRO,Bearings & Power Transmission,model,0.93,False
+L013091,2026-01-10,Whifflethwaite Courier Inc.,Whifflethwaite Courier Inc.,grnd shipping residential surcharge,745.29,Freight & Logistics,Parcel,model,0.8886,False
+L013092,2026-01-10,Squabblethwaite Lubricants LLC,Squabblethwaite Lubricants LLC,WO#74574 GREASE CARTRIDGE EP2 CASE OF 10,1060.46,MRO,Lubricants & Chemicals,model,0.9655,False
+L013093,2026-01-10,Gigglewold Property Svcs Ltd.,Gigglewold Property Services Ltd.,PEST CONTROL QUARTERLY SERVICE,2304.44,Facilities,Building Services,model,0.9361,False
+L013094,2026-01-10,Bobblefen Industrial Sply,Bobblefen Industrial Supply,per quote 75832: hard hat white vented,507.79,MRO,Safety & PPE,model,0.961,False
+L013095,2026-01-10,Rufflethwaite Trucking,Rufflethwaite Trucking LLC,truckload frt s3-dc1 load 274,1962.3,Freight & Logistics,Truckload,model,0.949,False
+L013096,2026-01-10,Bristleshaw Resin Corp.,Bristleshaw Resin Corp.,color mb blue P/N BR-6389,7279.92,Raw Materials,Resins & Plastics,model,0.3835,False
+L013097,2026-01-10,Crumblefen Corrugated Corp. #2,Crumblefen Corrugated Corp.,double wall corr box 24x24x24,1348.56,Packaging,Corrugated Boxes,model,0.9351,False
+L013098,2026-01-10,jumbleholt water authority llc,Jumbleholt Water Authority LLC,STORMWATER FEE,24129.07,Facilities,Utilities,model,0.9383,False
+L013099,2026-01-10,Tattlemere Office Products Inc.,Tattlemere Office Products Inc.,DESK STAPLER FULL STRIP,89.7,Office & Admin,Office Supplies,model,0.7822,False
+L013100,2026-01-10,Puddlewick Tooling LLC,Puddlewick Tooling LLC,carbide end mill 10mm 3 flute P/N BK-6219,970.2,MRO,Cutting Tools & Abrasives,model,0.958,False
+L013101,2026-01-10,kibblemere landscaping inc.,Kibblemere Landscaping Inc.,janitorial svc monthly contract Jan,6935.61,Facilities,Building Services,model,0.8992,False
+L013102,2026-01-10,Togglecmobe Wood Products Inc.,Togglecmobe Wood Products Inc.,WD PLT 48X40 GMA GRADE A P/N CD-3090,1000.8,Packaging,Pallets & Crates,model,0.9542,False
+L013103,2026-01-10,Jumblegarth Transport,Jumblegarth Transport,truckload frt E2-DC1 load 169,1594.25,Freight & Logistics,Truckload,model,0.9148,False
+L013104,2026-01-10,giggleholt packaging inc.,Giggleholt Packaging Inc.,stretch film machine 20in 63 gauge,2806.3,Packaging,Stretch Film & Tape,model,0.9248,False
+L013105,2026-01-10,Jumblegarth Transport,Jumblegarth Transport,dedicated truck N5-DC1 weekly,2532.88,Freight & Logistics,Truckload,model,0.9519,False
+L013106,2026-01-10,drizzlewick aluminum inc,Drizzlewick Aluminum Inc.,WO#33866 ALUMINUM SHEET 5052 .090 48X96,17644.98,Raw Materials,Aluminum,model,0.9479,False
+L013107,2026-01-10,Whiffleholt Packaging LLC,Whiffleholt Packaging LLC,shipping label direct thermal 4x6 fanfold #nm-9165,844.05,Packaging,Labels,model,0.9367,False
+L013108,2026-01-10,NIBBLEWOLD POWER & LIG,Nibblewold Power & Light Ltd.,"PO RELEASE - STUDY, ENERGY AUDIT AND REBATE",66542.97,Facilities,Utilities,model,0.912,False
+L013109,2026-01-11,Hobblegarth Industrial Supply Corp. (NEW),Hobblegarth Industrial Supply Corp.,HEX CAP SCREW M10X60 GR 8.8 - AS PER CONTRACT,243.49,MRO,Fasteners,model,0.9707,False
+L013110,2026-01-11,TOGGLEMERE LEGAL PA,Togglemere Legal Partners Corp.,patent filing and prosecution (blanket),11523.55,Professional Services,Legal,model,0.9433,False
+L013111,2026-01-11,Squabbleholt Workforce Solutions,Squabbleholt Workforce Solutions,contract labor maint technician 343 hrs,6452.06,Professional Services,Temporary Labor,model,0.9107,False
+L013112,2026-01-11,Kibbleholt Packaging Supply Inc.,Kibbleholt Packaging Supply Inc.,corrugated box RSC 16x16x16 WO 6268,9154.56,Packaging,Corrugated Boxes,model,0.923,False
+L013113,2026-01-11,Mizzlemere Packaging LLC,Mizzlemere Packaging LLC,monthly charge,2695.68,Packaging,Corrugated Boxes,model,0.6884,False
+L013114,2026-01-11,FIZZLEHOLT METALS (A,Fizzleholt Metals Inc.,aluminum bar 6061 1in round,69481.44,Raw Materials,Aluminum,model,0.875,False
+L013115,2026-01-11,Gobblegarth Technologies,Gobblegarth Technologies,LCD mon 27in,5889.51,IT,IT Hardware,model,0.9314,False
+L013116,2026-01-11,Giggleshaw Packaging Co.,Giggleshaw Packaging Co.,poly strapping 1/2in coil p/n hk-8703,1083.96,Packaging,Stretch Film & Tape,model,0.8874,False
+L013117,2026-01-11,CRUMBLEMERE WORKFORCE,Crumblemere Workforce Solutions Co.,TEMPORARY LABOR M,2015.66,Professional Services,Temporary Labor,model,0.8559,False
+L013118,2026-01-11,GOBBLEFEN LANDSCAP,Gobblefen Landscaping LLC,PEST CONTROL,2436.42,Facilities,Building Services,model,0.8902,False
+L013119,2026-01-11,Tootlewick Distribution Inc.,Tootlewick Distribution Inc.,carb end mill 10mm,433.6,MRO,Cutting Tools & Abrasives,model,0.8796,False
+L013120,2026-01-11,Squabblewick Forwarding,Squabblewick Forwarding,customs brokerage entr,3720.93,Freight & Logistics,Ocean & Air,model,0.9257,False
+L013121,2026-01-11,Wafflemere Event Services,Wafflemere Event Services,HOTEL LODGING 320 NIGHTS,614.5,Office & Admin,Travel & Events,model,0.8846,False
+L013122,2026-01-11,Puddlewick Tooling LLC,Puddlewick Tooling LLC,"432, CARBIDE INSERT CNMG (NA-8703)",853.05,MRO,Cutting Tools & Abrasives,model,0.9626,False
+L013123,2026-01-11,Waddlecombe Courier #2,Waddlecombe Courier,same day courier dlvry,974.21,Freight & Logistics,Parcel,model,0.7794,False
+L013124,2026-01-11,Tootlegarth Stationers Inc.,Tootlegarth Stationers Inc.,ballpoint pens,131.66,Office & Admin,Office Supplies,model,0.9347,False
+L013125,2026-01-11,TOGGLETHWAITE PAPE,Togglethwaite Paper & Supply,trash can liners 33 gal case of 250 P/N BB-4230,147.6,Facilities,Janitorial Supplies,model,0.9806,False
+L013126,2026-01-11,DRIZZLECOMBE CONTROLS IN,Drizzlecombe Controls Inc.,CONTACTOR 120VAC 18A,799.8,MRO,Electrical Supplies,model,0.8791,False
+L013127,2026-01-11,Wafflegarth Printing LLC,Wafflegarth Printing LLC,PROMOTIONAL BANNER AND SIGNAGE,2312.13,Office & Admin,Print & Marketing,model,0.9046,False
+L013128,2026-01-11,FIZZLEHOLT METALS (A,Fizzleholt Metals Inc.,aluminum sheet 5052 .125 48x96,24509.22,Raw Materials,Aluminum,model,0.9381,False
+L013129,2026-01-11,Noodlecombe Trucking Co.,Noodlecombe Trucking Co.,PO RELEASE - FULL TL,8640.48,Freight & Logistics,Truckload,model,0.8911,False
+L013130,2026-01-11,Puddlewick Tooling LLC,Puddlewick Tooling LLC,GRINDING WHL 4-1/2IN,234.25,MRO,Cutting Tools & Abrasives,model,0.9697,False
+L013131,2026-01-11,Gobblethwaite Janitorial Supply,Gobblethwaite Janitorial Supply,disposable glvs vinyl box of 100,291.18,Facilities,Janitorial Supplies,model,0.9373,False
+L013132,2026-01-12,"puddlewick tooling, llc",Puddlewick Tooling LLC,carbide insert cnmg 432 #na-8703,311.52,MRO,Cutting Tools & Abrasives,model,0.9647,False
+L013133,2026-01-12,The Tattlemere Office Products Inc.,Tattlemere Office Products Inc.,ADDR LBLS 1X2-5/8,165.12,Office & Admin,Office Supplies,model,0.6797,False
+L013134,2026-01-12,Tootlewick Distribution Inc.,Tootlewick Distribution Inc.,grease cartridge ep2 case of 10,500.0,MRO,Lubricants & Chemicals,model,0.7988,False
+L013135,2026-01-12,"Tattleshaw Cutting Tools, Inc.",Tattleshaw Cutting Tools Inc.,GRINDING WHEEL 7IN X 1/4,1077.0,MRO,Cutting Tools & Abrasives,model,0.9459,False
+L013136,2026-01-12,Fizzlegarth Sanitary Supply Co.,Fizzlegarth Sanitary Supply Co.,LNRS,223.51,Facilities,Janitorial Supplies,model,0.761,False
+L013137,2026-01-12,Hobblethwaite Shipping Inc.,Hobblethwaite Shipping Inc.,import duty and cus,17220.18,Freight & Logistics,Ocean & Air,model,0.9161,False
+L013138,2026-01-12,Togglethwaite Paper & Supply,Togglethwaite Paper & Supply,GLASS CLEANER CASE OF 12 #EG-7657 - AS PER CONTRACT,308.21,Facilities,Janitorial Supplies,model,0.9779,False
+L013139,2026-01-12,Togglecmobe Wood Products Inc.,Togglecmobe Wood Products Inc.,WOOD PALLET 48X40 GMA GRADE B PER QUOTE 74280,7194.32,Packaging,Pallets & Crates,model,0.9468,False
+L013140,2026-01-12,Fizzleshaw Aluminum,Fizzleshaw Aluminum,polypropylene resin homopolymer p/n lk-6514,45237.06,Raw Materials,Resins & Plastics,model,0.9044,False
+L013141,2026-01-12,Gobblewick Label & Print,Gobblewick Label & Print,thermal rbn wax 4.33in,429.44,Packaging,Labels,model,0.8876,False
+L013142,2026-01-12,Gobblewick Label & Print LLC OLD ACCT,Gobblewick Label & Print,hazard warning lbl GHS 4x4 (WC-8875),718.29,Packaging,Labels,model,0.94,False
+L013143,2026-01-12,Tumblemere Cloud Co.,Tumblemere Cloud Co.,LCD MONITOR 27IN,2161.92,IT,IT Hardware,model,0.8807,False
+L013144,2026-01-12,Hobblecombe Motor Freight Inc.,Hobblecombe Motor Freight Inc.,LTL RESIDENTIAL DLVRY FEE,566.57,Freight & Logistics,LTL,model,0.965,False
+L013145,2026-01-12,Hobblegarth Industrial Supply Corp.,Hobblegarth Industrial Supply Corp.,hex cap screw M10x60 gr 8.8 #RH-4882,581.56,MRO,Fasteners,model,0.9723,False
+L013146,2026-01-12,Quibblethwaite Controls LLC,Quibblethwaite Controls LLC,control relay 24VDC DPDT #GM-6802 2nd request,1642.05,MRO,Electrical Supplies,model,0.9303,False
+L013147,2026-01-12,Tattleemere Office Products Inc.,Tattlemere Office Products Inc.,"6, PACKING TAPE 2IN PACK OF P/N AC-2414",245.1,Office & Admin,Office Supplies,model,0.9353,False
+L013148,2026-01-12,Kibblemere Landscaping Inc.,Kibblemere Landscaping Inc.,pest control quarterly service WO 9476,2292.35,Facilities,Building Services,model,0.9385,False
+L013149,2026-01-12,"Snufflethwaite Energy, LLC",Snufflethwaite Energy LLC,water and sewer chgs jan,7321.88,Facilities,Utilities,model,0.845,False
+L013150,2026-01-12,Muddlefen Pallet & Crate Inc.,Muddlefen Pallet & Crate Inc.,bubble wrap 3,808.69,Packaging,Stretch Film & Tape,model,0.901,False
+L013151,2026-01-12,RUFFLEFEN STAFFING CORP,Rufflefen Staffing Corp.,contr labor forklift oper 323 hrs,11209.74,Professional Services,Temporary Labor,model,0.8594,False
+L013152,2026-01-12,Wigglemere Steel Inc.,Wigglemere Steel Inc.,STEEL TUBE 2IN SQUARE 11 GA (AT-1827),17638.01,Raw Materials,Steel,model,0.9542,False
+L013153,2026-01-12,Twiddleshaw General Supply LLC,Twiddleshaw General Supply LLC,DEEP GRV BALL BEARING 6205-2RS,473.76,MRO,Bearings & Power Transmission,model,0.9337,False
+L013154,2026-01-12,Bumblewold Pallet,Bumblewold Pallet,wd pallet 48x40 gma grade a #cd-3090,1824.9,Packaging,Pallets & Crates,model,0.9038,False
+L013155,2026-01-12,Puddleshaw Logis INC,Puddleshaw Logistics Inc.,CROSS DOCK,4814.54,Freight & Logistics,Warehousing,model,0.8862,False
+L013156,2026-01-12,Tootlegarth Stationers Inc.,Tootlegarth Stationers Inc.,"cyan, toner cartridge p/n dh-4548",175.38,Office & Admin,Office Supplies,model,0.9708,False
+L013157,2026-01-12,Hobblegarth Industrial Supply Corp. (NEW),Hobblegarth Industrial Supply Corp.,THREADED ROD M12X1M #LW-1561,513.03,MRO,Fasteners,model,0.9515,False
+L013158,2026-01-13,"Drizzlemore Heating and Cooling, LLC.",Drizzlemore Heating & Cooling LLC,HVAC PREVENTIVE,2670.49,Facilities,HVAC & Building Repair,model,0.8472,False
+L013159,2026-01-13,Fizzleshaw Aluminum,Fizzleshaw Aluminum,polypropylene resin homopolymer #LK-6514,12558.7,Raw Materials,Resins & Plastics,model,0.9154,False
+L013160,2026-01-13,Whifflecombe Polymers Co.,Whifflecombe Polymers Co.,HDPE RSN PELLETS INJECTION GRADE P/N LM-1066,31932.81,Raw Materials,Resins & Plastics,model,0.922,False
+L013161,2026-01-13,BOBBLESHAW TOOL & ABBRASIVE LTD.,Bobbleshaw Tool & Abrasive Ltd.,grinding whl 4-1/2in P/N DM-3459,468.3,MRO,Cutting Tools & Abrasives,model,0.9578,False
+L013162,2026-01-13,Fizzlegarth Sanitary Supply Co.,Fizzlegarth Sanitary Supply Co.,GLASS CLEANER CASE OF 12,490.93,Facilities,Janitorial Supplies,model,0.9323,False
+L013163,2026-01-13,Puddlewick Tooling LLC,Puddlewick Tooling LLC,WO#77467 GRINDING WHL 4-1/2IN #DM-3459,94.12,MRO,Cutting Tools & Abrasives,model,0.9716,False
+L013164,2026-01-13,Squabbleholt Workforce Solutions,Squabbleholt Workforce Solutions,CONTRACT LABOR MAI,6408.46,Professional Services,Temporary Labor,model,0.8774,False
+L013165,2026-01-13,gobblewick label & print llc,Gobblewick Label & Print,thrm transfer lbl 4x6 case of 4 rolls P/N WC-6340,969.51,Packaging,Labels,model,0.9161,False
+L013166,2026-01-13,Puddleshaw Logistics Inc.,Puddleshaw Logistics Inc.,WAREHOUSING OVERFLOW,4963.0,Freight & Logistics,Warehousing,model,0.9031,False
+L013167,2026-01-13,Fizzlestead Tool & Abrasive Co.,Fizzlestead Tool & Abrasive Co.,tapered roller b,387.54,MRO,Bearings & Power Transmission,model,0.8817,False
+L013168,2026-01-13,Puddlewick Tooling LLC,Puddlewick Tooling LLC,"flute, carb",423.2,MRO,Cutting Tools & Abrasives,model,0.9362,False
+L013169,2026-01-13,Crumbleshaw Networks,Crumbleshaw Networks,CONFERENCE BRIDGE SVC,8051.46,IT,Telecom,model,0.8406,False
+L013170,2026-01-13,Whifflecombe Polymers Co.,Whifflecombe Polymers Co.,ABS RXSIN NAT (NM-8870),15213.33,Raw Materials,Resins & Plastics,model,0.9438,False
+L013171,2026-01-13,QUIBBLECOMBE BOLT & SCREW LLC - HQ,Quibblecombe Bolt & Screw LLC,V-belt A42 (GR-3710),384.84,MRO,Bearings & Power Transmission,model,0.9093,False
+L013172,2026-01-13,Bobblefen Industrial Supply,Bobblefen Industrial Supply,safety glss,92.5,MRO,Safety & PPE,model,0.9311,False
+L013173,2026-01-13,Bobblefen Industrial Supply,Bobblefen Industrial Supply,nitrile gloves medi,138.42,MRO,Safety & PPE,model,0.9533,False
+L013174,2026-01-13,SIZZLETHWAITE MARKETING,SIZZLETHWAITE MARKETING,website design,18862.58,Office & Admin,Print & Marketing,model,0.8629,False
+L013175,2026-01-13,Drizzlemere Heating & Cooilng Corporation,Drizzlemere Heating & Cooling Corp.,ROOFTOP UNIT REPAIR COMPRESSOR REPLACEMENT,14976.24,Facilities,HVAC & Building Repair,model,0.8842,False
+L013176,2026-01-13,Gigglewold Property Services Ltd.,Gigglewold Property Services Ltd.,parking lot sweeping,2191.78,Facilities,Building Services,model,0.9324,False
+L013177,2026-01-13,HOBBLEGARTH INDUSTRIAL SUPPLY CORP.,Hobblegarth Industrial Supply Corp.,threaded rod 3/8-16x6ft,264.68,MRO,Fasteners,model,0.9728,False
+L013178,2026-01-13,Fizzlestead Tool & Abrasive Co.,Fizzlestead Tool & Abrasive Co.,tpr roller bearing 30205 #le-6778,883.8,MRO,Bearings & Power Transmission,model,0.7915,False
+L013179,2026-01-14,Drizzlemere Heating & Cooling Corp.,Drizzlemere Heating & Cooling Corp.,"ann, fire spr",2238.55,Facilities,HVAC & Building Repair,model,0.8038,False
+L013180,2026-01-14,Fiddlethwoite Waste Services Corp.,Fiddlethwoite Waste Services Corp.,renewable energy credit purchase,19129.46,Facilities,Utilities,model,0.7855,False
+L013181,2026-01-14,Bobblefen Industrial Supply,Bobblefen Industrial Supply,"lens, safety glasses clear",173.25,MRO,Safety & PPE,model,0.9249,False
+L013182,2026-01-14,JUMBLEHOLT WATER AUTHORITY LLC,Jumbleholt Water Authority LLC,per quote 25516: natural gas service Jan 2026,14483.56,Facilities,Utilities,model,0.9365,False
+L013183,2026-01-14,Picklecombe Law Group LLC,Picklecombe Law Group LLC,litigation support attorney fees,4879.26,Professional Services,Legal,model,0.8752,False
+L013184,2026-01-14,Crumblefen Corrugated Corp.,Crumblefen Corrugated Corp.,double wall cor,1441.91,Packaging,Corrugated Boxes,model,0.9221,False
+L013185,2026-01-14,Togglecombe Wood Products Inc.,Togglecombe Wood Products Inc.,WOOD PLT 48X40 GMA GRADE A,4348.08,Packaging,Pallets & Crates,model,0.9541,False
+L013186,2026-01-14,TOGGLEMERE LEGAL PA,Togglemere Legal Partners Corp.,PATENT FILING AND PROSECUTION,3154.04,Professional Services,Legal,model,0.9464,False
+L013187,2026-01-14,Crumblefen Corrugated,Crumblefen Corrugated Corp.,"cell, corr divider set 12",2359.8,Packaging,Corrugated Boxes,model,0.9205,False
+L013188,2026-01-14,Nibblestead Fastener LLC (Remit),Nibblestead Fastener LLC,DEEP GROOVE BALL BEARING 6203-2RS P/N BC-1430,1172.13,MRO,Bearings & Power Transmission,model,0.9511,False
+L013189,2026-01-14,CRUMBLETHWAITE LBURICANT,CRUMBLETHWAITE LBURICANT,blanket order: gear oil ISO 220 5 gal,627.8,MRO,Lubricants & Chemicals,model,0.93,False
+L013190,2026-01-14,Fizzleholt Metals Inc.,Fizzleholt Metals Inc.,aluminum sheet 5052 .125 48x96 attn receiving,68611.44,Raw Materials,Aluminum,model,0.9406,False
+L013191,2026-01-14,Bobblefen Industrial Supply,Bobblefen Industrial Supply,sfty glasses clear lens,225.76,MRO,Safety & PPE,model,0.9002,False
+L013192,2026-01-14,Tootlegarth Stationers Incorporated,Tootlegarth Stationers Inc.,tnr cartridge black high yield #MA-6181,112.47,Office & Admin,Office Supplies,model,0.9382,False
+L013193,2026-01-14,Hobblecombe Motor Freight Inc.,Hobblecombe Motor Freight Inc.,freight chgs,1086.03,Freight & Logistics,LTL,model,0.9414,False
+L013194,2026-01-14,Mizzlemere Packaging LLC,Mizzlemere Packaging LLC,DBL WALL CORR BOX 24X24X24 (WR-1671),5715.06,Packaging,Corrugated Boxes,model,0.9017,False
+L013195,2026-01-14,Ditherstead Mtls. Co.,Ditherstead Metals Co.,STEEL SHEET,372108.24,Raw Materials,Steel,model,0.9473,False
+L013196,2026-01-14,Squabbleholt Workforce Solutions,Squabbleholt Workforce Solutions,"FEE, TEMP TO HIR",9665.94,Professional Services,Temporary Labor,model,0.9461,False
+L013197,2026-01-14,Kibbleholt Protective Services Inc.,Kibbleholt Protective Services Inc.,BLANKET ORDER: STORMWATER FEE,8044.44,Facilities,Utilities,model,0.8464,False
+L013198,2026-01-14,Tootlewold Protective Svcs. Inc.,Tootlewold Protective Services Inc.,WINDOW CLEANING EXTERIOR,635.32,Facilities,Building Services,model,0.8756,False
+L013199,2026-01-14,Tootlegarth Stationers Inc.,Tootlegarth Stationers Inc.,SHIPPING LABELS LASER PACK OF 100,121.7,Office & Admin,Office Supplies,model,0.9815,False
+L013200,2026-01-14,Wafflewick Frt Lines,Wafflewick Freight Lines,O/N COURIER LETTER,901.47,Freight & Logistics,Parcel,model,0.7346,False
+L013201,2026-01-14,Rufflefen Staffing Corp.,Rufflefen Staffing Corp.,contract labor - as per contract,2930.53,Professional Services,Temporary Labor,model,0.8835,False
+L013202,2026-01-15,Wobblestead Metals LLC,Wobblestead Metals LLC,STL PLT A36 1/2IN #CN-1460,24387.3,Raw Materials,Steel,model,0.7975,False
+L013203,2026-01-15,Bristle Garth Distribution - Eastfield,Bristlegarth Distribution,CABLE,882.9,MRO,Electrical Supplies,model,0.2424,True
+L013204,2026-01-15,SQUABBLEHOLT WORKFORCE SOLUTIONS,Squabbleholt Workforce Solutions,temp lbr machine operators 65 hrs,11412.27,Professional Services,Temporary Labor,model,0.963,False
+L013205,2026-01-15,Dabblewold Electric Supply LLC,Dabblewold Electric Supply LLC,contactor 120VAC 18A (BT-4202),628.48,MRO,Electrical Supplies,model,0.8711,False
+L013206,2026-01-15,HOBBLEGARTH INDUSTRIAL SUPPLY CORP.,Hobblegarth Industrial Supply Corp.,threaded rod 3/8-16x6ft,122.88,MRO,Fasteners,model,0.9728,False
+L013207,2026-01-15,Waddlethwaite Box & Container Inc.,Waddlethwaite Box & Container Inc.,corrugated box RSC 18x12x10,635.22,Packaging,Corrugated Boxes,model,0.9077,False
+L013208,2026-01-15,NIBBLEHOLT MECHANICAL CO.,Nibbleholt Mechanical Co.,elec rpr lbr lighting,1504.11,Facilities,HVAC & Building Repair,model,0.9434,False
+L013209,2026-01-15,HOBBLEGARTH INDUSTRIAL SUPPLY CORP.,Hobblegarth Industrial Supply Corp.,THREADED ROD 3/8-16X6FT #EP-6248,477.85,MRO,Fasteners,model,0.9728,False
+L013210,2026-01-15,"Tootlemere Power Trans, Inc.",Tootlemere Power Transmission Inc.,rlr chain #40 10ft - as per contract,571.95,MRO,Bearings & Power Transmission,model,0.9172,False
+L013211,2026-01-15,Dithershaw Power Inc.,Dithershaw Power & Light Inc.,electric utility demand charge,41560.02,Facilities,Utilities,model,0.8842,False
+L013212,2026-01-15,Fiddlethwaite Waste Services Inc.,Fiddlethwaite Waste Services Inc.,monthly charge,1532.09,Facilities,Waste & Recycling,model,0.5939,False
+L013213,2026-01-15,Scuttleshaw Transport,Scuttleshaw Transport,dedicated truck S5-DC2,546.71,Freight & Logistics,Truckload,model,0.9149,False
+L013214,2026-01-15,Kibbleshaw Security Co.,Kibbleshaw Security Co.,guard svc wk end 1/15,3531.43,Facilities,Security,model,0.9028,False
+L013215,2026-01-15,Tootleholt General Supply LLC,Tootleholt General Supply LLC,BC LABEL 2X1 POLYESTER,1564.92,Packaging,Labels,model,0.891,False
+L013216,2026-01-15,Tootleholt General Supply LLC,Tootleholt General Supply LLC,seal tape 3in tan case of 24,2449.04,Packaging,Stretch Film & Tape,model,0.8558,False
+L013217,2026-01-15,Gobblefen Landscaping LLC,Gobblefen Landscaping LLC,pest ctrl qtrly service,1314.13,Facilities,Building Services,model,0.8964,False
+L013218,2026-01-15,Crumblefen Corrugated (ACH),Crumblefen Corrugated Corp.,corrugated box rsc 24x18x12 p/n ww-5838,1600.11,Packaging,Corrugated Boxes,model,0.9701,False
+L013219,2026-01-15,Tumblemere Cloud Co.,Tumblemere Cloud Co.,CLOUD STG,3736.35,IT,Software & Subscriptions,model,0.908,False
+L013220,2026-01-15,Squabbleholt Workforce Solutions,Squabbleholt Workforce Solutions,TEMP TO HIRE CONVERSION FEE,6319.21,Professional Services,Temporary Labor,model,0.9724,False
+L013221,2026-01-15,Hobblegarth Industrial Supply Corp.,Hobblegarth Industrial Supply Corp.,HEX CAP SCR M8X40 ZINC #EM-6059,270.4,MRO,Fasteners,model,0.9676,False
+L013222,2026-01-15,Bobblemere Packaging Inc,Bobblemere Packaging Inc,"24, carton seal tape 3in tan case of",1792.96,Packaging,Stretch Film & Tape,model,0.8809,False
+L013223,2026-01-16,Waddlecombe Courier,Waddlecombe Courier,small pkg exp shpmt,288.0,Freight & Logistics,Parcel,model,0.9364,False
+L013224,2026-01-16,Tootlewold Protective Svcs. Inc.,Tootlewold Protective Services Inc.,FLOOR STRIPPING AND WAXING SERVICE,1007.4,Facilities,Building Services,model,0.468,False
+L013225,2026-01-16,Ditherstead Metals Co.,Ditherstead Metals Co.,steel plate a36 1/2in,18795.03,Raw Materials,Steel,model,0.9587,False
+L013226,2026-01-16,Fiddlethwaite Waste Svcs Inc,Fiddlethwaite Waste Services Inc.,cardboard recycling,855.55,Facilities,Waste & Recycling,model,0.8946,False
+L013227,2026-01-16,Kibblemere Landscaping,Kibblemere Landscaping Inc.,pest ctrl qtrly service,2069.01,Facilities,Building Services,model,0.8974,False
+L013228,2026-01-16,Drizzlestead Power Transmission LLC,Drizzlestead Power Transmission LLC,deep grv ball brg 6204-ZZ,337.96,MRO,Bearings & Power Transmission,model,0.9406,False
+L013229,2026-01-16,Bobblefen Industrial Supply,Bobblefen Industrial Supply,glaxses,311.1,MRO,Safety & PPE,model,0.9173,False
+L013230,2026-01-16,GUZZLEMERE PARTNERS,GUZZLEMERE PARTNERS,MARKET STUDY AND,20120.31,Professional Services,Consulting,model,0.915,False
+L013231,2026-01-16,nibblestead fastener llc,Nibblestead Fastener LLC,BALL BRG 6203-2RS (BC-1430),286.08,MRO,Bearings & Power Transmission,model,0.9167,False
+L013232,2026-01-16,Puddlewick Tooling LLC,Puddlewick Tooling LLC,carbide end mill 1/2in 4 flute,927.52,MRO,Cutting Tools & Abrasives,model,0.9755,False
+L013233,2026-01-16,"SQUABBLETHWAITE LUBRICANTS, LLC",Squabblethwaite Lubricants LLC,penetrating oil aerosol case of 12,242.84,MRO,Lubricants & Chemicals,model,0.9691,False
+L013234,2026-01-16,"Gobblethwaite Janitorial Supply, Co",Gobblethwaite Janitorial Supply,degreaser cleaner kitchen 1 gal,188.16,Facilities,Janitorial Supplies,model,0.9429,False
+L013235,2026-01-16,Gobblefen Landscaping LLC,Gobblefen Landscaping LLC,JANITORIAL SER,2075.35,Facilities,Building Services,model,0.8921,False
+L013236,2026-01-16,Fizzleholt Metals Inc.,Fizzleholt Metals Inc.,ALUMINUM BAR 6061 2I,11011.2,Raw Materials,Aluminum,model,0.9373,False
+L013237,2026-01-16,The Jumbleshaw Industrial Sply LLC,Jumbleshaw Industrial Supply LLC,RUSH DEEP GROOVE BALL BEARING 6205-2RS #LR-4939,492.03,MRO,Bearings & Power Transmission,model,0.9244,False
+L013238,2026-01-16,Giggleshaw Packaging Co.,Giggleshaw Packaging Co.,CARTON SEALING TAPE 3IN,1216.16,Packaging,Stretch Film & Tape,model,0.8651,False
+L013239,2026-01-16,Fumblethwaite Fstnr Corp.,Fumblethwaite Fastener Corp.,PO RELEASE - FLAT WASHER 1/RIN,237.6,MRO,Fasteners,model,0.896,False
+L013240,2026-01-16,The Tattlemere Office Products Inc.,Tattlemere Office Products Inc.,BP PENS BLUE BO,179.4,Office & Admin,Office Supplies,model,0.8098,False
+L013241,2026-01-16,MUDDLEGARTH NETWORKS IN,Muddlegarth Networks Inc.,SIP trunk (blanket),1008.15,IT,Telecom,model,0.9077,False
+L013242,2026-01-17,Ditherstead Mtls. Co.,Ditherstead Metals Co.,PLT A36 1/2IN #CN-1460,8356.18,Raw Materials,Steel,model,0.8104,False
+L013243,2026-01-17,WADLECOMBE COURIER,WADLECOMBE COURIER,same day courier dlvry,523.12,Freight & Logistics,Parcel,model,0.7865,False
+L013244,2026-01-17,Bumblegarth Controls Inc.,Bumblegarth Controls Inc.,V-belt (EW-1363),85.65,MRO,Bearings & Power Transmission,model,0.9272,False
+L013245,2026-01-17,Dithercombe Industrial Supply Inc.,Dithercombe Industrial Supply Inc.,V-BELT B55 #EW-1363,660.87,MRO,Bearings & Power Transmission,model,0.9442,False
+L013246,2026-01-17,Ditherstead Mtls. Co.,Ditherstead Metals Co.,hot rolled stl sheet 7 ga 60x120 (CN-6928),40451.58,Raw Materials,Steel,model,0.9465,False
+L013247,2026-01-17,Dabblewold Electric Supply LLC - West,Dabblewold Electric Supply LLC,CONTROL CABLE 18 AWG 4 CONDUCTOR 500FT P/N RM-8511,1635.12,MRO,Electrical Supplies,model,0.9266,False
+L013248,2026-01-17,Crumblethwaite Lubricants LLC,Crumblethwaite Lubricants LLC,gear oil ISO 220 5 gal inv 99889,3355.29,MRO,Lubricants & Chemicals,model,0.9649,False
+L013249,2026-01-17,Fizzleshaw Aluminum,Fizzleshaw Aluminum,"copolymer, polypropylene resin",47490.48,Raw Materials,Resins & Plastics,model,0.935,False
+L013250,2026-01-17,Fizzleholt Metals Inc.,Fizzleholt Metals Inc.,"48X96, ALUMINUM SHEET",20231.1,Raw Materials,Aluminum,model,0.9339,False
+L013251,2026-01-17,Ditherstead Mtls. Co.,Ditherstead Metals Co.,STL PLATE A36 1/2IN,19739.25,Raw Materials,Steel,model,0.9106,False
+L013252,2026-01-17,Gobblewick Label & Print,Gobblewick Label & Print,shpg label direct thermal 4x6 fanfold,443.7,Packaging,Labels,model,0.9327,False
+L013253,2026-01-17,Wafflestead Event,Wafflestead Event Services,misc charges,1648.34,Office & Admin,Travel & Events,model,0.5481,False
+L013254,2026-01-17,Crumblefen Corrugated Corp. #2,Crumblefen Corrugated Corp.,CORRUGATED BOX RSC 18X12X10 (TN-2926),1755.25,Packaging,Corrugated Boxes,model,0.9643,False
+L013255,2026-01-17,Bobblefen Industrial Supply,Bobblefen Industrial Supply,GLASSES,210.6,MRO,Safety & PPE,model,0.9181,False
+L013256,2026-01-17,HOBBLEGARTH INDUSTRIAL SUPPLY CORP.,Hobblegarth Industrial Supply Corp.,SKT HEAD CAP SCREW M8X25 (GD-6340),775.04,MRO,Fasteners,model,0.9611,False
+L013257,2026-01-18,Kibbleholt Protective Services Inc.,Kibbleholt Protective Services Inc.,"PURCHASE, RENEWABLE ENERGY CREDIT",9297.69,Facilities,Utilities,model,0.6259,False
+L013258,2026-01-18,Gigglewick Event Services LLC,Gigglewick Event Services LLC,employee travel reimbursement,825.12,Office & Admin,Travel & Events,model,0.9235,False
+L013259,2026-01-18,Crumblemere Workfoce Solutions Co.,Crumblemere Workforce Solutions Co.,staffing agency,7058.6,Professional Services,Temporary Labor,model,0.8693,False
