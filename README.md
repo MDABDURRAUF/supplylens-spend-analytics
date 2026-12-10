@@ -2,6 +2,8 @@
 
 **Spend analytics on purchase-order lines: where the money goes, who it really goes to, and where it leaks.**
 
+**[Try the live dashboard](https://supplylens-spend-analytics.streamlit.app)** — runs in your browser on simulated data, nothing to install.
+
 ![The Spend Analytics dashboard overview, running on the simulated sample data](docs/dashboard.jpg)
 
 Raw purchase-order and invoice lines do not say where a company's money goes. The same vendor is typed five
