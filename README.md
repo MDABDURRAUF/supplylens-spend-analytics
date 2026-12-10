@@ -2,6 +2,8 @@
 
 **Spend analytics on purchase-order lines: where the money goes, who it really goes to, and where it leaks.**
 
+![The Spend Analytics dashboard overview, running on the simulated sample data](docs/dashboard.jpg)
+
 Raw purchase-order and invoice lines do not say where a company's money goes. The same vendor is typed five
 ways, the description reads "DEEP GRV BALL BRG 6204 P/N BB-4471", and nobody filled in the category. This
 package turns those lines into a view that can be acted on, in four steps:
